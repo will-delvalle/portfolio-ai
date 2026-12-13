@@ -117,6 +117,7 @@ td{color:var(--text)}
 .filters button{font-family:inherit;font-size:0.9rem;font-weight:600;padding:0.5rem 1rem;border-radius:30px;border:1px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer}
 .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
 #map{height:480px;border-radius:16px;border:1px solid var(--line);z-index:1}
+#map .leaflet-tile-pane{filter:grayscale(1) contrast(0.92) brightness(1.06)}
 .legend{display:flex;gap:1.5rem;margin-top:0.8rem;font-size:0.9rem;color:var(--muted)}
 .dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:0.4rem;vertical-align:-1px}
 .table-wrap{margin-top:1.5rem;max-height:420px;overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:16px}
@@ -520,9 +521,9 @@ function fit(city){
 
 if (window.L) {
   map = L.map("map", {scrollWheelZoom: false});
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
-    subdomains: "abcd", maxZoom: 19,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
   }).addTo(map);
   markers = P.map((p, i) => L.circleMarker([p[5], p[6]], {radius: 7, color: "#fff", weight: 2, fillColor: COLORS[p[1]], fillOpacity: 0.95})
     .bindPopup(`<strong>${i + 1}. ${esc(p[0])}</strong><br>${esc(label(p))}<br>${p[3] ? esc(p[3]) + ", " : ""}${esc(p[4])}`)
