@@ -170,6 +170,9 @@ details.extra{border-top:1px solid var(--line);border-bottom:1px solid var(--lin
 .model th,.model td{padding:.65rem .4rem;text-align:right}
 .model th:first-child,.model td:first-child{text-align:left}
 .model tbody th{font-weight:500;color:var(--text);text-transform:none;letter-spacing:0;font-size:inherit}
+.model #month-three{margin-top:1rem;max-width:none;color:var(--text);font-size:1rem}
+.model tbody .retained th,.model tbody .retained td{color:var(--accent);font-weight:700;background:var(--accent-light)}
+.model tbody .retained td:last-child{background:var(--accent);color:#fff}
 .model tbody tr:last-child{background:var(--accent-light);font-weight:700;color:var(--accent)}
 .model .result{font-size:1.18rem;color:var(--accent);font-weight:600;max-width:none}
 .model button{background:transparent;border:0;font:inherit;font-size:.88rem;color:var(--accent);text-decoration:underline;cursor:pointer;margin-top:1rem}
@@ -300,23 +303,25 @@ details.extra{border-top:1px solid var(--line);border-bottom:1px solid var(--lin
  <div class="container">
   <div class="eyebrow">Growth calculator</div>
   <h2>What would it take to reach 500?</h2>
-  <p>In the base case, at 70% retention, 210 of the 300 people active in month 2 return in month 3. That leaves 290 new active contributors to recruit. At 40% activation, that takes 725 sign-ups. Adjust either assumption to test the workload.</p>
+  <p>Adjust activation and retention to see how many sign-ups each monthly target requires. Both rates are planning assumptions.</p>
   <div class="model">
    <div class="controls">
     <div><label for="activation">Activation <output id="activationValue" for="activation">40%</output></label><input id="activation" type="range" min="20" max="60" value="40" step="1" aria-describedby="activationHelp"><p id="activationHelp">Share of sign-ups with a first accepted video in the same month.</p></div>
     <div><label for="retention">Monthly retention <output id="retentionValue" for="retention">70%</output></label><input id="retention" type="range" min="50" max="90" value="70" step="1" aria-describedby="retentionHelp"><p id="retentionHelp">Share of last month's active contributors who stay active this month.</p></div>
    </div>
+   <p id="month-three">Month 3 · 210 of 300 contributors return. To reach 500, we need 290 new active contributors from 725 sign-ups.</p>
    <table aria-label="Monthly home contributor targets and sign-up requirements">
     <thead><tr><th scope="col">Home contributors</th><th scope="col">Month 1</th><th scope="col">Month 2</th><th scope="col">Month 3</th></tr></thead>
     <tbody><tr><th scope="row">Active at start</th><td id="start-0">0</td><td id="start-1">100</td><td id="start-2">300</td></tr>
 <tr><th scope="row">Lost from prior month</th><td id="cell-0-0">0</td><td id="cell-0-1">30</td><td id="cell-0-2">90</td></tr>
+<tr class="retained"><th scope="row">Retained contributors</th><td id="retained-0">0</td><td id="retained-1">70</td><td id="retained-2">210</td></tr>
 <tr><th scope="row">New active needed</th><td id="cell-1-0">100</td><td id="cell-1-1">230</td><td id="cell-1-2">290</td></tr>
 <tr><th scope="row">Sign-ups needed</th><td id="cell-2-0">250</td><td id="cell-2-1">575</td><td id="cell-2-2">725</td></tr>
 <tr><th scope="row">Sign-ups per week</th><td id="cell-3-0">59</td><td id="cell-3-1">135</td><td id="cell-3-2">170</td></tr>
 <tr><th scope="row">Active target</th><td id="cell-4-0">100</td><td id="cell-4-1">300</td><td id="cell-4-2">500</td></tr></tbody>
    </table>
    <p class="result" id="projection" role="status">1,550 sign-ups over 90 days, including about 170 per week in month 3.</p>
-   <p>Illustrative targets for three 30-day periods. Sign-ups round up. Agency leads still need to register. Reactivating past contributors would reduce the need for new sign-ups.</p>
+   <p>Illustrative targets for three 30-day periods. Monthly and weekly sign-up estimates round up. Leads count only after registration. The model assumes no reactivations after a missed month.</p>
    <button type="button" id="restore">Reset to 40% activation and 70% retention</button>
   </div>
   <details class="extra"><summary>What counts as active and how I'd validate the assumptions</summary>
@@ -340,14 +345,19 @@ details.extra{border-top:1px solid var(--line);border-bottom:1px solid var(--lin
   const a=Number(activation.value),r=Number(retention.value);
   get('activationValue').textContent=a+'%';
   get('retentionValue').textContent=r+'%';
+  activation.setAttribute('aria-valuetext',a+'%');
+  retention.setAttribute('aria-valuetext',r+'%');
   let total=0;
   [100,300,500].forEach((target,i)=>{
-   const start=[0,100,300][i],lost=start*(100-r)/100;
-   const needed=target-start+lost,signups=Math.ceil(needed*100/a);
+   const start=[0,100,300][i],kept=start*r/100,lost=start-kept;
+   get('retained-'+i).textContent=fmt(kept);
+   const needed=target-kept,signups=Math.ceil(needed*100/a);
    total+=signups;
    const weekly=Math.ceil(signups*7/30);
    [lost,needed,signups,weekly].forEach((n,j)=>{get('cell-'+j+'-'+i).textContent=fmt(n)});
-   if(i===2)get('projection').textContent=fmt(total)+' sign-ups over 90 days, including about '+fmt(weekly)+' per week in month 3.';
+   if(i!==2)return;
+   get('month-three').textContent='Month 3 · '+fmt(kept)+' of '+fmt(start)+' contributors return. To reach '+fmt(target)+', we need '+fmt(needed)+' new active contributors from '+fmt(signups)+' sign-ups.';
+   get('projection').textContent=fmt(total)+' sign-ups over 90 days, including about '+fmt(weekly)+' per week in month 3.';
   });
  }
  [activation,retention].forEach(input=>input.addEventListener('input',update));
@@ -376,7 +386,7 @@ details.extra{border-top:1px solid var(--line);border-bottom:1px solid var(--lin
 <section id="sites"><div class="container">
 <div class="eyebrow">Business development</div>
 <h2>From a map pin to a productive site</h2>
-<p>I'd start with owners I know in southern Brazil and visit nearby prospects on the same route. If 1 in 10 qualified conversations leads to a live site, reaching 10 sites takes about 100 conversations. I'd track conversion through first approval and keep a reserve of prospects.</p>
+<p>I'd start with owners I know in southern Brazil and visit nearby prospects on the same route. If one in ten qualified conversations leads to a live site, reaching 10 sites takes about 100 conversations. I'd track conversion through first approval and keep a reserve of prospects.</p>
 <div class="about-rows compact"><div class="about-row"><h3>01 · Find and qualify</h3><p>Match a priority task to a shift where it happens often. Check camera placement, connectivity, upload speed and areas that must stay off camera.</p></div>
 <div class="about-row"><h3>02 · Meet and pilot</h3><p>Ask the owner what could disrupt the shift. Agree on access, consent and compensation terms with Perle. Test one quiet shift with two volunteers and a designated contact.</p></div>
 <div class="about-row"><h3>03 · Validate and expand</h3><p>Review accepted hours and rejected clips with the site lead. Ask workers what got in the way. Fix the setup, confirm a repeat shift, then add workers or locations.</p></div></div>
@@ -520,6 +530,11 @@ function renderTable(city){
 
 function fit(city){
   if (!map) return;
+  markers.forEach((marker,i) => {
+    const visible = city === "all" || P[i][4] === city;
+    if (visible && !map.hasLayer(marker)) marker.addTo(map);
+    if (!visible && map.hasLayer(marker)) marker.remove();
+  });
   const pts = P.filter(p => city === "all" || p[4] === city).map(p => [p[5], p[6]]);
   map.fitBounds(pts, {padding: [30, 30], maxZoom: 14});
 }
@@ -534,12 +549,13 @@ if (window.L) {
     .bindPopup(`<strong>${i + 1}. ${esc(p[0])}</strong><br>${esc(label(p))}<br>${p[3] ? esc(p[3]) + ", " : ""}${esc(p[4])}`)
     .addTo(map));
 } else {
-  document.getElementById("map").innerHTML = "<p style='padding:2rem'>The map could not load. The full list is below.</p>";
+  document.getElementById("map").innerHTML = "<p style='padding:2rem'>The map could not load. Use the city filters to browse the list below.</p>";
 }
 
 document.querySelectorAll(".filters button").forEach(b => b.addEventListener("click", () => {
   document.querySelectorAll(".filters button").forEach(x => x.classList.remove("on"));
   b.classList.add("on");
+  tbody.parentElement.parentElement.scrollTop = 0;
   renderTable(b.dataset.city);
   fit(b.dataset.city);
 }));
