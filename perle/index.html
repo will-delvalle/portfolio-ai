@@ -145,6 +145,37 @@ td{color:var(--text)}
 .contact-links{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2rem}
 footer{padding:2.5rem 0 3rem;border-top:1px solid var(--line);text-align:center}
 footer p{font-size:0.85rem;margin:0 auto}
+
+/* Perle operating plan */
+.nav-links{gap:1.1rem}
+@media(max-width:1150px){.brand .tag{display:none}}
+@media(max-width:960px){.nav-links{display:none}}
+@media(max-width:540px){.nav{gap:.5rem;padding:0 1rem}.nav .btn-small{font-size:.74rem;padding:.5rem .7rem}.brand .name{font-size:.95rem}.container:not(.nav){padding:0 1.2rem}section{padding:3.5rem 0}.hero{padding-top:7rem}}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);list-style:none;gap:1.75rem;margin:2rem 0}
+.flow li{border-top:2px solid var(--accent);padding-top:.8rem;position:relative}
+.flow li:not(:last-child):after{content:'→';position:absolute;right:-1.4rem;top:-.93rem;color:var(--accent)}
+.flow b{display:block;color:var(--accent);font-size:.8rem;margin-bottom:.4rem}
+.flow p,.model p,.compact p{font-size:.97rem}
+.compact{margin-top:2rem}
+.compact .about-row{padding:1rem 0}
+details.extra{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:1.75rem;padding:1rem 0}
+.extra summary{cursor:pointer;color:var(--accent);font-weight:600}
+.extra .two,.extra .about-rows{margin:1rem 0}
+.model{border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:clamp(1rem,3vw,2rem);margin-top:2rem;font-variant-numeric:tabular-nums}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+.controls label{display:block;font-weight:600}
+.controls output{float:right;color:var(--accent)}
+.controls input{display:block;width:100%;accent-color:var(--accent);cursor:pointer;margin:.65rem 0;height:1.5rem}
+.model table{margin:1.4rem 0}
+.model th,.model td{padding:.65rem .4rem;text-align:right}
+.model th:first-child,.model td:first-child{text-align:left}
+.model tbody th{font-weight:500;color:var(--text);text-transform:none;letter-spacing:0;font-size:inherit}
+.model tbody tr:last-child{background:var(--accent-light);font-weight:700;color:var(--accent)}
+.model .result{font-size:1.18rem;color:var(--accent);font-weight:600;max-width:none}
+.model button{background:transparent;border:0;font:inherit;font-size:.88rem;color:var(--accent);text-decoration:underline;cursor:pointer;margin-top:1rem}
+.model p,.compact p,.flow p{color:#525c6b}
+@media(max-width:760px){.controls,.flow{grid-template-columns:1fr;gap:1.15rem}.flow li{padding:0 0 0 1rem;border:0;border-left:2px solid var(--accent)}.flow li:not(:last-child):after{content:''}.flow b{display:inline;margin-right:.5rem}.flow h3{display:inline}.flow p{margin-top:.25rem}.model table{font-size:.85rem}.model thead th{font-size:.68rem;letter-spacing:0}.model td,.model th{padding:.55rem .18rem}.model thead th:not(:first-child){width:18%}.model .result{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -158,7 +189,9 @@ footer p{font-size:0.85rem;margin:0 auto}
     <nav class="nav-links">
       <a href="#challenges">Challenges</a>
       <a href="#plan">Plan</a>
-      <a href="#trust">Trust &amp; safety</a>
+      <a href="#contributors">Contributors</a>
+      <a href="#growth">Calculator</a>
+      <a href="#trust">Trust</a>
       <a href="#map-section">Map</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
@@ -173,7 +206,7 @@ footer p{font-size:0.85rem;margin:0 auto}
   <div class="container">
     <div class="eyebrow">Proposal · Country Lead (Brazil)</div>
     <h1>How I would build Perle's video data collection in Brazil in 90 days</h1>
-    <p class="sub">A plan by Will Del Valle, candidate for the Country Lead (Brazil) role. Built only from public information: Perle's website and its public job postings.</p>
+    <p class="sub">A proposal by Will Del Valle for Country Lead (Brazil), based on Perle's public materials and my experience running field teams and AI data programs.</p>
     <div class="stats">
       <div class="stat"><div class="num">500</div><div class="lbl">people recording at home every month</div></div>
       <div class="stat"><div class="num">10</div><div class="lbl">businesses with workers recording during their shift</div></div>
@@ -182,6 +215,7 @@ footer p{font-size:0.85rem;margin:0 auto}
     <p class="stats-note">Day-90 targets from Perle's job posting. This page shows how I would reach them.</p>
     <div class="hero-ctas">
       <a class="btn btn-primary" href="#plan">See the plan</a>
+      <a class="btn btn-ghost" href="#growth">Test the numbers</a>
       <a class="btn btn-ghost" href="#map-section">See the sample map</a>
     </div>
   </div>
@@ -190,184 +224,169 @@ footer p{font-size:0.85rem;margin:0 auto}
 <section id="challenges">
   <div class="container">
     <div class="eyebrow">What I understood</div>
-    <h2>The real challenges in Brazil, and how I would handle them</h2>
-    <p>Perle pays people to record first-person video of everyday tasks, at home and at work. Robotics companies use this video to train robots.</p>
-    <p>According to the job posting, the app, the payment system and the customer demand are already in place. The Country Lead's job is to bring people and businesses in Brazil into the program, keep them recording, and make sure the hours they deliver are good enough for Perle's customers.</p>
-
-    <div class="rows">
-      <div class="row-head"><span></span><span>The challenge</span><span>How I would handle it</span></div>
-
-      <div class="row">
-        <h3>1. Growing fast, and keeping people active</h3>
-        <p>In contributor programs I have run, the biggest drop is between sign-up and the first accepted work. The next drop comes a few weeks later.</p>
-        <p>Sign-up sessions on video call or in person, daily follow-up with each new person until their first video is accepted, and referrals paid only after the new person's videos are accepted. Every week I check who stopped recording, and why.</p>
-      </div>
-
-      <div class="row">
-        <h3>2. Quality that customers pay for</h3>
-        <p>Only accepted hours have value. Robotics customers need the right tasks, in real places, recorded the right way.</p>
-        <p>I start from Perle's own examples of accepted and rejected videos, review samples myself every day, and track accepted hours by task against the tasks Perle needs most.</p>
-      </div>
-
-      <div class="row">
-        <h3>3. Getting businesses to say yes</h3>
-        <p>Owners worry about disruption, customer privacy and labor rules.</p>
-        <p>Small pilots in quiet shifts. Recording only in areas agreed with the owner, with no customers on camera. Voluntary participation, with consent forms under Brazil's data protection law (LGPD), and a simple agreement approved by Perle. What owners get: their team earns extra pay for work they already do, at no cost to the business. I would confirm the exact terms with Perle.</p>
-      </div>
-
-      <div class="row">
-        <h3>4. Trust and fraud</h3>
-        <p>Many Brazilians have seen WhatsApp scams that pay small amounts for tasks and then ask for a deposit. Paying by the hour also attracts people who try to game the system.</p>
-        <p>A real local contact, with a name and a LinkedIn profile people can look up, official links only, and one message repeated in every session: <strong>you never pay anything to join.</strong> For fraud, I would use clear checks at sign-up, in every upload and in every payment. See <a href="#trust">Trust and safety</a> below.</p>
-      </div>
-
-      <div class="row">
-        <h3>5. Hardware in the field</h3>
-        <p>Today the camera is the contributor's own phone, worn on a headstrap that Perle pays for. Perle accepts an iPhone 11, Pixel 6, Galaxy S21 or newer, and most phones sold in Brazil are cheaper models. Perle's WhisperMind page also describes a wearable rig, used by trained operators, with depth, motion and force sensors.</p>
-        <p>Check the phone model at sign-up and, if Perle approves the cost, keep a few phones from Perle's list at business sites. If these rigs come to Brazil, I can handle import and certification, setup, maintenance and operator training. I have imported equipment and cleared it with Brazil's telecom regulator before.</p>
-      </div>
-    </div>
-  </div>
+<h2>What could slow the launch in Brazil?</h2>
+<p>Perle already has the app, payments and customer demand. I'd focus on getting people through their first accepted recording and keeping them productive.</p>
+<div class="rows"><div class="row-head"><span></span><span>The challenge</span><span>My first move</span></div>
+<div class="row"><h3>Activation</h3><p>Interested people can stall before their first upload.</p><p>Give each lead a named owner and track the <a href="#contributors">next step</a> daily.</p></div>
+<div class="row"><h3>Quality</h3><p>A long recording can miss the task the customer needs.</p><p>Show accepted and rejected examples, then check a short practice clip.</p></div>
+<div class="row"><h3>Business access</h3><p>Owners worry about privacy and disruption.</p><p>Agree on recording zones and test a <a href="#sites">small pilot</a> away from customers.</p></div>
+<div class="row"><h3>Trust</h3><p>Paid tasks on WhatsApp can look like scams.</p><p>Provide a verifiable local contact and official links. Make clear that joining is free.</p></div>
+<div class="row"><h3>Equipment</h3><p>A phone or a slow connection can block a whole shift.</p><p>Check compatibility and test an upload on site. If Perle deploys WhisperMind sensor rigs, I'd coordinate setup and operator training.</p></div>
+</div></div>
 </section>
 
 <section id="plan">
   <div class="container">
     <div class="eyebrow">The plan</div>
     <h2>The first 90 days</h2>
-    <p>People can record at home anywhere in Brazil from week one. Business sites start in southern Brazil, where I already know many business owners, and then follow Perle's demand anywhere in Brazil. I travel wherever it is needed.</p>
+<p>Launch home recording nationwide. Start business pilots in the South, where I know owners, then travel wherever the highest-priority tasks are.</p>
 
     <div class="steps">
       <div class="step">
         <div class="when">Before day 1</div>
-        <div><p><strong>The map is ready.</strong> A list of businesses where the tasks Perle needs happen every day, organized into visit routes. See the sample map below.</p></div>
+<div><p><strong>Map the first routes.</strong> I've mapped 50 potential sites for kitchen work. Before outreach, I'd confirm priority tasks and pay rules, request dashboard access and review sample clips.</p></div>
       </div>
       <div class="step">
         <div class="when">Days 1 to 7</div>
-        <div><p><strong>I start by recording myself.</strong> I install the app and record my own videos, to see where people get stuck. I run the first sign-up session, visit the first businesses and start hiring ambassadors.</p>
+<div><p><strong>Test the process myself.</strong> Record and upload, run the first onboarding session with agency leads, visit owners and recruit ambassadors.</p>
         <div class="target">Target: 20 active people, 1 business recording</div></div>
       </div>
       <div class="step">
         <div class="when">By day 30</div>
-        <div><p><strong>The routine starts.</strong> Weekly sign-up sessions, daily follow-up with new people, and new businesses visited every week.</p>
+<div><p><strong>Build a weekly routine.</strong> Run sign-up sessions, review stalled accounts daily and visit new prospects each week.</p>
         <div class="target">Target: 100 active people, 3 businesses, 2 ambassadors</div></div>
       </div>
       <div class="step">
         <div class="when">By day 60</div>
-        <div><p><strong>The team grows.</strong> Ambassadors run the weekly sign-up sessions with a written script. This gives me more time for quality checks and new businesses.</p>
+<div><p><strong>Hand over onboarding.</strong> Ambassadors lead sessions using a shared guide. I sample their results and focus on quality and closing new sites.</p>
         <div class="target">Target: 300 active people, 6 businesses, 4 ambassadors</div></div>
       </div>
       <div class="step">
         <div class="when">By day 90</div>
-        <div><p><strong>Targets met, ready to grow.</strong> Ambassadors run the weekly sign-up sessions on their own, as the job posting asks. I keep leading the operation: quality, new businesses and growth. A written playbook is ready to open new cities or new types of business.</p>
+<div><p><strong>Prepare to expand.</strong> All five ambassadors are trained and producing. Weekly sessions run independently, with a playbook for opening the next city.</p>
         <div class="target">Target: 500 active people, 10 businesses, 5 ambassadors</div></div>
       </div>
     </div>
 
-    <h3 style="margin-top:3.5rem">How I would run it, every day, week and month</h3>
-    <div class="rhythm">
-      <div>
-        <div class="k">Every day</div>
-        <ul>
-          <li>I review a sample of accepted and rejected videos myself</li>
-          <li>I check new sign-ups and who still needs a first accepted video</li>
-          <li>I solve what blocks the ambassadors</li>
-        </ul>
-      </div>
-      <div>
-        <div class="k">Every week</div>
-        <ul>
-          <li>A scorecard for each ambassador: sign-ups, first accepted videos, active people</li>
-          <li>A visit or call to every business site</li>
-          <li>One report to Perle from the dashboard, with no slides: active people (new and returning), businesses recording, accepted hours by task, cost per accepted hour, and the top 3 problems with what I am doing about them</li>
-        </ul>
-      </div>
-      <div>
-        <div class="k">Every month</div>
-        <ul>
-          <li>Compare accepted hours by task with what Perle needs most, and move effort to the biggest gaps</li>
-          <li>Decide the next type of business or the next region to open</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="two">
-      <div>
-        <h3>Words used in this plan</h3>
-        <ul>
-          <li><strong>Active person</strong>Someone recording at home with at least one accepted video in the last 30 days. Workers at business sites count toward the 10 businesses, not the 500. I would also track how many people reach 10 hours a week, the amount Perle's contributor posting prefers.</li>
-          <li><strong>Business recording</strong>A business whose workers recorded accepted video in the last 30 days.</li>
-          <li><strong>Ambassador</strong>A local person who runs sign-up sessions and visits businesses. The job posting describes this team as paid on results.</li>
-          <li><strong>Accepted hour</strong>One hour of video that passed Perle's review. The targets count people, as the job posting does. I would judge every channel by its cost per accepted hour.</li>
-        </ul>
-      </div>
-      <div>
-        <h3>How 500 adds up</h3>
-        <p style="font-size:1rem">My assumptions: 4 in 10 people who sign up reach a first accepted video, and 3 in 10 active people stop each month.</p><p style="font-size:1rem">To grow from 300 to 500 in the last month: about 90 of the 300 will stop, so I need about 290 new active people. At 4 in 10, that is about 725 sign-ups, or 170 a week, from the media agency's leads, referrals and the ambassadors. If 1 in 10 owners says yes, 10 businesses need about 100 conversations.</p>
-        <p style="font-size:1rem">In week two, I replace my assumptions with Perle's real numbers.</p>
-        <h3 style="margin-top:2rem">To start fast, in week one I would ask Perle for</h3>
-        <ul>
-          <li>Examples of accepted and rejected videos for each task</li>
-          <li>Access to the contributor dashboard</li>
-          <li>The pay rules for contributors in Brazil</li>
-          <li>The list of tasks with the biggest gaps right now</li>
-        </ul>
-      </div>
-    </div>
-  </div>
+<details class="extra"><summary>How I'd manage the team and report to HQ</summary>
+<div class="rhythm"><div><h3>Daily</h3><p>Sample accepted and rejected clips, check first uploads and resolve ambassador blockers.</p></div>
+<div><h3>Weekly</h3><p>Contact every site. Send HQ one dashboard update with new and returning contributors, live sites, accepted hours by task, costs and the top three fixes.</p></div>
+<div><h3>Monthly</h3><p>Compare demand with accepted hours. Shift recruiting toward missing tasks and decide which location to open next.</p></div></div></details>
+</div></section>
+<section id="contributors">
+ <div class="container">
+  <div class="eyebrow">Contributor acquisition &amp; retention</div>
+  <h2>From first contact to weekly recordings</h2>
+  <p>I'd use Perle's CRM or start with a simple tracker. Each interested person gets an owner, a next action and a follow-up date. I'd track which channels bring people back for a second week of accepted work.</p>
+  <ol class="flow">
+   <li><b>01</b><h3>Find a fit</h3><p>Combine agency leads with referrals, university groups and local events. Check task interest, phone compatibility and permission to follow up.</p></li>
+   <li><b>02</b><h3>Get started</h3><p>Invite people to a weekly session. Walk through registration, Perle's ID check and a short practice recording with both hands in frame.</p></li>
+   <li><b>03</b><h3>Get approved</h3><p>Stop reminders at upload. If a clip is rejected, explain the reviewer's feedback and help the contributor try again.</p></li>
+   <li><b>04</b><h3>Keep recording</h3><p>After approval, suggest a relevant next task. Check for declining activity weekly. Ask what changed and offer help before people drop out.</p></li>
+  </ol>
+  <h3>How I'd use AI on WhatsApp</h3>
+  <p>Say someone registers but never uploads. With their permission, an assistant asks where they got stuck. If the issue is camera placement, it shares an approved example. If that doesn't work, an ambassador takes over with the context already in hand.</p>
+  <details class="extra"><summary>Follow-up rules, reactivation and human support</summary>
+   <div class="about-rows compact">
+    <div class="about-row"><h3>Daily follow-up</h3><p>Review stalled sign-ups daily. Use approved guidance for common questions in groups and private messages for individual support. Automate stage changes where Perle's systems allow it.</p></div>
+    <div class="about-row"><h3>Return visits</h3><p>If a contributor is busy, agree on a better time. If tasks are a poor fit, offer a different one when available. Cap reminders, respect opt-outs and measure who returns with accepted work.</p></div>
+    <div class="about-row"><h3>Human decisions</h3><p>Route identity checks, payments, disputes and sensitive cases to authorized staff through Perle's official channels. Keep ID documents out of chat and the lead tracker.</p></div>
+    <div class="about-row"><h3>Referrals</h3><p>Invite consistent contributors to refer others. If Perle approves incentives, tie them to verified, accepted work and review suspicious patterns before payout.</p></div>
+   </div>
+  </details>
+ </div>
 </section>
-
+<section id="growth">
+ <div class="container">
+  <div class="eyebrow">Growth calculator</div>
+  <h2>What would it take to reach 500?</h2>
+  <p>In the base case, at 70% retention, 210 of the 300 people active in month 2 return in month 3. That leaves 290 new active contributors to recruit. At 40% activation, that takes 725 sign-ups. Adjust either assumption to test the workload.</p>
+  <div class="model">
+   <div class="controls">
+    <div><label for="activation">Activation <output id="activationValue" for="activation">40%</output></label><input id="activation" type="range" min="20" max="60" value="40" step="1" aria-describedby="activationHelp"><p id="activationHelp">Share of sign-ups with a first accepted video in the same month.</p></div>
+    <div><label for="retention">Monthly retention <output id="retentionValue" for="retention">70%</output></label><input id="retention" type="range" min="50" max="90" value="70" step="1" aria-describedby="retentionHelp"><p id="retentionHelp">Share of last month's active contributors who stay active this month.</p></div>
+   </div>
+   <table aria-label="Monthly home contributor targets and sign-up requirements">
+    <thead><tr><th scope="col">Home contributors</th><th scope="col">Month 1</th><th scope="col">Month 2</th><th scope="col">Month 3</th></tr></thead>
+    <tbody><tr><th scope="row">Active at start</th><td id="start-0">0</td><td id="start-1">100</td><td id="start-2">300</td></tr>
+<tr><th scope="row">Lost from prior month</th><td id="cell-0-0">0</td><td id="cell-0-1">30</td><td id="cell-0-2">90</td></tr>
+<tr><th scope="row">New active needed</th><td id="cell-1-0">100</td><td id="cell-1-1">230</td><td id="cell-1-2">290</td></tr>
+<tr><th scope="row">Sign-ups needed</th><td id="cell-2-0">250</td><td id="cell-2-1">575</td><td id="cell-2-2">725</td></tr>
+<tr><th scope="row">Sign-ups per week</th><td id="cell-3-0">59</td><td id="cell-3-1">135</td><td id="cell-3-2">170</td></tr>
+<tr><th scope="row">Active target</th><td id="cell-4-0">100</td><td id="cell-4-1">300</td><td id="cell-4-2">500</td></tr></tbody>
+   </table>
+   <p class="result" id="projection" role="status">1,550 sign-ups over 90 days, including about 170 per week in month 3.</p>
+   <p>Illustrative targets for three 30-day periods. Sign-ups round up. Agency leads still need to register. Reactivating past contributors would reduce the need for new sign-ups.</p>
+   <button type="button" id="restore">Reset to 40% activation and 70% retention</button>
+  </div>
+  <details class="extra"><summary>What counts as active and how I'd validate the assumptions</summary>
+   <div class="two">
+    <div><h3>Working definitions</h3><ul>
+    <li><strong>Home contributor</strong>At least one accepted home video in 30 days. I'd confirm Perle's threshold and track progress toward 10 recorded hours per week separately from accepted hours.</li>
+    <li><strong>Live business</strong>Workers produced accepted footage on shift in the past 30 days. On-shift work counts toward sites, outside the home target.</li>
+    </ul></div>
+    <div><h3>When I'd update the model</h3><ul>
+    <li><strong>Week 2</strong>Compare sign-ups, uploads and first approvals by channel. Check review delays before treating pending submissions as drop-offs.</li>
+    <li><strong>After a full return window</strong>Measure how many contributors from one month deliver accepted work in the next. Replace the retention estimate as those results arrive.</li></ul></div>
+   </div>
+  </details>
+ </div>
+</section>
+<script>(function(){
+ const get=id=>document.getElementById(id);
+ const activation=get('activation'), retention=get('retention');
+ const fmt=n=>n.toLocaleString('en-US');
+ function update(){
+  const a=Number(activation.value),r=Number(retention.value);
+  get('activationValue').textContent=a+'%';
+  get('retentionValue').textContent=r+'%';
+  let total=0;
+  [100,300,500].forEach((target,i)=>{
+   const start=[0,100,300][i],lost=start*(100-r)/100;
+   const needed=target-start+lost,signups=Math.ceil(needed*100/a);
+   total+=signups;
+   const weekly=Math.ceil(signups*7/30);
+   [lost,needed,signups,weekly].forEach((n,j)=>{get('cell-'+j+'-'+i).textContent=fmt(n)});
+   if(i===2)get('projection').textContent=fmt(total)+' sign-ups over 90 days, including about '+fmt(weekly)+' per week in month 3.';
+  });
+ }
+ [activation,retention].forEach(input=>input.addEventListener('input',update));
+ get('restore').addEventListener('click',()=>{activation.value=40;retention.value=70;update()});
+ update();
+})();</script>
+<section id="efficiency"><div class="container">
+<div class="eyebrow">Operational efficiency</div>
+<h2>Where I'd spend the next dollar</h2>
+<p>Before buying more leads, I'd compare the cost of getting another accepted hour through recruitment, better onboarding or bringing people back. I'd compare similar tasks and prioritize gaps in customer demand.</p>
+<div class="about-rows compact"><div class="about-row"><h3>Acquisition</h3><p>Compare cost per newly active contributor by source. If uploads stall, check time to first accepted video and first-submission acceptance before increasing spend.</p></div>
+<div class="about-row"><h3>Retention</h3><p>Track 30-day retention and accepted hours per active contributor. A channel can bring in plenty of people who record only once.</p></div>
+<div class="about-row"><h3>Field productivity</h3><p>Compare cost per live site, new active contributors and accepted hours per ambassador. Coach the team on the step where people drop out.</p></div>
+<div class="about-row"><h3>Cost per accepted hour</h3><p>Divide relevant costs, including media, field staff, payouts, travel and equipment allocation, by hours that pass review. Report home and business costs separately.</p></div></div>
+</div></section>
 <section id="trust">
   <div class="container">
     <div class="eyebrow">Trust and safety</div>
-    <h2>How I would keep fraud out</h2>
-    <p>At Scale AI and Pareto AI, as a project manager, I flagged fraud cases and worked them with the Trust and Safety teams: time abuse (the same time logged on every task), copied or AI-generated answers, duplicate accounts, and people who failed test tasks with known answers. I also scheduled video calls to confirm that contributors were real people. For video, the same ideas apply. These are the checks I would use:</p>
-
-    <div class="rhythm">
-      <div>
-        <div class="k">At sign-up</div>
-        <ul>
-          <li>ID check with a selfie, with the person's consent under Brazil's data protection law (LGPD), so the person who records is the person who signed up</li>
-          <li>One person, one account: the same tax ID (CPF), Pix payment key or phone number on two accounts is flagged for review</li>
-          <li>A person reviews the first hours of video from every new account before the first payment</li>
-        </ul>
-      </div>
-      <div>
-        <div class="k">In every upload</div>
-        <ul>
-          <li>Repeats: I would catch the same video uploaded twice, or a clip copied from another account, by comparing files and frames</li>
-          <li>Idle video: a camera recording while no task is happening is the video version of time abuse, and it is not paid</li>
-          <li>Privacy: video showing children, other people's faces or private documents is flagged, so it can be blurred or removed before it reaches a customer</li>
-          <li>Random spot checks, including a short live call to see the setup and the person recording</li>
-        </ul>
-      </div>
-      <div>
-        <div class="k">In payments and referrals</div>
-        <ul>
-          <li>Warning signs: the same session length every time, or many hours uploaded at once. Several accounts on one device are flagged for review, not blocked, since families can share a phone</li>
-          <li>Referral rings: groups of new accounts that refer each other are checked before any referral is paid</li>
-          <li>Payment only to an account in the contributor's own name</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="report">
-      <h3>When something looks wrong</h3>
-      <ol>
-        <li>Hold payment only for the flagged hours, not the whole account.</li>
-        <li>A person reviews the evidence and talks to the contributor.</li>
-        <li>Then pay, warn or remove, and share the pattern with Perle's team, so the next case is caught earlier.</li>
-      </ol>
-    </div>
-  </div>
-</section>
-
+<h2>Protect contributors and the data</h2>
+<p>At Scale and Pareto, I worked with Trust &amp; Safety on duplicate accounts, time abuse and identity concerns. For video, I'd use three checks.</p>
+<div class="rhythm">
+<div><div class="k">At sign-up</div><p>Use Perle's identity process and explain consent in Portuguese. Review shared account details carefully, since families can share a phone.</p></div>
+<div><div class="k">At upload</div><p>Check for reused clips and idle footage. Flag bystanders, children and private documents for approved redaction or removal before delivery.</p></div>
+<div><div class="k">Before payout</div><p>Review suspicious referral patterns and unusual session lengths. Give contributors a chance to explain and escalate disputed hours under Perle's rules.</p></div>
+</div></div></section>
+<section id="sites"><div class="container">
+<div class="eyebrow">Business development</div>
+<h2>From a map pin to a productive site</h2>
+<p>I'd start with owners I know in southern Brazil and visit nearby prospects on the same route. If 1 in 10 qualified conversations leads to a live site, reaching 10 sites takes about 100 conversations. I'd track conversion through first approval and keep a reserve of prospects.</p>
+<div class="about-rows compact"><div class="about-row"><h3>01 · Find and qualify</h3><p>Match a priority task to a shift where it happens often. Check camera placement, connectivity, upload speed and areas that must stay off camera.</p></div>
+<div class="about-row"><h3>02 · Meet and pilot</h3><p>Ask the owner what could disrupt the shift. Agree on access, consent and compensation terms with Perle. Test one quiet shift with two volunteers and a designated contact.</p></div>
+<div class="about-row"><h3>03 · Validate and expand</h3><p>Review accepted hours and rejected clips with the site lead. Ask workers what got in the way. Fix the setup, confirm a repeat shift, then add workers or locations.</p></div></div>
+</div></section>
 <section id="map-section">
   <div class="container">
     <div class="eyebrow">Sample map</div>
     <h2>A sample map for one task: kitchen prep</h2>
-    <p>This shows how I find businesses for a task. As an example, I picked kitchen prep: cutting, cooking, baking, plating and cleaning, in 50 restaurants and bakeries.</p>
-    <p><strong>The same method works for any task or type of business:</strong> workshops, factories, supermarkets, farms, carpentry or landscaping. As soon as I know which tasks Perle needs most, I map those instead.</p>
-    <span class="note">Not contacted yet. This is a sample list, not a list of partners.</span>
+<p>These 50 restaurants and bakeries illustrate where I'd look for cutting, baking, plating and cleaning. I'd repeat the search for other priority tasks in workshops, factories, shops or farms.</p>
+<span class="note">Sample prospects only. None have been contacted or signed.</span>
 
     <div class="filters" role="group" aria-label="Filter by city">
       <button data-city="Santa Cruz do Sul" class="on">Santa Cruz do Sul (25)</button>
@@ -392,26 +411,12 @@ footer p{font-size:0.85rem;margin:0 auto}
 <section id="about">
   <div class="container">
     <div class="eyebrow">About me</div>
-    <h2>Why me, in short</h2>
-    <p>This role has two parts: working with people and businesses in the real world, and running AI data projects with high quality. I have done both.</p>
-    <div class="about-rows">
-      <div class="about-row">
-        <h3>Field operations, before AI</h3>
-        <p>For 20 years I ran my own IT and electrical infrastructure company in Brazil, delivering for multinationals such as Yara, Nexteer Automotive, Taurus and TK Elevator. Running my own company taught me to think like an owner: the client, the budget and the delivery, all at once. My teams worked inside factories, airports and data centers, and I won clients in person. I also owned a pub and a restaurant, so I know how a restaurant kitchen works.</p>
-      </div>
-      <div class="about-row">
-        <h3>AI data operations</h3>
-        <p>After the pandemic, I moved my career into remote AI work. I started at Scale AI as a freelance contributor on Remotasks, doing tasks myself. Remotasks and Outlier are Scale's gig platforms for AI work, so what followed was supply-side work: recruiting contributors, getting them to their first accepted task and keeping them active. Scale then promoted me to team lead, running projects end to end: 30+ generative AI projects with 400+ experts. At Pareto AI, I was promoted to Senior Project Manager and led the company's largest program, for a frontier AI lab. I owned the budget, the client relationship, expert recruiting and onboarding, quality and payments, and worked with Trust and Safety to keep fraud out. In total, I have coordinated more than 1,500 experts.</p>
-      </div>
-      <div class="about-row">
-        <h3>Technical</h3>
-        <p>Bachelor's degree in Information Systems and a technical degree in electronics. Registered electronics technician in Brazil, with technical projects registered in my name, so cameras, sensors and field hardware are familiar ground. At Scale AI I completed the robotics data training: reviewing videos of a robot arm doing household tasks. I also built and ran an Ethereum mining operation with about 30 GPUs, including the power and cooling.</p>
-      </div>
-      <div class="about-row">
-        <h3>Languages</h3>
-        <p>Portuguese (native), English (fluent, C1), Spanish (conversational). I have worked remotely with US teams every day at Scale AI and Pareto AI.</p>
-      </div>
-    </div>
+<h2>Why I can build this operation</h2>
+<div class="about-rows compact"><div class="about-row"><h3>Business &amp; leadership</h3><p>For 20 years I ran FORTH, an IT and electrical infrastructure company in Brazil. I won contracts in person and led teams of up to 15 employees in factories, airports and data centers. I also ran a pub and a restaurant.</p></div>
+<div class="about-row"><h3>AI data operations</h3><p>At Scale AI, I managed contributor pipelines across 30+ projects with 400+ experts. At Pareto AI, I became a Senior Project Manager and led a major program for a frontier lab, overseeing recruiting, quality, delivery and budget. Across my AI career, I've coordinated 1,500+ experts.</p></div>
+<div class="about-row"><h3>Field technology</h3><p>I'm a registered electronics technician in Brazil with projects registered in my name and a bachelor's degree in Information Systems. I can troubleshoot hardware and networks on site and train teams to resolve recurring issues. At Scale, I completed robotics training that involved reviewing footage of robotic arms performing household tasks.</p></div>
+<div class="about-row"><h3>Operational automation</h3><p>I built a CRM for a Brazilian retail business using AI-assisted development to track leads and follow-ups. In AI operations, I built tools for attendance, payment reviews and cost tracking.</p></div></div>
+<p style="margin-top:1.5rem">Native Portuguese, fluent English and conversational Spanish. I've worked daily with US teams at Scale and Pareto.</p>
     <div style="margin-top:2.5rem"><a class="btn btn-ghost" href="/">Full background, projects and courses ↗</a></div>
   </div>
 </section>
