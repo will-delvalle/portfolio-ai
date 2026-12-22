@@ -390,6 +390,10 @@ table,.box,article,.steps li,.nums{break-inside:avoid}.board{box-shadow:none;bor
  .board .box summary{font-size:13px;gap:6px}
 }
 
+@media(max-width:1120px){.lane{grid-template-columns:132px minmax(0,1fr) 42px}}
+@media(max-width:540px){.lane{grid-template-columns:124px minmax(0,1fr) 39px}}
+@media(max-width:350px){header .wrap{gap:6px}.brand{gap:6px;font-size:15px}.brand span{padding-left:6px}#menu{gap:5px;font-size:13px}}
+
 </style>
 </head>
 
@@ -482,7 +486,7 @@ table,.box,article,.steps li,.nums{break-inside:avoid}.board{box-shadow:none;bor
   <div class="narrative">
    <div class="label">01 &nbsp; First week</div>
    <h2>Where can we deliver more hours this week?</h2>
-   <p class="intro">I’ve completed WhisperMind’s contributor onboarding. My first priority would be to identify businesses that are already close to recording. A stalled application or an idle shift could deliver useful footage while new agreements are still in progress.</p>
+   <p class="intro">I’ve completed WhisperMind’s contributor onboarding. My first priority would be to identify businesses that are already close to recording. Helping an owner finish an application or restart a paused shift could bring in footage while I negotiate new agreements.</p>
    <div class="quote"><span class="over">My first questions for Product Ops</span>Which activities are hardest to source? How many hours does Brazil need to deliver by the next deadline, and what counts toward it?</div>
    <div class="fast">
     <h3>Accelerating existing production</h3>
@@ -496,7 +500,7 @@ table,.box,article,.steps li,.nums{break-inside:avoid}.board{box-shadow:none;bor
    </div>
   </div>
   <ol class="steps">
-   <li><div class="over">Day 1</div><h3>Follow up on open applications</h3><p>Review the commercial pipeline with Perle’s team. Assign each opportunity an owner, a next step and a date. Check that new applications are assigned for a call within one business day, as the partner form promises.</p></li>
+   <li><div class="over">Day 1</div><h3>Follow up on open applications</h3><p>Review the commercial pipeline with Perle’s team. Assign each opportunity an owner, a next step and a date. Coordinate with the team so each new applicant gets the call promised on the partner form within one business day.</p></li>
    <li><div class="over">Days 1–5</div><h3>Reach decision-makers through my network</h3><p>I’d lead the first visits in Rio Grande do Sul and qualify opportunities nationwide from day one. A short call establishes who can approve access, which tasks fit and how many workers would like to participate.</p></li>
    <li><div class="over">Days 3–7</div><h3>Run the first authorized pilot</h3><p>Confirm pilot terms, permissions and devices before travel. Where possible, combine the site assessment and supervised test in one visit. Verify the upload and schedule a review with the supervisor before leaving.</p></li>
    <li><div class="over">End of week one</div><h3>Report readiness and expected delivery</h3><p>I’d report hours accepted, footage still in review and capacity by site. For each decision HQ needs to make, I’d show the potential gain, the resources required and when the team could deliver it.</p></li>
@@ -723,7 +727,7 @@ function healthStrip(m){
 }
 function forecastDetails(d,m){
  const base=calculate(d,0),high=calculate(d,1);
- return '<details><summary>Forecast assumptions and scenarios</summary><p>Each recurring partner contributes its scheduled workers × 4 eligible hours per day × 20 workdays × utilization × acceptance. Utilization is the share of planned time workers actually submit. Acceptance is the share of submitted hours expected to pass review.</p>'+
+ return '<details><summary>Forecast assumptions and scenarios</summary><p>For each recurring partner, multiply scheduled workers by 4 eligible hours a day, 20 workdays, utilization and acceptance. Utilization is the share of scheduled recording hours actually submitted. Acceptance is the share of submitted hours expected to pass review.</p>'+
  table(['Scenario','Utilization','Acceptance','Existing partners'],[['Conservative','90%','90%',hours(base.current)],['High performance',pct(high.util),pct(high.accept),hours(high.current)]])+
  '<p><strong>Selected scenario.</strong> '+m.workers+' workers × 4 h × 20 days × '+pct(m.util)+' × '+pct(m.accept)+' = '+fmt(Number(m.activeRaw.toFixed(1)))+' h before rounding.</p>'+
  '<p><strong>New deployments.</strong> '+d.rampDays.length+' signed businesses have '+sum(d.rampDays)+' scheduled site-days between them, with 8 volunteers per site. At 4 hours per day and an 80% combined yield for new teams, that adds '+fmt(Number(m.rampRaw.toFixed(1)))+' h before rounding. The same launch schedule applies in both scenarios.</p>'+
@@ -818,7 +822,7 @@ function recovery(d){
  '<p class="subtle">The same '+fmt(o.shared)+' eligible hours require both a phone and a second shift. Subtracting '+hours(o.overlap)+' once leaves '+hours(o.net)+' of potential output. No other overlap is assumed.</p>')+
  box('Monthly follow-up queue','<p>Ordered by missed months, then projected share of target. Select a partner to open its action on the field map.</p><div class="queue">'+queue+'</div>')+'</div>'+
  callout('What I’d authorize first','I’d protect existing commitments, test the lowest-cost fix and compare added accepted hours per dollar. I’d ask HQ to approve equipment or extra staffing before committing funds. Only confirmed shifts enter the forecast, after checking for overlap by site, worker and time.')+
- extra('How monthly health works',healthHelp)+extra('How I’d verify the gain','The example assumes a full four-week run after each fix is in place. The deadlines above are for the first action. I’d check capacity daily against the original schedule, isolate any gains already in the forecast and report incremental accepted hours after review. A change that only protects scheduled output counts as recovery, with zero added capacity.');
+ extra('How monthly health works',healthHelp)+extra('How I’d verify the gain','The example assumes four weeks of operation after each fix is in place. The deadlines above are for the first action. I’d check capacity daily against the original schedule, isolate any gains already in the forecast and report incremental accepted hours after review. A change that only protects scheduled output counts as recovery, with zero added capacity.');
 }
 const views=[production,acquisition,mapView,ambassadors,recovery];
 function paint(){
