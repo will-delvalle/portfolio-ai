@@ -193,6 +193,16 @@ details p{font-size:15px;padding-bottom:18px}
 footer{background:var(--pale);font-size:13px;color:var(--grey);padding:25px 0;border-top:1px solid var(--line)}
 footer .row{flex-wrap:wrap}
 footer a{font-weight:600}
+.pair .tableBox table{font-size:13px}
+.pair .tableBox td,.pair .tableBox th{padding:11px 8px}
+.places button{min-width:0}
+.pin{width:30px;height:30px}
+.atlas{max-width:405px}
+@media(min-width:791px) and (max-width:1120px){
+ .pair{grid-template-columns:1fr 1.18fr}
+ .pair .tableBox td,.pair .tableBox th{font-size:12px;padding:11px 5px}
+ .lane{grid-template-columns:132px 1fr 36px;font-size:13px}
+}
 @media(max-width:970px){
 .heroGrid{grid-template-columns:1.16fr 1fr}
 .hero .btn{padding:13px;font-size:14px;gap:7px}
@@ -200,7 +210,8 @@ footer a{font-weight:600}
 .nums span{font-size:14px}
 .tcols,.split{gap:5%;grid-template-columns:1fr 1fr}
 .kpi{gap:9px}.kpi .box{padding:13px}
-.pair{grid-template-columns:1fr 1fr}
+.pair{grid-template-columns:minmax(0,1fr)}
+.field{max-height:455px}
 .lane{grid-template-columns:135px 1fr 36px;font-size:13px;gap:6px}
 .box{padding:15px}
 th,td{padding:11px 12px}
@@ -226,7 +237,7 @@ h1{font-size:clamp(39px,7.6vw,54px);max-width:18ch}
 .dark .titleRow,.after{padding:0 2.2%}
 .kpi{grid-template-columns:1fr 1fr}
 .kpi b{font-size:27px}
-.pair,.tri{gap:10px}
+.pair,.tri{gap:10px}.pair{grid-template-columns:minmax(0,1fr)}
 .bar,.tabs{padding-inline:16px}
 #panel{padding:12px}
 .lane{grid-template-columns:155px 1fr 40px}
@@ -262,6 +273,12 @@ thead th{font-size:12px}
 .board th,.board td{font-size:12px;padding:10px 6px;overflow-wrap:anywhere}
 .board table{table-layout:fixed}
 .board th:first-child{width:34%}
+.pair .tableBox td,.pair .tableBox th{font-size:12px;padding:11px 4px}
+.pair .tableBox th:first-child{width:33%}
+.pair .tableBox tr th:last-child{width:25%}
+.atlas{max-width:405px}
+.field{padding:4px}
+#location select{font-size:16px}
 .board .note,.subtle,.kpi span{font-size:12px}
 .kpi .box{padding:11px}.kpi b{font-size:23px}.kpi small{font-size:11px}
 .box{padding:13px}
@@ -271,6 +288,10 @@ thead th{font-size:12px}
 .pin{width:26px;height:26px;font-size:11px}
 .places button{font-size:12px;padding:8px}
 .lane{grid-template-columns:130px 1fr 32px;font-size:12px}
+}
+@media(max-width:370px){
+ .pin{width:23px;height:23px}
+ .pair .tableBox th,.pair .tableBox td{font-size:11px;padding:9px 3px}
 }
 @media(max-width:390px){
 .actions{display:grid;grid-template-columns:1fr}
@@ -400,6 +421,7 @@ table,.box,article,.steps li,.nums{break-inside:avoid}.board{box-shadow:none;bor
     <div class="tableBox"><table class="milestones" aria-label="Proposed commercial milestones"><thead><tr><th scope="col">Operating targets</th><th scope="col">Day 30</th><th scope="col">Day 60</th><th scope="col">Day 90</th></tr></thead>
     <tbody><tr><th scope="row">Businesses identified</th><td>250</td><td>600</td><td>1,000</td></tr><tr><th scope="row">Businesses approached</th><td>100</td><td>250</td><td>450</td></tr><tr><th scope="row">Decision-maker conversations</th><td>50</td><td>120</td><td>200</td></tr><tr><th scope="row">Qualified businesses</th><td>25</td><td>60</td><td>100</td></tr><tr><th scope="row">Site assessments</th><td>12</td><td>30</td><td>55</td></tr><tr><th scope="row">Pilots started</th><td>7</td><td>20</td><td>40</td></tr><tr><th scope="row">Commercial agreements</th><td>5</td><td>15</td><td>30</td></tr><tr class="em"><th scope="row">Recurring partners</th><td>3</td><td>10</td><td>20</td></tr><tr><th scope="row">Productive ambassadors</th><td>1</td><td>3</td><td>5</td></tr></tbody></table></div>
     <p class="note">Cumulative business counts through signed agreements. Recurring partners and productive ambassadors are active at each checkpoint. Each business counts once, even with multiple sites.</p>
+    <details><summary>How I’d reach 450 businesses</summary><p>I’d target 100 new contacts in month one, 150 in month two and 200 in month three. Over 90 days, I’d aim for 180 through my outreach, 110 through ambassadors, 90 through community referrals and 70 through business associations. I’d check conversion by source weekly and move effort toward channels producing repeat shifts.</p></details>
    </div>
    <div class="road">
     <article><div class="over">Days 1–30</div><h3>Lead the first deployments</h3><p>I’d personally negotiate the first agreements, measure the time to the first accepted hour and train a local ambassador alongside me. We’d compare the first seven pilots to see which tasks, shifts and sites are worth repeating.</p></article>
@@ -560,7 +582,7 @@ function acquisition(d){
  let labels=['Identified','Approached','Spoke to a decision-maker','Qualified','Assessed','Pilot started','Signed','Recurring'];
  let channels=['My outreach','Ambassadors','Referrals','Associations'];
  return '<div class="pair">'+box('Commercial pipeline',labels.map((l,i)=>'<div class="lane"><span>'+l+'</span><i style="--pct:'+d.flow[i]/d.flow[0]*100+'%"></i><b>'+fmt(d.flow[i])+'</b></div>').join(''))+
- box('Where partners came from',table(['Source','Reached','Signed','Recurring'],d.source.map((a,i)=>[channels[i],...a]))+note('Each business has one source. Partners can sign after a limited, authorized pilot.')+
+ box('Where partners came from',table(['Source','Reached','Signed','Repeat'],d.source.map((a,i)=>[channels[i],...a]))+note('Repeat counts recurring partners. Each business has one source. Partners can sign after a limited, authorized pilot.')+
  '<p><strong>'+(100*d.flow[7]/d.flow[1]).toFixed(1)+'% of approached businesses</strong> are recording regularly at this checkpoint.</p>')+'</div>'+
  callout('What I’d test next','I’d compare first-contact dates and recurring hours for similar businesses. A new introduction may still be waiting for a first review. I’d give each group the same time to convert before shifting the outreach budget.')+
  extra('What qualifies a business?','I’d check demand for the tasks, hours available across shifts, willing participants, access to a decision-maker and device availability. A site moves to a pilot only when permissions, privacy, safety and commercial terms for the test are clear.');
@@ -570,7 +592,7 @@ function mapView(d){
  const counts=geoCities.map((_,i)=>areaIndex.slice(0,d.flow[7]).filter(n=>n===i).length);
  const btn=(i,v,cl,css='')=>'<button data-region="'+i+'" aria-pressed="'+(i===area)+'" class="'+cl+'" style="'+css+'" aria-label="'+geoCities[i][0]+', '+counts[i]+' recurring partners">'+v+'</button>';
  return '<div class="pair"><div class="box field"><div class="atlas"><svg viewBox="170 81 316 340" aria-hidden="true"><use href="#country"/></svg>'+
- geoCities.map(([name,x,y],i)=>btn(i,counts[i],'pin'+(counts[i]?'':' zero'),'left:'+(x-170)/316*100+'%;top:'+(y-81)/340*100+'%')).join('')+'</div>'+
+ geoCities.map(([name,x,y],i)=>btn(i,counts[i],'pin'+(counts[i]?'':' zero'),'left:'+(x-170)/316*100+'%;top:'+(y-81)/340*100+'%')).join('')+'</div></div>'+
  box('Recurring partners by area','<p>Select a city to review sample sites and their next actions. Markers represent regional totals.</p><div class="places">'+geoCities.map(([name],i)=>btn(i,name+'<strong>'+counts[i]+'</strong>','')).join('')+'</div><div id="location" aria-live="polite"></div>')+'</div>'+
  note('Illustrative locations in southern, southeastern and northeastern Brazil. All businesses are fictional. A zero means the area has no recurring partner at this checkpoint.');
 }
@@ -580,7 +602,7 @@ function detail(d){
  if(!list.includes(site))site=list[0];
  const loc=one('#location');
  loc.innerHTML='<h4>'+areas[area]+'</h4><p>'+list.length+' signed · '+fmt(sum)+' h projected over 4 weeks</p>';
- if(!list.length){loc.innerHTML+='<p>Next step: validate introductions and local support before scheduling a visit.</p>';return}
+ if(!list.length){loc.innerHTML+='<p>I’d validate introductions and local support before scheduling a visit.</p>';return}
  loc.innerHTML+='<select aria-label="Select a sample partner">'+list.map(i=>'<option value="'+i+'" '+(i===site?'selected':'')+'>Site '+String(i+1).padStart(2,'0')+' · '+sectors[i%sectors.length]+'</option>').join('')+'</select><div id="visit"></div>';
  const sel=loc.querySelector('select');
  function show(){
@@ -590,9 +612,9 @@ function detail(d){
  sel.onchange=()=>{site=Number(sel.value);show()};show();
 }
 function ambassadors(d){
- let team=d.team.map((n,i)=>['Field lead '+String(i+1).padStart(2,'0'),n,[[2],[4,3,2],[6,5,4,2,2]][day][i],[[86],[90,84,81],[94,89,88,87,83]][day][i]+'%']);
+ let team=d.team.map((n,i)=>['Field lead '+String(i+1).padStart(2,'0'),n,[[2],[4,3,2],[6,5,4,2,2]][day][i],[[72],[90,84,81],[94,89,88,87,83]][day][i]+'%']);
  return '<div class="kpi">'+card('Productive',team.length,'Field ambassadors')+card('Businesses reached',d.source[1][0],'Ambassador outreach')+card('Partners supported',d.flow[7],'All acquisition sources')+card('Worker return',d.returning+'%','Week over week')+'</div>'+
- table(['Owner','Recurring partners','Independent sessions','Worker return'],team)+note('Each recurring partner has one field lead. Sessions are independent onboarding sessions in the last four weeks. The overall return rate counts workers, weighted by team size.')+
+ table(['Owner','Partners','Sessions','Return'],team)+note('Each recurring partner has one field lead. Return measures workers who came back from the prior week. Sessions are independent onboarding sessions in the last four weeks. The overall return rate counts workers, weighted by team size.')+
  callout('What I’d coach this week',['I’d watch the next onboarding session with the first field lead, document the questions workers ask and use them to train the next two candidates.','I’d pair the most experienced field lead with a newer ambassador and check whether a guided upload improves second-week participation.','I’d ask each ambassador to train a backup and run one session without me before we open another region.'][day]);
 }
 const views=[production,acquisition,mapView,ambassadors];
