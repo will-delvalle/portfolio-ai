@@ -460,7 +460,7 @@ table,.box,article,.steps li,.nums{break-inside:avoid}.board{box-shadow:none;bor
    <div>
     <div class="label">Perle &nbsp; / &nbsp; Country Lead, Brazil</div>
     <h1>Scaling Commercial Video Collection <span>in Brazil</span></h1>
-    <p class="lead">I’d start by getting paused shifts recording again and finding room for extra shifts at productive sites. In parallel, I’d call owners and managers I know in metalworking, auto repair and restaurants to build a steady supply of accepted commercial hours.</p>
+    <p class="lead">My first priority is to increase accepted commercial hours. I’d identify which partners could start recording this week or add another shift. In parallel, I’d call owners and managers I know in metalworking, auto repair and restaurants.</p>
     <div class="actions">
      <a class="btn primary" href="#plan">90-day plan <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
      <a class="btn" href="#dashboard"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v10H3zM14 3h7v5h-7zM3 17h7v4H3zM14 12h7v9h-7z"/></svg> Explore dashboard</a>
@@ -521,7 +521,7 @@ table,.box,article,.steps li,.nums{break-inside:avoid}.board{box-shadow:none;bor
    <div><strong>500</strong><span>Monthly active home contributors</span></div>
    <div><strong>5</strong><span>Productive ambassadors</span></div>
   </div>
-  <p class="note"><strong>Day 90 goals.</strong> Secure 10 reliable partners, then expand toward 20 as long as each can sustain its volume. <a href="#capacity">See how a team of 30 could deliver 365 accepted hours a week ↓</a></p>
+  <p class="note"><strong>Day 90 goals.</strong> Secure 10 reliable partners, then expand toward 20 as long as each can sustain its volume. <a href="#capacity">See how 30 volunteers could deliver about 365 accepted hours a week ↓</a></p>
  </div>
 </section>
 <section id="launch" class="block">
@@ -581,7 +581,7 @@ table,.box,article,.steps li,.nums{break-inside:avoid}.board{box-shadow:none;bor
    <div>
     <h3>Where I’d find the next partner</h3>
     <details><summary>Owners and industry groups</summary><p>I’d ask my contacts, including barbershop owners and managers, for introductions and approach CACISC, FIERGS and Abrasel about group demonstrations, matching each audience to current demand.</p></details>
-    <details><summary>Community referrals from day one</summary><p>I’ve completed contributor onboarding. With Perle’s team, I’d brief the Brazilian community on eligible work and guide interested owners to the <a href="https://www.whispermind.ai/partners/signup" target="_blank" rel="noopener noreferrer">business application ↗</a>, preserving referral credit with permission.</p></details>
+    <details><summary>Community referrals from day one</summary><p>I’ve completed WhisperMind’s contributor training. With Perle’s team, I’d brief the Brazilian community on eligible work and guide interested owners to the <a href="https://www.whispermind.ai/partners/signup" target="_blank" rel="noopener noreferrer">business application ↗</a>, preserving referral credit with permission.</p></details>
     <details><summary>Which companies come first?</summary><p>I’d prioritize eligible hours, willing workers, local supervision and compatible devices. A smaller site with a committed team can outperform a larger one with few volunteers.</p></details>
    </div>
    <div>
@@ -635,7 +635,7 @@ table,.box,article,.steps li,.nums{break-inside:avoid}.board{box-shadow:none;bor
    <article><div class="over">Quality</div><h3>Follow each batch</h3><p>Separate upload failures from review delays. If an error affects a whole shift, pause expansion, correct it with QA and verify the next batch.</p></article>
    <article><div class="over">Trust &amp; Safety</div><h3>Protect data integrity</h3><p>Drawing on my work with Trust &amp; Safety at Scale AI and Pareto AI, I’d flag duplicate footage, staged tasks and unusual idle time for human review before any account or payment decision.</p></article>
   </div>
-  <div class="quote"><strong>Residential growth.</strong> I’d measure the existing base and aim for at least 500 active home contributors per month through weekly onboarding, referrals and reactivation. I’d track first approvals and repeat participation with the existing team.</div>
+  <div class="quote"><strong>Residential growth.</strong> I’d measure current participation and use weekly onboarding, referrals and reactivation to reach or maintain at least 500 monthly active home contributors. I’d track first approvals and repeat participation with the existing team.</div>
   <div id="about" class="bio">
    <div>
     <div class="label">06 &nbsp; Will Del Valle</div>
@@ -797,7 +797,7 @@ function assignment(x){
 function detail(d){
  const m=calculate(d,mode),list=m.sites.filter(x=>x.region===area);
  const loc=one('#location'),stage=list.some(x=>x.goal)?'In production':list.length?'In deployment':'Prospecting';
- loc.innerHTML='<h4>'+areas[area]+'</h4><p>'+stage+' · '+list.length+' signed · '+hours(sum(list.map(x=>x.h)))+' projected</p>';
+ loc.innerHTML='<h4>'+areas[area]+'</h4><p>'+stage+' · '+list.length+' signed · '+hours(sum(list.map(x=>x.h)))+' over 4 weeks</p>';
  if(!list.length){loc.innerHTML+='<p>I’d qualify introductions and identify a local supervisor before booking travel.</p>';return}
  if(!list.some(x=>x.id===site))site=list[0].id;
  loc.innerHTML+='<select aria-label="Select a sample partner">'+list.map(x=>'<option value="'+x.id+'" '+(x.id===site?'selected':'')+'>Site '+pad(x.id+1)+' · '+sectors[x.id%sectors.length]+'</option>').join('')+'</select><div id="visit"></div>';
@@ -831,7 +831,7 @@ function recovery(d){
  return '<div class="kpi">'+card('Peak demand',fmt(m.ready+m.gap),'Volunteers across sites')+card('Equipped',fmt(m.ready),'Compatible phones')+card('Phone gap',fmt(m.gap),'Before any new loans')+card('Potential gain',hours(m.unused),'Outside the forecast')+'</div>'+
  healthStrip(m)+'<div class="pair">'+box('Equipment requests','<p>Ranked by added hours per phone. Each request assumes full availability for the site’s scheduled days.</p>'+queue(waiting,true))+
  box('Sites below plan',flagged.length?'<p>Lowest projected coverage first. Select a partner to see its next action.</p>'+queue(flagged,false):'<p>All recurring sites cover their four-week plans under this scenario. Verify participation before adding shifts.</p>')+'</div>'+
- callout('What I’d ask HQ to approve',m.deficit?'Of the '+hours(m.deficit)+' shortfall across individual sites, equipment could recover '+hours(m.recoverable)+'. I’d review the remaining '+hours(m.deficit-m.recoverable)+' with supervisors and compare options by added hours per dollar.':'There is no projected shortfall at this shift length. I’d confirm demand and the cost per extra accepted hour before requesting phones.')+
+ callout('What I’d ask HQ to approve',m.deficit?'Of the '+hours(m.deficit)+' shortfall across individual sites, equipment could recover '+hours(m.recoverable)+'. '+(m.deficit>m.recoverable?'I’d review the remaining '+hours(m.deficit-m.recoverable)+' with supervisors and compare options by added hours per dollar.':'I’d validate delivery dates and test the phones before counting the gain.'):'There is no projected shortfall at this shift length. I’d confirm demand and the cost per extra accepted hour before requesting phones.')+
  extra('How I’d size the equipment request','Assume one compatible phone per simultaneous volunteer and no sharing. Count available personal devices and approved loaners first. Only workers waiting for phones contribute to the potential gain. Confirm delivery, mounts and custody before adding hours to the forecast.')+
  extra('How I’d assess each site','For this example, on pace means covering the four-week plan, at risk means 90% to under 100%, and recovery means below 90%. A surplus at another site cannot erase a shortfall. I’d reconcile actual monthly commitments by contract and review cutoff.')+
  extra('Other ways to recover hours','Stagger uploads, coach workers on rejection patterns and check the availability of a second shift. Count additional hours once per worker and shift, only after approval.');
