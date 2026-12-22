@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="theme-color" content="#ffffff">
 <meta name="description" content="How I would recruit business partners in Brazil, lead the first recording shifts and grow recurring video collection for Perle. Explore the 90-day plan and interactive dashboard.">
-<meta property="og:title" content="Scaling commercial video collection in Brazil">
+<meta property="og:title" content="Scaling Commercial Data Collection in Brazil">
 <meta property="og:description" content="A 90-day execution plan for Perle by Will Del Valle. Includes an interactive field operations dashboard.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://willdelvalle-ai.vercel.app/perle-v2">
@@ -309,6 +309,87 @@ header,.actions,footer,.tabs,#progress,.skip{display:none}
 table,.box,article,.steps li,.nums{break-inside:avoid}.board{box-shadow:none;border:1px solid #ddd}
 *{print-color-adjust:exact}
 }
+
+.fast{margin-top:27px}
+.fast h3{font-size:18px}
+.fast dl{font-size:14px;margin:12px 0 0}
+.fast dl div{display:grid;grid-template-columns:38% 1fr;gap:12px;line-height:1.45;padding:10px 0;border-top:1px solid var(--line)}
+.fast dt{font-weight:600}
+.fast dd{margin:0;color:var(--grey)}
+#launch .narrative{position:static}
+#scenario[hidden]{display:none}
+#scenario{padding:16px 22px 0;flex-wrap:wrap;font-size:14px;font-weight:600;color:#445675}
+#scenario .switch{background:#e7edf6}
+#scenario button{font-size:13px}
+.board .health{margin-top:14px;padding:15px 18px}
+.chips{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:10px 0}
+.chips strong{font-size:14px}
+.tag b{font-size:14px;margin-right:5px}
+.good{color:#006653;background:#e0f5ee}
+.risk{color:#81520a;background:#fff2d7}
+.recover{color:#963f14;background:#ffe9de}
+.urgent{color:#9d2335;background:#ffe3e9}
+.ramp{color:#124e92;background:#e7f1fe}
+.age{border-top:1px solid var(--line);padding-top:10px;margin-bottom:5px}
+.board summary{gap:12px}
+.board summary b{margin-left:auto;white-space:nowrap;color:var(--blue)}
+.board details .tableBox{margin:0 0 16px}
+#panel .box details p{padding-bottom:9px}
+#panel .box details p:last-child{font-size:13px;color:#516683;margin-top:0}
+.queue{margin-top:12px}
+.queue button{display:grid;grid-template-columns:1fr auto 59px;align-items:center;gap:9px;text-align:left;width:100%;padding:11px 0;border-top:1px solid var(--line);font-size:13px}
+.queue button b{color:var(--blue);text-align:right;white-space:nowrap}
+.queue button:hover{background:var(--pale)}
+.roster th,.roster td{font-size:13px;padding:13px 10px}
+.roster td:nth-child(4){white-space:nowrap}
+@media(max-width:970px){
+ .tabs{gap:18px}
+ .tabs button{font-size:13px}
+}
+@media(max-width:790px){
+ #scenario{padding:13px 13px 0;gap:8px}
+ .tabs{gap:8px}
+ .roster .tableBox{border:none;background:transparent}
+ .roster table,.roster tbody{display:block}
+ .roster thead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+ .roster tbody{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .roster tbody tr{display:block;background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+ .roster tbody tr th:first-child{display:block;width:100%;background:#e9f0fa;padding:10px 13px;font-size:14px}
+ .roster tbody td{display:flex;justify-content:space-between;padding:7px 13px;font-size:13px;font-weight:600}
+ .roster tbody td:before{content:attr(data-col);font-weight:400;color:var(--grey)}
+}
+@media(max-width:680px){
+ .tabs{display:grid;grid-template-columns:repeat(6,1fr);padding:7px 7px 0;gap:0 3px}
+ .tabs button{grid-column:span 2;font-size:13px;padding:9px 0;line-height:1.25}
+ .tabs button:nth-child(-n+2){grid-column:span 3}
+ .tabs button[aria-pressed=true]{background:var(--pale);border-radius:6px 6px 0 0}
+}
+@media(max-width:540px){
+ .roster tbody{grid-template-columns:1fr}
+ .board .sources .tableBox,.board details .tableBox{background:transparent;border:0}
+ .board .sources table,.board .sources tbody,.board details table,.board details tbody{display:block}
+ .board .sources thead,.board details thead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+ .board .tableBox tbody tr{display:block;border:1px solid var(--line);border-radius:9px;background:white;overflow:hidden;margin-bottom:7px}
+ .board .tableBox tbody tr th:first-child{display:block;width:100%;font-size:13px;padding:9px 12px;background:#e9f0fa}
+ .board .tableBox tbody td{display:flex;justify-content:space-between;gap:8px;font-size:13px;font-weight:600;padding:7px 12px}
+ .board .tableBox tbody td:before{content:attr(data-col);font-weight:400;color:var(--grey)}
+ #scenario button{font-size:12px}
+ #scenario span{font-size:13px}
+ .queue button{grid-template-columns:1fr auto;gap:4px}
+ .queue button .tag{grid-row:2;grid-column:1;justify-self:start}
+ .queue button b{grid-column:2;grid-row:1/3}
+ .board .health{padding:13px}
+ .fast dl div{gap:8px;grid-template-columns:40% 1fr}
+}
+@media(max-width:375px){
+ .tabs button{font-size:12px}
+ .places button{padding:7px 4px;font-size:11px}
+ .kpi b{font-size:21px}
+ .board .switch button{padding-inline:1px;font-size:12px}
+ .board summary{font-size:13px;gap:8px}
+ .board .box summary{font-size:13px;gap:6px}
+}
+
 </style>
 </head>
 
@@ -331,8 +412,8 @@ table,.box,article,.steps li,.nums{break-inside:avoid}.board{box-shadow:none;bor
   <div class="heroGrid">
    <div>
     <div class="label">Perle &nbsp; / &nbsp; Country Lead, Brazil</div>
-    <h1>Scaling commercial video collection <span>in Brazil</span></h1>
-    <p class="lead">In my first five working days, I’d call 20 decision-makers I know and aim to book 10 meetings. In parallel, I’d work through Perle’s existing referrals to find the businesses closest to their first recording shift.</p>
+    <h1>Scaling Commercial Data Collection <span>in Brazil</span></h1>
+    <p class="lead">Twenty years running a business in Brazil gave me direct access to owners and industrial operators. In my first five working days, I’d call at least 20 of them, aim to book 10 meetings and follow up on Perle’s most promising referrals.</p>
     <div class="actions">
      <a class="btn primary" href="#plan">90-day plan <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
      <a class="btn" href="#dashboard"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v10H3zM14 3h7v5h-7zM3 17h7v4H3zM14 12h7v9h-7z"/></svg> Explore dashboard</a>
@@ -393,40 +474,51 @@ table,.box,article,.steps li,.nums{break-inside:avoid}.board{box-shadow:none;bor
    <div><strong>20+</strong><span>Recurring partners</span></div>
    <div><strong>5+</strong><span>Field ambassadors</span></div>
   </div>
-  <p class="note">My proposed day 90 targets. I’d validate the pace with Perle against task demand, available devices and the first pilot results.</p>
+  <p class="note">Proposed targets for day 90. The pace depends on customer demand, access to compatible devices and what the first pilots show.</p>
  </div>
 </section>
 <section id="launch" class="block">
  <div class="wrap split">
   <div class="narrative">
    <div class="label">01 &nbsp; First week</div>
-   <h2>Which businesses could record this week?</h2>
-   <p class="intro">Going through WhisperMind as a contributor made me think about the gap between an introduction and a first accepted hour. I’d put a name, a next step and a date against every promising introduction.</p>
-   <div class="quote"><span class="over">My first request to Product Ops</span>Show me one business that’s producing consistently and one that stalled. Which activities do we need most, and how many hours does Brazil need to deliver by the next deadline?</div>
+   <h2>Where can we deliver more hours this week?</h2>
+   <p class="intro">I’ve completed WhisperMind’s contributor onboarding. My first priority would be to identify businesses that are already close to recording. A stalled application or an idle shift could deliver useful footage while new agreements are still in progress.</p>
+   <div class="quote"><span class="over">My first questions for Product Ops</span>Which activities are hardest to source? How many hours does Brazil need to deliver by the next deadline, and what counts toward it?</div>
+   <div class="fast">
+    <h3>Accelerating existing production</h3>
+    <dl>
+     <div><dt>Open applications</dt><dd>Confirm who will call the owner.</dd></div>
+     <div><dt>Paused launches</dt><dd>Resolve the issue and book a shift.</dd></div>
+     <div><dt>Low output</dt><dd>Agree on a recovery plan with the supervisor.</dd></div>
+     <div><dt>Productive sites</dt><dd>Check demand for a second shift.</dd></div>
+     <div><dt>Device shortages</dt><dd>Rank requests by extra accepted hours per phone.</dd></div>
+    </dl>
+   </div>
   </div>
   <ol class="steps">
-   <li><div class="over">Day 1</div><h3>Reopen the right conversations</h3><p>I’d review referrals, pending launches and paused sites with the team. An owner who already agreed to a pilot but needs phones gets a device check today. A partner with spare capacity gets a call about a second shift.</p></li>
-   <li><div class="over">Days 1–5</div><h3>Call people who can say yes</h3><p>I’d start in Rio Grande do Sul, where I’ve spent years working with business owners, industrial suppliers and field teams. I’d ask about the work on a typical shift, who can approve access and when we can walk the site.</p></li>
-   <li><div class="over">Days 3–7</div><h3>Run the first authorized pilot</h3><p>I’d join the first visit, test the recording setup and confirm the upload with the team. Before leaving, I’d book a follow-up with the supervisor to review the first batch and agree on the next shift.</p></li>
-   <li><div class="over">End of week one</div><h3>Report what can ship</h3><p>I’d share accepted hours, hours awaiting review, a forecast by site and the biggest constraint. For each decision I need from HQ, I’d show how many additional hours it could unlock and by when.</p></li>
+   <li><div class="over">Day 1</div><h3>Follow up on open applications</h3><p>Review the commercial pipeline with Perle’s team. Assign each opportunity an owner, a next step and a date. Check that new applications are assigned for a call within one business day, as the partner form promises.</p></li>
+   <li><div class="over">Days 1–5</div><h3>Reach decision-makers through my network</h3><p>I’d lead the first visits in Rio Grande do Sul and qualify opportunities nationwide from day one. A short call establishes who can approve access, which tasks fit and how many workers would like to participate.</p></li>
+   <li><div class="over">Days 3–7</div><h3>Run the first authorized pilot</h3><p>Confirm pilot terms, permissions and devices before travel. Where possible, combine the site assessment and supervised test in one visit. Verify the upload and schedule a review with the supervisor before leaving.</p></li>
+   <li><div class="over">End of week one</div><h3>Report readiness and expected delivery</h3><p>I’d report hours accepted, footage still in review and capacity by site. For each decision HQ needs to make, I’d show the potential gain, the resources required and when the team could deliver it.</p></li>
   </ol>
  </div>
 </section>
 <section id="plan" class="block pale">
  <div class="wrap">
   <div class="titleRow"><div><div class="label">02 &nbsp; The 90-day plan</div><h2>From first contact to recurring production</h2></div>
-   <p>My first goal is to get a partner through a second productive week. I’d count a business as recurring once its team delivers accepted footage in two consecutive weeks and has another shift scheduled.</p></div>
+   <p>I’d count a signed business as recurring when its team delivers accepted footage in two consecutive weeks and schedules another shift. A separate monthly check shows whether each partner is on track to meet its volume commitment.</p></div>
   <div class="tcols">
    <div>
     <div class="tableBox"><table class="milestones" aria-label="Proposed commercial milestones"><thead><tr><th scope="col">Operating targets</th><th scope="col">Day 30</th><th scope="col">Day 60</th><th scope="col">Day 90</th></tr></thead>
     <tbody><tr><th scope="row">Businesses identified</th><td>250</td><td>600</td><td>1,000</td></tr><tr><th scope="row">Businesses approached</th><td>100</td><td>250</td><td>450</td></tr><tr><th scope="row">Decision-maker conversations</th><td>50</td><td>120</td><td>200</td></tr><tr><th scope="row">Qualified businesses</th><td>25</td><td>60</td><td>100</td></tr><tr><th scope="row">Site assessments</th><td>12</td><td>30</td><td>55</td></tr><tr><th scope="row">Pilots started</th><td>7</td><td>20</td><td>40</td></tr><tr><th scope="row">Commercial agreements</th><td>5</td><td>15</td><td>30</td></tr><tr class="em"><th scope="row">Recurring partners</th><td>3</td><td>10</td><td>20</td></tr><tr><th scope="row">Productive ambassadors</th><td>1</td><td>3</td><td>5</td></tr></tbody></table></div>
-    <p class="note">Cumulative business counts through signed agreements. Recurring partners and productive ambassadors are active at each checkpoint. Each business counts once, even with multiple sites.</p>
-    <details><summary>How I’d reach 450 businesses</summary><p>I’d target 100 new contacts in month one, 150 in month two and 200 in month three. Over 90 days, I’d aim for 180 through my outreach, 110 through ambassadors, 90 through community referrals and 70 through business associations. I’d check conversion by source weekly and move effort toward channels producing repeat shifts.</p></details>
+    <p class="note">Counts through signed agreements are cumulative. The final two rows show active partners and ambassadors at each checkpoint. A business with several sites counts once. Extra shifts at an existing partner increase volume only.</p>
+    <details><summary>How I’d reach 450 businesses</summary><p>The team would approach 100 businesses in month one, 150 in month two and 200 in month three. My outreach would account for 180, ambassadors for 110, community referrals for 90 and industry groups for 70. Each business gets one source.</p></details>
+    <details><summary>What if fewer pilots convert?</summary><p>The plan assumes 30 of 40 pilots lead to agreements and 20 of those partners become recurring. At a 60% signing rate with the same two-thirds recurring rate, 40 pilots would yield 16 recurring partners. Reaching 20 would take 50 pilots. Each week I’d review declines, adjust the pitch and check field capacity before booking extra visits.</p></details>
    </div>
    <div class="road">
-    <article><div class="over">Days 1–30</div><h3>Lead the first deployments</h3><p>I’d personally negotiate the first agreements, measure the time to the first accepted hour and train a local ambassador alongside me. We’d compare the first seven pilots to see which tasks, shifts and sites are worth repeating.</p></article>
-    <article><div class="over">Days 31–60</div><h3>Expand through trusted introductions</h3><p>With three ambassadors, I’d add a second region where referrals cluster, invite owners to small group demonstrations and ask successful partners for an introduction to another business.</p></article>
-    <article><div class="over">Days 61–90</div><h3>Make weekly delivery reliable</h3><p>Five ambassadors would lead local onboarding. I’d focus on partner performance, larger agreements and equipment allocation. I’d pursue 30 recurring partners if the signed businesses can expand without increasing review delays or disruptions on site.</p></article>
+    <article><div class="over">Days 1–30</div><h3>Lead the first deployments</h3><p>I’d negotiate the first agreements, train an ambassador alongside me and compare the first seven pilots. We’d measure time to the first accepted hour, the effect on the shift and whether workers return.</p></article>
+    <article><div class="over">Days 31–60</div><h3>Expand where referrals cluster</h3><p>Three ambassadors would help group visits by location and run demonstrations for several owners at a time. A supervisor at each site would coordinate shifts with remote support. We’d expand wherever demand, readiness and local coverage align.</p></article>
+    <article><div class="over">Days 61–90</div><h3>Protect weekly delivery</h3><p>Five ambassadors would lead local onboarding. In the final month, the team would handle 25 assessments and 20 new pilots. I’d pursue the stretch goal of 30 recurring partners only if the remaining signed businesses can deliver two consecutive weeks of accepted footage by day 90 without slowing reviews or disrupting work.</p></article>
    </div>
   </div>
  </div>
@@ -436,21 +528,21 @@ table,.box,article,.steps li,.nums{break-inside:avoid}.board{box-shadow:none;bor
   <div class="titleRow"><div><div class="label">03 &nbsp; Winning business partners</div><h2>What would make an owner comfortable saying yes?</h2></div><p>I ran a business for 20 years. If someone asked to film inside mine, I’d want to see the camera angle, understand the financial terms and know exactly what happens if recording gets in the way of work.</p></div>
   <div class="how">
    <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M13 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0M22 21v-2a4 4 0 0 0-3-4m-2-12a4 4 0 0 1 0 8"/></svg><h3>Start with the right work</h3><p>I’d match customer priorities to varied tasks in fabrication, warehousing, commercial food production and field services. A short walkthrough would show how many willing people and eligible hours a shift can support.</p></article>
-   <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 1h12a1 1 0 0 1 1 1v20a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1M10 19h4M10 4h4"/></svg><h3>Let workers try the setup</h3><p>I’d demonstrate the head mount, check comfort and safety equipment, and invite volunteers to try it. Before filming, we’d document consent, permitted areas and what must stay out of frame. Anyone can stop the test.</p></article>
-   <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-5-8M8 11l4 4L22 5"/></svg><h3>Earn a second shift</h3><p>We’d review the first accepted footage, time spent setting up and any disruption with the owner. I’d confirm payment terms in writing and follow the first payment through before asking for a referral.</p></article>
+   <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 1h12a1 1 0 0 1 1 1v20a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1M10 19h4M10 4h4"/></svg><h3>Build confidence with a hands-on test</h3><p>Volunteers can try the head mount and check comfort and compatibility with safety equipment. Before recording, we’d document consent, explain audio capture and agree on what stays out of frame. Anyone can stop the test.</p></article>
+   <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-5-8M8 11l4 4L22 5"/></svg><h3>Establish recurring production</h3><p>The supervisor and I would review the first batch results, setup time and any disruption. After a successful pilot, I’d negotiate a production agreement and a regular schedule. I’d verify the first payment before asking for a referral.</p></article>
   </div>
   <div class="story">
    <div>
     <h3>Where I’d find the next partner</h3>
     <details><summary>My network and industry groups</summary><p>I’d ask owners and suppliers I know for warm introductions. Through local business groups such as CACISC, I’d propose a short demonstration for multiple owners. I’d approach FIERGS for industry connections and Abrasel for commercial kitchens, depending on task demand. These are prospective channels.</p></details>
-    <details><summary>Community referrals across Brazil</summary><p>I’d work with the current community team on a Portuguese briefing for contributors who know an owner. They’d have one approved explanation, a clear referral path in WhisperMind and a way to flag a blocked introduction. My team would own the business conversation.</p></details>
-    <details><summary>Research and targeted outreach</summary><p>I’d use AI to group potential sites by activity and location, remove duplicate leads and prepare visit routes. A local team member would verify each opportunity before contact. I’d compare channels by recurring partners and accepted hours per acquisition dollar.</p></details>
+    <details><summary>Community referrals across Brazil</summary><p>A short briefing in Brazilian Portuguese would help contributors introduce an owner. With permission, we’d preserve referral attribution in WhisperMind and direct the owner or manager to the <a href="https://www.whispermind.ai/partners/signup" target="_blank" rel="noopener noreferrer">business application ↗</a>. I’d coordinate the first call with Perle’s team, resolve stalled applications and keep vendor submissions separate.</p></details>
+    <details><summary>Research and targeted outreach</summary><p>I’d use AI to group potential sites by activity and location, remove duplicate leads and prepare visit routes. I’d verify the first opportunities myself and train the team to do the same. I’d compare channels by recurring partners and accepted hours per acquisition dollar.</p></details>
    </div>
    <div>
     <h3>How I’d handle objections</h3>
     <details><summary>“We can’t show our process.”</summary><p>We’d tour the site with the camera off and identify an approved task away from customer details, screens and proprietary steps. If the team cannot isolate a suitable area, we stop there.</p></details>
     <details><summary>“We don’t have enough compatible phones.”</summary><p>I’d check devices, storage, battery, upload speed and concurrent shifts. Before requesting loan equipment, I’d estimate the added accepted hours per device, confirm custody and compare the cost against other ready sites.</p></details>
-    <details><summary>“What will we actually earn?”</summary><p>I’d walk through the approved terms using a conservative shift estimate. We’d cover who receives payment, which hours count, how review affects timing and what happens if the first month falls short. The owner gets the assumptions in writing before signing.</p></details>
+    <details><summary>“What will we actually earn?”</summary><p>We’d review the approved regional terms using a conservative shift estimate. Before any recording, the owner gets written pilot terms covering who receives payment, which hours qualify, review timing and how a shortfall affects the first month.</p></details>
    </div>
   </div>
  </div>
@@ -459,29 +551,37 @@ table,.box,article,.steps li,.nums{break-inside:avoid}.board{box-shadow:none;bor
 <section class="block dark" id="dashboard">
  <div class="wrap">
   <div class="titleRow"><div><div class="label">04 &nbsp; Interactive dashboard</div><h2>Brazil commercial operations</h2></div>
-   <p>Select a checkpoint to see the operating report I’d share with HQ. Explore the pipeline, open a location or check how the field team is performing.</p></div>
+   <p>Choose a checkpoint to see what the team delivered, what’s scheduled and which decisions could unlock more hours. Explore a region to see the next action for each partner.</p></div>
   <div class="board">
    <div class="bar row">
-    <div><h3>Brazil overview</h3><div class="demo">Demo • All figures and partners are fictional</div></div>
+    <div><h3>Brazil overview</h3><div class="demo">Demo • Simulated data and fictional partners</div></div>
     <div class="switch" role="group" aria-label="Select checkpoint">
      <button data-day="0" aria-pressed="false">Day 30</button><button data-day="1" aria-pressed="true">Day 60</button><button data-day="2" aria-pressed="false">Day 90</button>
     </div>
    </div>
    <div class="tabs" role="group" aria-label="Dashboard views">
     <button data-tab="0" aria-pressed="true">Production</button>
+    <button data-tab="4" aria-pressed="false">Capacity &amp; recovery</button>
     <button data-tab="1" aria-pressed="false">Acquisition</button>
     <button data-tab="2" aria-pressed="false">Field map</button>
     <button data-tab="3" aria-pressed="false">Ambassadors</button>
    </div>
+   <div id="scenario" class="row">
+    <span>Next four weeks</span>
+    <div class="switch" role="group" aria-label="Forecast scenario">
+     <button data-mode="0" aria-pressed="true">Conservative</button>
+     <button data-mode="1" aria-pressed="false">High performance</button>
+    </div>
+   </div>
    <div id="status" role="status" class="live"></div>
    <div id="panel"><noscript>Enable JavaScript to explore the dashboard. The 90-day milestones are available above.</noscript></div>
   </div>
-  <p class="after">I’d build this view around Perle’s existing systems, confirm what can be synced and use field check-ins to cover any gaps. Only authorized team members would see partner records.</p>
+  <p class="after">I’d start reporting from Perle’s existing systems and field check-ins on day one, then automate the reports as data access allows. Only authorized staff would see partner records.</p>
  </div>
 </section>
 <section class="block" id="team">
  <div class="wrap">
-  <div class="titleRow"><div><div class="label">05 &nbsp; Community and field team</div><h2>One local team, more doors open</h2></div><p>I’d work with Perle’s project team to run Brazilian community sessions in Portuguese. Contributors who want to introduce an owner would have a clear next step. People who want to lead field visits could train with me.</p></div>
+  <div class="titleRow"><div><div class="label">05 &nbsp; Community and field team</div><h2>Building a nationwide commercial network</h2></div><p>Working with Perle’s project team, I’d lead weekly sessions in Brazilian Portuguese for contributors who want to introduce owners or train for field visits. The team would review open referrals and address common questions together.</p></div>
   <div class="how">
    <article><div class="over">People</div><h3>Train five field ambassadors</h3><p>Each would shadow a visit, lead a supervised launch and then run one independently. I’d count an ambassador as productive once a partner they support is recording regularly and they can handle the next session.</p></article>
    <article><div class="over">Quality</div><h3>Follow each batch through review</h3><p>A device waiting to upload needs a different response from a batch waiting for review. I’d check the queue first, correct recurring errors with QA and pause expansion when a problem affects a whole shift.</p></article>
@@ -491,12 +591,13 @@ table,.box,article,.steps li,.nums{break-inside:avoid}.board{box-shadow:none;bor
   <div id="about" class="bio">
    <div>
     <div class="label">06 &nbsp; Will Del Valle</div>
-    <h2>I’d lead the first visits myself.</h2>
+    <h2>Why I’m ready to lead this operation</h2>
     <div class="actions"><a class="btn primary" href="mailto:willan.delvalle@gmail.com?subject=Perle%20Brazil%20%7C%2090-day%20plan">Discuss the plan <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="btn" href="/">My portfolio ↗</a></div>
    </div>
    <div>
-    <p>At FORTH, I was often the person who won the contract and then showed up with the team to deliver it. Over 20 years in Brazil, I led installations in factories, airports and data centers, including work for Yara, thyssenkrupp and Nexteer.</p>
-    <p>Across Scale AI and Pareto AI, I worked on more than 40 AI projects and workstreams and coordinated over 1,500 specialists. At Pareto, I built a training attendance tool that teams across the company adopted to help verify payments.</p>
+    <p>At FORTH, I often won the contract and then showed up with the team to deliver it. Over 20 years, I led installations in factories, airports and data centers. My clients included Yara, thyssenkrupp and Nexteer.</p>
+    <p>As a registered electronics technician with hands-on networking experience, I can check devices, troubleshoot connectivity and test uploads on site with the first team.</p>
+    <p>Across Scale AI and Pareto AI, I worked on more than 40 AI projects and workstreams and coordinated over 1,500 specialists. At Pareto, I was promoted to Senior Project Manager and built a training attendance tool adopted across the company to help verify payments.</p>
     <p><strong>I’m available to start immediately.</strong> I’d welcome a 90-day trial with agreed objectives and a review every 30 days. At each review, I’d bring the results, the constraints and my recommendation for where to invest next.</p>
    </div>
   </div>
@@ -506,6 +607,7 @@ table,.box,article,.steps li,.nums{break-inside:avoid}.board{box-shadow:none;bor
 <footer><div class="wrap row"><span>Will Del Valle &nbsp; / &nbsp; Independent proposal for Perle Brazil</span><span>Map data from <a href="https://www.naturalearthdata.com/">Natural Earth</a></span><a href="#main">Back to top ↑</a></div></footer>
 
 <script>
+
 'use strict';
 const one=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s));
 const menu=one('#menu'),nav=one('nav'),progress=one('#progress');
@@ -527,23 +629,36 @@ function scrollState(){
 addEventListener('scroll',scrollState,{passive:true});
 addEventListener('resize',scrollState);
 const fmt=n=>n.toLocaleString('en-US');
+
+// Each row is an independent checkpoint. The data below illustrate a proposed workflow.
+// Team columns: partner count, independent sessions, prior workers, returning workers, accepted and rejected hours.
+// Monthly pace: % earned to date, % expected from remaining booked shifts, consecutive missed cycles.
 const steps=[
- {day:30,actual:1860,cap:3300,submitted:2150,pending:140,workers:47,delay:8,cost:11439,weekly:[0,160,620,1080],returning:72,
-  flow:[250,100,50,25,12,7,5,3],source:[[70,3,2],[5,0,0],[15,1,1],[10,1,0]],team:[3],
-  action:['Fix uploads before adding a shift','Two sites are competing for the same upload window. The field lead will stagger transfers today and verify the queue tomorrow. No new equipment request yet.']},
- {day:60,actual:8420,cap:12000,submitted:9200,pending:400,workers:171,delay:6,cost:47152,weekly:[1420,1800,2200,3000],returning:83,
-  flow:[600,250,120,60,30,20,15,10],source:[[130,7,5],[40,3,2],[45,3,2],[35,2,1]],team:[5,3,2],
-  action:['Decision for HQ · Reassign 10 compatible phones','Ten volunteers are ready at two sites. At 4 eligible hours per workday for 20 days and 80% acceptance, those phones could add 640 accepted hours. I’d confirm two shifts before expanding the loan.']},
- {day:90,actual:18840,cap:24400,submitted:20100,pending:500,workers:338,delay:5,cost:99852,weekly:[3760,4180,4800,6100],returning:89,
-  flow:[1000,450,200,100,55,40,30,20],source:[[180,11,8],[110,7,5],[90,8,5],[70,4,2]],team:[6,5,4,3,2],
-  action:['Expand the strongest two shifts first','Two partners can add staff next week. I’d confirm task demand and review capacity before releasing more devices, then compare the added hours with the next two sites in deployment.']}
+ {day:30,weekly:[0,240,800,820],pending:140,overdue:35,oldest:59,
+  flow:[250,100,50,25,12,7,5,3],source:[[70,3,2],[5,0,0],[15,1,1],[10,1,0]],
+  crew:[19,15,13],high:[.95,.925],rampDays:[10,5],elapsed:[6,8,10],spendIndex:100,
+  team:[[3,2,36,26,1860,150]],
+  pace:[[93,19,0],[71,21,0],[76,12,0]],
+  action:['Resolve upload delays before adding shifts','Two teams share a limited upload window. The field lead will stagger transfers today and verify the queue tomorrow. I’d hold off on new equipment until we see the result.']},
+ {day:60,weekly:[1420,1800,2200,3000],pending:400,overdue:72,oldest:65,
+  flow:[600,250,120,60,30,20,15,10],source:[[130,7,5],[40,3,2],[45,3,2],[35,2,1]],
+  crew:[24,21,19,17,13,10,17,19,16,15],high:[.925,.95],rampDays:[15,15,10,10,5],elapsed:[6,8,10,4,5,5,6,6,7,7],spendIndex:420,
+  team:[[5,4,59,51,4010,118],[3,3,42,34,2650,115],[2,2,31,25,1760,147]],
+  pace:[[90,31,0],[69,21,1],[81,25,0],[79,30,0],[63,19,0],[47,22,0],[77,30,0],[87,25,0],[77,24,0],[70,26,0]],
+  action:['HQ decision · Reassign 10 compatible phones','Ten volunteers are ready at two sites. I’d test two shifts before expanding the loan. The opportunity estimate uses a lower yield for new participants and stays outside the forecast until approved.']},
+ {day:90,weekly:[3760,4180,4800,6100],pending:500,overdue:56,oldest:53,
+  flow:[1000,450,200,100,55,40,30,20],source:[[180,11,8],[110,7,5],[90,8,5],[70,4,2]],
+  crew:[21,21,19,17,14,14,17,19,17,16,17,18,19,15,16,17,16,15,16,14],
+  high:[.95,.95],rampDays:[15,15,15,15,10,10,10,5,5,5],elapsed:[6,8,10,4,5,5,6,6,7,7,3,3,4,4,4,5,5,5,5,6],spendIndex:900,
+  team:[[6,6,86,81,5490,180],[5,5,68,61,4600,126],[4,4,58,51,3790,154],[3,2,45,39,2950,140],[2,2,36,30,2010,160]],
+  pace:[[94,27,0],[69,25,2],[89,24,0],[80,27,0],[63,28,1],[64,21,1],[77,30,0],[86,28,0],[80,25,0],[73,29,1],[82,24,0],[82,27,0],[84,29,0],[68,25,0],[71,31,0],[87,22,0],[72,26,0],[77,22,0],[76,30,0],[58,33,0]],
+  action:['Recover a partner before expanding','One business has missed two consecutive cycles. I’d meet the owner today to check task availability, volunteer participation and upload issues, then agree on a recovery deadline with Product Ops.']}
 ];
 const geoCities=[["Porto Alegre",251,370],["São Paulo",297,304],["Rio de Janeiro",331,298],["Belo Horizonte",324,267],["Salvador",378,196],["Recife",414,146]];
 const areas=['Rio Grande do Sul','São Paulo','Rio de Janeiro','Minas Gerais','Bahia','Pernambuco'];
 const sectors=['Food production','Warehouse','Fabrication','Vehicle service','Commercial kitchen','Industrial assembly','Packaging','Field services'];
 // Demo partner order is stable across checkpoints. First N are recurring, remainder in deployment.
 const areaIndex=[0,0,1,0,1,2,3,1,0,2,3,4,0,5,4,1,2,3,5,0,0,2,1,5,4,3,2,1,0,4];
-const capacities=[[1300,1050,950],[1650,1450,1300,1200,900,700,1200,1350,1150,1100],[1500,1500,1400,1250,1000,1000,1250,1400,1200,1150,1250,1300,1350,1050,1150,1250,1150,1100,1150,1000]];
 const tasks=[
  ['Check upload queue','Local supervisor','Tomorrow','Test two simultaneous uploads before adding a new shift.'],
  ['Second shift','Field ambassador','In 2 days','Confirm volunteer availability and task variety for the additional shift.'],
@@ -551,13 +666,13 @@ const tasks=[
  ['Feedback session','QA lead','Today','Review the latest batch with the supervisor and coach the next group.'],
  ['Partner review','Country Lead','In 3 days','Reconcile the statement and ask about another eligible department.']
 ];
-let day=1,tab=0,area=0,site=0;
+let day=1,tab=0,area=0,site=0,mode=0;
 const panel=one('#panel');
 const card=(label,value,detail)=>'<div class="box"><span>'+label+'</span><b>'+value+'</b><small>'+detail+'</small></div>';
 const box=(title,content)=>'<div class="box"><h4>'+title+'</h4>'+content+'</div>';
 const note=s=>'<p class="note">'+s+'</p>';
 const callout=(title,copy)=>'<div class="decide"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 12v4m0-8v.2"/></svg><div><h4>'+title+'</h4><p>'+copy+'</p></div></div>';
-const table=(head,body)=>'<div class="tableBox"><table><thead><tr>'+head.map(s=>'<th scope="col">'+s+'</th>').join('')+'</tr></thead><tbody>'+body.map(row=>'<tr><th scope="row">'+row[0]+'</th>'+row.slice(1).map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const table=(head,body)=>'<div class="tableBox"><table><thead><tr>'+head.map(s=>'<th scope="col">'+s+'</th>').join('')+'</tr></thead><tbody>'+body.map(row=>'<tr><th scope="row">'+row[0]+'</th>'+row.slice(1).map((c,i)=>'<td data-col="'+head[i+1]+'">'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
 const extra=(label,copy)=>'<details><summary>'+label+'</summary><p>'+copy+'</p></details>';
 function chart(values){
  const max=Math.ceil(Math.max(...values)/400)*400;
@@ -568,24 +683,73 @@ function chart(values){
  html+='<polygon points="53,168 '+line+' 401,168" fill="url(#areaFill)"/><polyline points="'+line+'" stroke="#0055b3" stroke-width="3.5" fill="none" stroke-linejoin="round"/>';
  return html+pts.map(([x,y],i)=>'<g text-anchor="middle"><circle cx="'+x+'" cy="'+y+'" r="5.5" stroke="white" stroke-width="2" fill="#0055b3"/><text class="val" x="'+x+'" y="'+(y-14)+'">'+fmt(values[i])+'</text><text x="'+x+'" y="195">Week '+(i+1)+'</text></g>').join('')+'</svg>';
 }
-function production(d){
- const rej=d.submitted-d.pending-d.actual,rate=(100*d.actual/(d.submitted-d.pending)).toFixed(1);
- const pieces=[['Accepted',d.actual,'#006abd'],['Awaiting review',d.pending,'#e69b24'],['Rejected',rej,'#c34f51']];
- return '<div class="kpi">'+card('Accepted hours',fmt(d.actual),'Last 4 weeks')+card('Projected hours',fmt(d.cap),'Next 4 weeks')+card('Recurring partners',d.flow[7],d.flow[6]+' agreements')+card('In deployment',d.flow[6]-d.flow[7],'Signed, ramping up')+'</div>'+
- '<div class="pair">'+box('Weekly accepted hours',chart(d.weekly)+'<span class="subtle">Four weeks ending on day '+d.day+' · '+fmt(d.workers)+' active workers</span>')+
- box('Review status','<div class="barline">'+pieces.map(([,n,c])=>'<i style="flex:'+n+';background:'+c+'"></i>').join('')+'</div>'+pieces.map(([name,n,c])=>'<div class="legend"><i style="--c:'+c+'"></i>'+name+'<b>'+fmt(n)+' h</b></div>').join('')+
- '<p><strong>'+rate+'% acceptance</strong> by duration across completed reviews. '+fmt(d.submitted)+' hours submitted.</p>')+'</div>'+
- callout(...d.action)+
- extra('Delivery speed, cost and forecast method','Median time from first contact to 60 accepted minutes per partner is '+d.delay+' days. '+d.returning+'% of workers in the prior week returned. Sample operating cost is $'+fmt(d.cost)+' across '+fmt(d.actual)+' accepted hours, or $'+(d.cost/d.actual).toFixed(2)+' per accepted hour, including partner payments, field staff, travel, devices and support. The forecast sums the next four weeks of eligible shifts at recurring partners, adjusted for participation and acceptance. It excludes unsigned opportunities and pending reviews. All costs and volumes are illustrative.');
+
+
+// Current-month health is separate from both rolling windows and what-if forecasts.
+const sum=a=>a.reduce((n,v)=>n+v,0);
+const pct=n=>Number((n*100).toFixed(1))+'%';
+const hours=n=>fmt(n)+' h';
+const median=values=>{const a=[...values].sort((x,y)=>x-y),mid=Math.floor(a.length/2);return a.length%2?a[mid]:(a[mid-1]+a[mid])/2};
+const states=['Healthy','At risk','Recovery plan','Critical','Ramping up'];
+const stateClass=['good','risk','recover','urgent','ramp'];
+const health=p=>!p?4:p[2]>=2?3:p[2]===1?2:p[0]+p[1]<105?1:0;
+const badge=i=>'<span class="tag '+stateClass[i]+'">'+states[i]+'</span>';
+const pad=n=>String(n).padStart(2,'0');
+// Round the two portfolio estimates to hundreds, then allocate whole hours in proportion to eligible shifts.
+function allocate(weights,raw){
+ const rounded=100*Math.round(raw/100),total=sum(weights);
+ if(!total)return weights.map(()=>0);
+ let used=0;
+ return weights.map(w=>Math.round((used+=w)*rounded/total)-Math.round((used-w)*rounded/total));
 }
+function calculate(d,scenario){
+ const [util,accept]=scenario?d.high:[.90,.90],workers=sum(d.crew),workdays=20,daily=4;
+ const activeRaw=workers*workdays*daily*util*accept;
+ const starterCrew=8,starterYield=.80;
+ const rampRaw=sum(d.rampDays)*starterCrew*daily*starterYield;
+ const existing=allocate(d.crew,activeRaw),launches=allocate(d.rampDays,rampRaw);
+ const current=sum(existing),newHours=sum(launches),total=current+newHours;
+ const teamSum=i=>sum(d.team.map(x=>x[i]));
+ const prior=teamSum(2),returned=teamSum(3),actual=sum(d.weekly),rejected=teamSum(5);
+ const decided=actual+rejected,submitted=decided+d.pending;
+ const costIndex=Math.round(d.spendIndex*sum(steps[0].weekly)/actual);
+ const sites=existing.concat(launches).map((n,i)=>({id:i,h:n,region:areaIndex[i],status:health(d.pace[i]),pace:d.pace[i],workers:d.crew[i]||starterCrew,days:d.rampDays[i-existing.length]||workdays}));
+ return {util,accept,workers,daily,workdays,starterCrew,starterYield,activeRaw,rampRaw,current,newHours,total,sites,prior,returned,actual,rejected,decided,submitted,costIndex,retention:returned/prior,delay:median(d.elapsed)};
+}
+const healthHelp='Recurrence requires a signed agreement, accepted footage in two consecutive weeks and another scheduled shift. Monthly health compares accepted hours to date plus expected hours from the remaining scheduled shifts against the agreed monthly target. The demo flags projections below 105% to allow a 5% buffer. One missed cycle triggers a recovery plan and two trigger escalation. New deployments are tracked separately.';
+function healthStrip(m){
+ return '<div class="box health"><div class="row"><h4>Partner health</h4><span class="subtle">Current contract month · '+m.sites.length+' signed</span></div><div class="chips">'+states.map((s,i)=>'<span class="tag '+stateClass[i]+'"><b>'+m.sites.filter(x=>x.status===i).length+'</b> '+s+'</span>').join('')+'</div>'+
+ '<p class="subtle">'+(tab===4?'Monthly commitments are assessed separately from four-week projections.':'Based on monthly commitments. See Capacity &amp; recovery for the follow-up queue.')+'</p></div>';
+}
+function forecastDetails(d,m){
+ const base=calculate(d,0),high=calculate(d,1);
+ return '<details><summary>Forecast assumptions and scenarios</summary><p>Each recurring partner contributes its scheduled workers × 4 eligible hours per day × 20 workdays × utilization × acceptance. Utilization is the share of planned time workers actually submit. Acceptance is the share of submitted hours expected to pass review.</p>'+
+ table(['Scenario','Utilization','Acceptance','Existing partners'],[['Conservative','90%','90%',hours(base.current)],['High performance',pct(high.util),pct(high.accept),hours(high.current)]])+
+ '<p><strong>Selected scenario.</strong> '+m.workers+' workers × 4 h × 20 days × '+pct(m.util)+' × '+pct(m.accept)+' = '+fmt(Number(m.activeRaw.toFixed(1)))+' h before rounding.</p>'+
+ '<p><strong>New deployments.</strong> '+d.rampDays.length+' signed businesses have '+sum(d.rampDays)+' scheduled site-days between them, with 8 volunteers per site. At 4 hours per day and an 80% combined yield for new teams, that adds '+fmt(Number(m.rampRaw.toFixed(1)))+' h before rounding. The same launch schedule applies in both scenarios.</p>'+
+ '<p>Both estimates round to the nearest 100 hours before addition. Site shares follow scheduled worker-days. Unapproved opportunities, unsigned pilots and footage awaiting decisions are excluded. These are planning assumptions for the next 28 days, separate from monthly contractual targets.</p></details>';
+}
+function production(d){
+ const m=calculate(d,mode);
+ const pieces=[['Accepted',m.actual,'#006abd'],['Awaiting review',d.pending,'#e69b24'],['Rejected',m.rejected,'#c34f51']];
+ return '<div class="kpi">'+card('Accepted hours',fmt(m.actual),'Last 4 weeks')+card('Existing partners',hours(m.current),d.flow[7]+' recurring partners')+card('New deployments',hours(m.newHours),d.rampDays.length+' signed businesses')+card('Total forecast',hours(m.total),'Next 4 weeks')+'</div>'+
+ '<div class="pair">'+box('Weekly accepted hours',chart(d.weekly)+'<span class="subtle">Four weeks ending on day '+d.day+' · '+fmt(m.submitted)+' hours submitted</span>')+
+ box('Review status','<div class="barline">'+pieces.map(([,n,c])=>'<i style="flex:'+n+';background:'+c+'"></i>').join('')+'</div>'+pieces.map(([name,n,c])=>'<div class="legend"><i style="--c:'+c+'"></i>'+name+'<b>'+hours(n)+'</b></div>').join('')+
+ '<p><strong>'+pct(m.actual/m.decided)+' acceptance</strong> by duration across '+fmt(m.decided)+' reviewed hours.</p><p class="age"><strong>'+d.overdue+' h</strong> pending for over 48 hours. Oldest batch waiting '+d.oldest+' hours.</p><span class="subtle">48 hours is a sample alert threshold.</span>')+'</div>'+
+ healthStrip(m)+callout(...d.action)+forecastDetails(d,m)+
+ extra('First accepted hour and weekly retention','The median time to the first accepted hour is <strong>'+m.delay+' days</strong> across '+d.elapsed.length+' recurring partners in this sample. The clock runs from first contact until the partner accumulates 60 accepted minutes. Of '+m.prior+' workers active in the previous week, '+m.returned+' recorded again in the latest week ('+pct(m.retention)+').')+
+ extra('Cost per accepted hour','I’d divide partner payments, referral incentives, field operations, equipment, logistics, QA and support costs by accepted hours for the same period. With Perle’s cost data, I’d compare sites doing similar work and prioritize the next investment by additional accepted hours per dollar.')+
+ extra('Illustrative cost index','Day 30 sets the baseline at 100. In this example, the operating spend index is '+d.spendIndex+' and the cost per accepted hour index is <strong>'+m.costIndex+'</strong>. The unit index equals the spend index × '+fmt(sum(steps[0].weekly))+' baseline hours ÷ '+fmt(m.actual)+' accepted hours. Both indices use four-week windows and fictional spending assumptions.');
+}
+
 function acquisition(d){
  let labels=['Identified','Approached','Spoke to a decision-maker','Qualified','Assessed','Pilot started','Signed','Recurring'];
- let channels=['My outreach','Ambassadors','Referrals','Associations'];
+ let channels=['My outreach','Ambassadors','Community referrals','Industry groups'];
  return '<div class="pair">'+box('Commercial pipeline',labels.map((l,i)=>'<div class="lane"><span>'+l+'</span><i style="--pct:'+d.flow[i]/d.flow[0]*100+'%"></i><b>'+fmt(d.flow[i])+'</b></div>').join(''))+
- box('Where partners came from',table(['Source','Reached','Signed','Repeat'],d.source.map((a,i)=>[channels[i],...a]))+note('Repeat counts recurring partners. Each business has one source. Partners can sign after a limited, authorized pilot.')+
+ box('Where partners came from','<div class="sources">'+table(['Source','Approached','Signed','Recurring'],d.source.map((a,i)=>[channels[i],...a]))+'</div>'+note('Each business has one source. Outreach and signatures are cumulative. Recurring partners are active at the checkpoint. A limited pilot requires written permission and agreed terms. Signed means the business has a commercial production agreement.')+
  '<p><strong>'+(100*d.flow[7]/d.flow[1]).toFixed(1)+'% of approached businesses</strong> are recording regularly at this checkpoint.</p>')+'</div>'+
  callout('What I’d test next','I’d compare first-contact dates and recurring hours for similar businesses. A new introduction may still be waiting for a first review. I’d give each group the same time to convert before shifting the outreach budget.')+
- extra('What qualifies a business?','I’d check demand for the tasks, hours available across shifts, willing participants, access to a decision-maker and device availability. A site moves to a pilot only when permissions, privacy, safety and commercial terms for the test are clear.');
+ extra('What qualifies a business?','I’d check task demand, hours available across shifts, voluntary participation, access to a decision-maker and device readiness. A site moves to a pilot only when permissions, privacy, safety and commercial terms for the test are clear.');
 }
 
 function mapView(d){
@@ -596,46 +760,95 @@ function mapView(d){
  box('Recurring partners by area','<p>Select a city to review sample sites and their next actions. Markers represent regional totals.</p><div class="places">'+geoCities.map(([name],i)=>btn(i,name+'<strong>'+counts[i]+'</strong>','')).join('')+'</div><div id="location" aria-live="polite"></div>')+'</div>'+
  note('Illustrative locations in southern, southeastern and northeastern Brazil. All businesses are fictional. A zero means the area has no recurring partner at this checkpoint.');
 }
+
+function assignment(x,d){
+ return [tasks[(x.id+d.day/30-1)%tasks.length],
+  ['Check the remaining shifts','Field ambassador','Within 24 hours','Confirm workers, devices and the next upload window. Agree on a backup shift if coverage is thin.'],
+  ['Agree on a recovery plan','Country Lead','Today','Review the missed month with the owner. Set a weekly milestone, assign a supervisor and check the next batch with QA.'],
+  ['Escalate repeated shortfalls','Country Lead + Product Ops','Today','Meet the owner, confirm the cause and set a recovery deadline. Escalate any change to the agreement for approval.'],
+  ['Supervise the launch','Field ambassador','Before the first shift','Recheck permissions, volunteer consent and device readiness. Review the first upload before expanding.']
+ ][x.status];
+}
 function detail(d){
- const list=areaIndex.map((a,i)=>a===area&&i<d.flow[6]?i:-1).filter(i=>i>=0);
- const sum=list.reduce((s,i)=>s+(capacities[day][i]||0),0);
- if(!list.includes(site))site=list[0];
+ const m=calculate(d,mode),list=m.sites.filter(x=>x.region===area);
  const loc=one('#location');
- loc.innerHTML='<h4>'+areas[area]+'</h4><p>'+list.length+' signed · '+fmt(sum)+' h projected over 4 weeks</p>';
+ loc.innerHTML='<h4>'+areas[area]+'</h4><p>'+list.length+' signed · '+hours(sum(list.map(x=>x.h)))+' projected over 4 weeks</p>';
  if(!list.length){loc.innerHTML+='<p>I’d validate introductions and local support before scheduling a visit.</p>';return}
- loc.innerHTML+='<select aria-label="Select a sample partner">'+list.map(i=>'<option value="'+i+'" '+(i===site?'selected':'')+'>Site '+String(i+1).padStart(2,'0')+' · '+sectors[i%sectors.length]+'</option>').join('')+'</select><div id="visit"></div>';
+ if(!list.some(x=>x.id===site))site=list[0].id;
+ loc.innerHTML+='<select aria-label="Select a sample partner">'+list.map(x=>'<option value="'+x.id+'" '+(x.id===site?'selected':'')+'>Site '+pad(x.id+1)+' · '+sectors[x.id%sectors.length]+'</option>').join('')+'</select><div id="visit"></div>';
  const sel=loc.querySelector('select');
  function show(){
-   let cap=capacities[day][site],t=cap?tasks[(site+day)%tasks.length]:['Authorized pilot review','Country Lead','In 3 days','Check first-batch feedback and book the next supervised shift.'];
-   one('#visit').innerHTML='<span class="tag '+(cap?'':'flag')+'">'+(cap?'Recurring · '+fmt(cap)+' h projected':'In deployment')+'</span><div class="over">'+t[0]+'</div><p>'+t[3]+'</p><span class="subtle">'+t[1]+' · '+t[2]+'</span>';
+  const x=list.find(v=>v.id===site),t=assignment(x,d),p=x.pace;
+  one('#visit').innerHTML='<div class="chips">'+badge(x.status)+'<strong>'+(p?'Recurring':'In deployment')+' · '+hours(x.h)+'</strong></div>'+
+  '<span class="subtle">Next 4 weeks · '+x.workers+' workers × '+x.days+' days</span>'+
+  (p?'<p><strong>'+ (p[0]+p[1])+'% of monthly target projected</strong></p><span class="subtle">'+p[0]+'% accepted + '+p[1]+'% expected from booked shifts. Consecutive missed months so far · '+p[2]+'.</span>':'<p>Monthly tracking starts with the first applicable contract period.</p>')+
+  '<div class="over">'+t[0]+'</div><p>'+t[3]+'</p><span class="subtle">'+t[1]+' · '+t[2]+'</span>';
  }
  sel.onchange=()=>{site=Number(sel.value);show()};show();
 }
 function ambassadors(d){
- let team=d.team.map((n,i)=>['Field lead '+String(i+1).padStart(2,'0'),n,[[2],[4,3,2],[6,5,4,2,2]][day][i],[[72],[90,84,81],[94,89,88,87,83]][day][i]+'%']);
- return '<div class="kpi">'+card('Productive',team.length,'Field ambassadors')+card('Businesses reached',d.source[1][0],'Ambassador outreach')+card('Partners supported',d.flow[7],'All acquisition sources')+card('Worker return',d.returning+'%','Week over week')+'</div>'+
- table(['Owner','Partners','Sessions','Return'],team)+note('Each recurring partner has one field lead. Return measures workers who came back from the prior week. Sessions are independent onboarding sessions in the last four weeks. The overall return rate counts workers, weighted by team size.')+
- callout('What I’d coach this week',['I’d watch the next onboarding session with the first field lead, document the questions workers ask and use them to train the next two candidates.','I’d pair the most experienced field lead with a newer ambassador and check whether a guided upload improves second-week participation.','I’d ask each ambassador to train a backup and run one session without me before we open another region.'][day]);
+ const m=calculate(d,mode);
+ const team=d.team.map(([partners,sessions,prior,returned,accepted,rejected],i)=>['Field lead '+pad(i+1),partners,sessions,returned+' / '+prior,pct(returned/prior),fmt(accepted),fmt(rejected),pct(accepted/(accepted+rejected))]);
+ return '<div class="kpi">'+card('Productive',team.length,'Field ambassadors')+card('Businesses approached',d.source[1][0],'Ambassador outreach')+card('Partners supported',d.flow[7],'All acquisition sources')+card('Worker return',pct(m.retention),m.returned+' of '+m.prior+' prior workers')+'</div>'+
+ '<div class="roster">'+table(['Owner','Partners','Sessions','Returned / prior','Return','Accepted h','Rejected h','Acceptance'],team)+'</div>'+
+ note('Each recurring partner has one field lead, regardless of acquisition source. Sessions count independent onboarding sessions in the last four weeks. Return is the share of last week’s workers who recorded again this week. Acceptance is based on hours with a review decision in the last four weeks. Both overall rates use totals across teams.')+
+ callout('What I’d coach this week',['I’d observe a field session, document the questions workers ask and use them to train the next two candidates.','I’d pair the most experienced lead with a newer ambassador and check whether a guided upload improves second-week participation.','I’d pair the fifth lead with the second to review rejected batches and test whether better camera setup improves acceptance and return.'][d.day/30-1]);
 }
-const views=[production,acquisition,mapView,ambassadors];
+
+
+function opportunities(d){
+ const i=d.day/30-1,phones=[2,10,20][i],yieldRate=.80;
+ const rows=[
+  ['Loan compatible phones',phones*4*20,'Product Ops · 48 hours','Confirm '+phones+' spare phones, delivery and custody. Pilot two shifts before rolling out the full loan.'],
+  ['Onboard more workers',[200,600,1200][i],'Field ambassador · 3 days','Confirm volunteers, available mounts and supervisor time for one additional onboarding session per site.'],
+  ['Open a second shift',[300,1000,2000][i],'Site supervisor · 5 days','Confirm task variety, staffing and access. Get the owner’s approval for extra shift coverage.'],
+  ['Resolve upload bottlenecks',[100,300,600][i],'Technical lead · 24 hours','Stagger transfers and test bandwidth before requesting a network upgrade. Count only future recording time.'],
+  ['Prevent repeat rejections',[50,200,400][i],'QA lead · next shift','Review sample failures and check camera position during a supervised retest. Count only future hours saved.']
+ ];
+ const gross=sum(rows.map(row=>row[1]))*yieldRate,shared=[40,200,400][i],overlap=shared*yieldRate;
+ return {rows,gross,shared,overlap,net:gross-overlap,yieldRate};
+}
+function recovery(d){
+ const m=calculate(d,mode),o=opportunities(d);
+ const flagged=m.sites.filter(x=>x.status>0&&x.status<4).sort((a,b)=>b.status-a.status||(a.pace[0]+a.pace[1])-(b.pace[0]+b.pace[1]));
+ const queue=flagged.map(x=>'<button data-site="'+x.id+'"><span>Site '+pad(x.id+1)+' · '+geoCities[x.region][0]+'</span>'+badge(x.status)+'<b>'+(x.pace[0]+x.pace[1])+'% →</b></button>').join('');
+ return '<div class="kpi">'+card('Gross potential',hours(o.gross),'Across five actions')+card('Overlap',hours(o.overlap),'Counted twice')+card('Net potential',hours(o.net),'Outside the forecast')+card('Needs attention',flagged.length,'Recurring partners')+'</div>'+
+ healthStrip(m)+'<div class="pair">'+box('Where more hours could come from','<p>Potential accepted hours over four weeks after rollout, subject to approval. Select an action to see what it would take.</p>'+
+ o.rows.map(([label,raw,who,what],i)=>'<details><summary><span>'+label+'</span><b>+'+hours(raw*o.yieldRate)+'</b></summary><span class="subtle">'+who+'</span><p>'+what+'</p><p>'+(i===0?(raw/80)+' phones × 4 hours × 20 days = ':'')+fmt(raw)+' eligible hours × '+pct(o.yieldRate)+' combined yield.</p></details>').join('')+
+ '<p class="subtle">The same '+fmt(o.shared)+' eligible hours require both a phone and a second shift. Subtracting '+hours(o.overlap)+' once leaves '+hours(o.net)+' of potential output. No other overlap is assumed.</p>')+
+ box('Monthly follow-up queue','<p>Ordered by missed months, then projected share of target. Select a partner to open its action on the field map.</p><div class="queue">'+queue+'</div>')+'</div>'+
+ callout('What I’d authorize first','I’d protect existing commitments, test the lowest-cost fix and compare added accepted hours per dollar. I’d ask HQ to approve equipment or extra staffing before committing funds. Only confirmed shifts enter the forecast, after checking for overlap by site, worker and time.')+
+ extra('How monthly health works',healthHelp)+extra('How I’d verify the gain','The example assumes a full four-week run after each fix is in place. The deadlines above are for the first action. I’d check capacity daily against the original schedule, isolate any gains already in the forecast and report incremental accepted hours after review. A change that only protects scheduled output counts as recovery, with zero added capacity.');
+}
+const views=[production,acquisition,mapView,ambassadors,recovery];
 function paint(){
- const d=steps[day];
- all('[data-day]').forEach((b,i)=>b.setAttribute('aria-pressed',i===day));
- all('[data-tab]').forEach((b,i)=>b.setAttribute('aria-pressed',i===tab));
+ const d=steps[day],showScenario=tab===0||tab===2;
+ for(const [k,v] of [['day',day],['tab',tab],['mode',mode]])all('[data-'+k+']').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset[k])===v));
+ one('#scenario').hidden=!showScenario;
+ const openLabels=all('#panel details[open] summary').map(s=>s.firstChild.textContent);
  panel.innerHTML=views[tab](d);
+ all('#panel details').forEach(x=>{if(openLabels.includes(x.querySelector('summary').firstChild.textContent))x.open=true});
  if(tab===2)detail(d);
- one('#status').textContent='Day '+d.day+' · '+all('[data-tab]')[tab].textContent+' · '+d.flow[7]+' recurring partners';
+ one('#status').textContent='Day '+d.day+' · '+one('[data-tab="'+tab+'"]').textContent+' · '+d.flow[7]+' recurring partners'+(showScenario?' · '+one('[data-mode="'+mode+'"]').textContent:'');
  scrollState();
 }
-all('[data-day]').forEach((b,i)=>b.onclick=()=>{day=i;paint()});
-all('[data-tab]').forEach((b,i)=>b.onclick=()=>{tab=i;paint()});
+all('[data-day]').forEach(b=>b.onclick=()=>{day=Number(b.dataset.day);paint()});
+all('[data-tab]').forEach(b=>b.onclick=()=>{tab=Number(b.dataset.tab);paint()});
+all('[data-mode]').forEach(b=>b.onclick=()=>{mode=Number(b.dataset.mode);paint()});
 panel.onclick=e=>{
+ const s=e.target.closest('[data-site]');
+ if(s){
+  site=Number(s.dataset.site);area=areaIndex[site];tab=2;paint();
+  one('#location select').focus({preventScroll:true});
+  one('#location').scrollIntoView({block:'center'});return;
+ }
  const b=e.target.closest('[data-region]');
  if(!b)return;
  area=Number(b.dataset.region);
  all('[data-region]').forEach(k=>k.setAttribute('aria-pressed',Number(k.dataset.region)===area));
  detail(steps[day]);
 };
+document.addEventListener('toggle',scrollState,true);
 paint();
 
 </script>
