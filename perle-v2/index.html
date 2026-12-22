@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perle Brazil | 90-day commercial plan by Will Del Valle</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="How I would recruit business partners in Brazil, lead the first recording shifts and grow recurring video collection for Perle. Explore the 90-day plan and interactive dashboard.">
+<meta property="og:title" content="Scaling commercial video collection in Brazil">
+<meta property="og:description" content="A 90-day execution plan for Perle by Will Del Valle. Includes an interactive field operations dashboard.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://willdelvalle-ai.vercel.app/perle-v2">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%230055B3' d='M12 2a2 2 0 0 1 2 2c0 .74-.4 1.39-1 1.73V7h1a3 3 0 0 1 3 3h1a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-1v1a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3v-1H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1a3 3 0 0 1 3-3h1V5.73c-.6-.34-1-.99-1-1.73a2 2 0 0 1 2-2M9 13a2 2 0 0 0-2 2a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2a2 2 0 0 0-2-2zM9 9a1 1 0 0 0-1 1a1 1 0 0 0 1 1a1 1 0 0 0 1-1a1 1 0 0 0-1-1m6 0a1 1 0 0 0-1 1a1 1 0 0 0 1 1a1 1 0 0 0 1-1a1 1 0 0 0-1-1Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--blue:#0055b3;--ink:#101f34;--grey:#4c5e73;--line:#dce4ee;--pale:#f3f7fc;--sea:#006e5d;--mono:ui-monospace,'SFMono-Regular',Consolas,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;color:var(--ink);font:16px/1.58 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+h1,h2,h3,h4,p,figure,ul,ol,blockquote{margin:0}
+button,select{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--blue);text-underline-offset:4px}
+a,button,summary,select{-webkit-tap-highlight-color:transparent}
+button{border:0;background:none;padding:0}
+a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #ec9921;outline-offset:3px}
+a:hover{text-decoration:underline}
+p{color:var(--grey)}
+strong{font-weight:650;color:var(--ink)}
+svg{display:block;max-width:100%}
+.wrap{width:min(1136px,90%);margin:auto}
+.skip{position:absolute;top:-90px;z-index:40;padding:10px;background:white}
+.skip:focus{top:0}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header .wrap,nav,.row,.actions,.brand,.btn,.label,.legend,.switch,.tabs{display:flex;align-items:center}
+header .wrap,.row{justify-content:space-between;gap:14px}
+header .wrap{height:68px}
+header a,.btn,footer a{text-decoration:none}
+.brand{font-weight:750;font-size:18px;letter-spacing:-.045em;gap:12px;white-space:nowrap}
+.brand span{color:#53667e;border-left:1px solid var(--line);padding-left:12px;font-size:13px;letter-spacing:-.01em;font-weight:500}
+nav{gap:clamp(16px,2.4vw,34px)}
+nav a{font-size:14px;font-weight:550;color:var(--grey)}
+nav a:hover,nav a.current{color:var(--blue);text-decoration:none}
+header .small{font-size:14px;font-weight:650}
+#menu{display:none}
+#progress{position:absolute;bottom:-1px;height:2px;background:#0870d9;left:0;transform-origin:left;width:100%;transform:scaleX(0)}
+h1,h2,h3,h4{font-weight:700;line-height:1.12;letter-spacing:-.04em;text-wrap:balance}
+h1{font-size:clamp(46px,5.05vw,68px);line-height:1.055;letter-spacing:-.056em}
+h1 span{color:var(--blue)}
+h2{font-size:clamp(32px,3.4vw,46px);letter-spacing:-.047em}
+h3{font-size:22px;letter-spacing:-.03em;line-height:1.25}
+h4{font-size:16px;letter-spacing:-.015em;line-height:1.4}
+.label{font-size:12px;letter-spacing:.125em;text-transform:uppercase;font-weight:700;color:var(--blue);gap:11px;line-height:1.5;margin-bottom:17px}
+.label:before{content:"";width:25px;height:2px;background:currentColor;flex:none}
+.hero{padding:clamp(40px,5.2vw,76px) 0 35px;background:radial-gradient(ellipse at 77% 33%,#eaf4ff 0%,transparent 45%),linear-gradient(#fff,#f8fbff);border-bottom:1px solid var(--line)}
+.heroGrid{display:grid;grid-template-columns:1.13fr 1fr;align-items:center;gap:1.4%}
+.lead{font-size:clamp(17px,1.4vw,19px);line-height:1.55;max-width:56ch;margin-top:21px}
+.actions{flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{font-size:15px;line-height:1.3;font-weight:600;padding:15px 19px;gap:12px;justify-content:center;border:1px solid #b9cbe1;color:#084f9e;border-radius:9px;background:#fff;transition:background .18s,box-shadow .18s}
+.btn:hover{background:#e5f1ff;text-decoration:none}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:white;box-shadow:0 4px 10px #0055b320}
+.btn.primary:hover{background:#003f85}
+.icon{width:18px;height:18px;display:inline-block;flex:none;vertical-align:middle}
+.heroMap{position:relative}
+.heroMap>svg{width:100%;overflow:visible}
+.geo{fill:#e2edfa;stroke:#fbfdff;stroke-width:1.3;stroke-linejoin:round}
+#stRS{fill:#0055b3}
+#stMG,#stSP,#stBA,#stPE,#stRJ{fill:#aacbf3}
+.blink{animation:pulse 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,100%{opacity:.2;transform:scale(.8)}50%{opacity:.5;transform:scale(1.12)}}
+.heroMap figcaption{font-size:12px;position:absolute;top:1%;right:0;color:#435f82;display:flex;align-items:center;gap:6px}
+.heroMap figcaption:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--blue)}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);margin-top:42px;border-top:1px solid #cbdbea;padding-top:25px}
+.nums div{padding:0 8px 0 14%;border-left:1px solid #cbdbea}
+.nums div:first-child{border:0;padding-left:0}
+.nums strong{display:block;font-size:clamp(36px,3.4vw,48px);font-weight:700;line-height:1.08;letter-spacing:-.05em}
+.nums span{font-size:15px;display:block;color:#405779;margin-top:6px;font-weight:500}
+.note{font-size:13px;line-height:1.55;color:#586b83;margin-top:19px}
+.block{padding:clamp(55px,6.5vw,94px) 0}
+.split{display:grid;grid-template-columns: .83fr 1.17fr;gap:8%}
+.intro{margin-top:18px;font-size:17px;max-width:65ch}
+.narrative{align-self:start;position:sticky;top:108px}
+.steps{padding:0;list-style:none;position:relative}
+.steps li{position:relative;padding:0 0 31px 38px;border-left:1px solid #bbd3ef;margin-left:8px}
+.steps li:last-child{border-left-color:transparent;padding-bottom:0}
+.steps li:before{content:"";width:12px;height:12px;background:var(--blue);box-shadow:0 0 0 5px #e1edfe;border:2px solid #fff;position:absolute;top:4px;left:-9px;border-radius:50%}
+.steps p,.story p,.how p{margin-top:10px;font-size:15px}
+.over{font-size:12px;letter-spacing:.08em;font-weight:700;color:var(--blue);text-transform:uppercase;margin-bottom:8px}
+.quote{padding:17px 21px;border-left:3px solid var(--blue);margin-top:28px;background:var(--pale);font-size:15px;color:#274565}
+.quote .over{font-size:11px;display:block}
+.pale{background:var(--pale);border-block:1px solid var(--line)}
+.titleRow{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:end;margin-bottom:35px}
+.tableBox{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:white}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:14px}
+th,td{padding:12px 20px;border-bottom:1px solid #e8edf3;line-height:1.4}
+th{font-weight:600}
+thead th{background:#e9f0fa;color:#294867;font-size:13px}
+th:first-child,td:first-child{text-align:left}
+tbody th{font-weight:500}
+tr:last-child>*{border-bottom:0}
+.milestones td:last-child{color:var(--blue);font-weight:700}
+.milestones tr.em>*{background:#e8f3ff;color:#004991;font-weight:700}
+.tcols{display:grid;grid-template-columns:1fr .85fr;gap:6%;align-items:start}
+.road{display:grid;gap:23px}
+.road article+article{border-top:1px solid #d5e0ed;padding-top:23px}
+.road strong{font-size:16px}
+.road p{font-size:15px;margin-top:6px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;font-weight:650;list-style:none;padding:19px 0;line-height:1.4}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-weight:400;color:var(--blue);font-size:22px;line-height:1}
+details[open] summary:after{content:"−"}
+details p{font-size:15px;padding-bottom:18px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;margin-top:36px}
+.how article{border-top:2px solid #cbdcee;padding-top:21px}
+.how .icon{width:28px;height:28px;color:var(--blue);margin-bottom:18px}
+.how h3{font-size:20px}
+.story{margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:5%;border-top:1px solid var(--line);padding-top:28px}
+
+.dark{background:#0c203b;color:white}
+.dark .label{color:#87c2ff}
+.dark .titleRow p{color:#c9d7ed}
+.board{background:#f3f6fa;color:var(--ink);border-radius:18px;overflow:hidden;box-shadow:0 20px 40px #00122530}
+.bar,.tabs{background:white;padding:19px 25px 13px}
+.bar h3{font-size:19px}
+.demo{font-size:12px;display:flex;align-items:center;gap:6px;color:#7b4e00;margin-top:3px;font-weight:550}
+.demo:before{content:"";background:#e69b24;width:7px;height:7px;border-radius:100%}
+.switch{background:#edf2f8;border:1px solid var(--line);padding:3px;border-radius:10px;gap:4px}
+.switch button,.tabs button{font-size:14px;font-weight:600;color:#4e5d71}
+.switch button{padding:8px 16px;border-radius:7px}
+.switch button[aria-pressed=true]{background:var(--blue);color:white;box-shadow:0 1px 4px #13264220}
+.tabs{gap:26px;padding-block:0;border-bottom:1px solid var(--line)}
+.tabs button{padding:13px 0 11px;border-bottom:3px solid transparent}
+.tabs button[aria-pressed=true]{color:var(--blue);border-color:var(--blue)}
+.tabs button:hover,.switch button[aria-pressed=false]:hover{color:var(--blue)}
+#panel{padding:21px;min-height:425px}
+.kpi,.pair,.tri{display:grid;gap:14px}
+.kpi{grid-template-columns:repeat(4,1fr)}
+.pair{grid-template-columns:1.18fr 1fr;margin-top:14px}
+.tri{grid-template-columns:repeat(3,1fr);margin-top:14px}
+.box{padding:20px;border:1px solid var(--line);border-radius:12px;background:white;min-width:0}
+.box .row{flex-wrap:wrap;gap:4px}
+.kpi .box{padding:15px 17px}
+.kpi b{font-size:clamp(23px,2.15vw,31px);letter-spacing:-.04em;display:block;line-height:1.4;margin:3px 0}
+.kpi small{font-size:12px;color:#506581;display:block}
+.kpi span,.subtle,.board .note{display:block;font-size:13px;color:#536780;line-height:1.45}
+.kpi span{font-weight:550}
+.chart{width:100%;margin-top:14px}
+.chart text{font-size:12px;fill:#526583}
+.chart .val{font-weight:700;fill:#104684}
+.barline{display:flex;gap:3px;height:13px;overflow:hidden;border-radius:5px;margin:19px 0}
+.legend{margin:9px 0;font-size:14px;color:#354c66;gap:8px}
+.legend i,.key{background:var(--c);border-radius:3px;width:9px;height:9px;flex-shrink:0;display:inline-block}
+.legend b{margin-left:auto;color:var(--ink)}
+.decide{border-left:4px solid #c57609;display:flex;align-items:flex-start;gap:14px;padding:17px 20px;background:#fffaf0;color:#6a4203;border-radius:8px;margin-top:14px}
+.decide p{font-size:14px;color:#644815;margin-top:4px}
+.decide .icon{margin-top:3px}
+.board .note{margin-top:12px}
+.board details{margin-top:6px;border-color:#d5e0ed}
+.board details p,.board summary{font-size:14px}
+.board .tableBox{margin-top:14px}
+.board .box p{font-size:14px;margin-top:9px}
+.board h4{font-size:16px}
+.board .pair:first-child{margin-top:0}
+.lane{display:grid;grid-template-columns:165px 1fr 42px;align-items:center;gap:10px;font-size:14px;margin-top:13px}
+.lane b{text-align:right}
+.lane i{height:9px;border-radius:4px;background:#edf3fb}
+.lane i:before{content:"";display:block;height:100%;width:var(--pct);border-radius:inherit;background:var(--blue)}
+.factor{color:var(--blue);display:block;letter-spacing:-.035em;font-size:24px;margin:8px 0}
+.tag{display:inline-flex;align-items:center;padding:4px 9px;background:#edf3fa;border-radius:5px;color:#344b69;font-weight:600;font-size:12px}
+.field{position:relative;align-self:stretch;display:flex;align-items:center;justify-content:center}
+.atlas{position:relative;width:min(100%,455px);margin:auto}
+.atlas svg{width:100%}
+.pin{position:absolute;transform:translate(-50%,-50%);width:32px;height:32px;border-radius:100%;border:2px solid white;color:white;background:#0055b3;box-shadow:0 1px 7px #00183544;font-size:13px;font-weight:700}
+.pin[aria-pressed=true]{background:#092143;outline:3px solid #78baff}
+.pin:hover{background:#163e6f}
+.pin.zero{background:white;color:#3c5776;border-color:#aac4e3}
+.places{display:grid;grid-template-columns:repeat(2,1fr);gap:7px;margin-top:14px}
+.places button{border:1px solid #cfdaea;padding:9px;border-radius:7px;font-size:13px;font-weight:550;display:flex;justify-content:space-between;align-items:center;text-align:left;gap:4px}
+.places button[aria-pressed=true]{color:var(--blue);background:#eef6ff;border-color:#2b73bf}
+.places button:hover{border-color:var(--blue)}
+#location{margin-top:17px;border-top:1px solid var(--line);padding-top:14px}
+#location select{max-width:100%;width:100%;background:white;border:1px solid #bbcce0;border-radius:7px;padding:8px;font-size:14px;margin:10px 0}
+#location p{margin:5px 0}
+#location .over{font-size:11px;margin:12px 0 5px}
+#location .flag{color:#925400;background:#fff2d9}
+.live{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+.after{color:#bbd0e9;margin:19px 0 0;font-size:14px}
+.bio{padding-top:55px;border-top:1px solid var(--line);margin-top:55px;display:grid;grid-template-columns:1fr 1.1fr;gap:7%}
+.bio p+p{margin-top:13px}
+footer{background:var(--pale);font-size:13px;color:var(--grey);padding:25px 0;border-top:1px solid var(--line)}
+footer .row{flex-wrap:wrap}
+footer a{font-weight:600}
+@media(max-width:970px){
+.heroGrid{grid-template-columns:1.16fr 1fr}
+.hero .btn{padding:13px;font-size:14px;gap:7px}
+.nums div{padding-left:10%}
+.nums span{font-size:14px}
+.tcols,.split{gap:5%;grid-template-columns:1fr 1fr}
+.kpi{gap:9px}.kpi .box{padding:13px}
+.pair{grid-template-columns:1fr 1fr}
+.lane{grid-template-columns:135px 1fr 36px;font-size:13px;gap:6px}
+.box{padding:15px}
+th,td{padding:11px 12px}
+nav{gap:15px}
+header .small{display:none}
+}
+@media(max-width:790px){
+header .wrap{height:58px}
+#menu{display:flex;gap:7px;align-items:center;font-size:14px;font-weight:600;padding:10px 0}
+nav{display:none;position:absolute;top:100%;left:0;width:100%;padding:12px 5%;background:white;box-shadow:0 12px 20px #112a4b19}
+nav.open{display:grid;gap:0}
+nav a{padding:12px 0}
+.heroGrid,.split,.tcols,.titleRow,.how,.pair,.tri,.bio{grid-template-columns:1fr;gap:24px}
+.heroMap{width:min(100%,430px);margin:auto}
+h1{font-size:clamp(39px,7.6vw,54px);max-width:18ch}
+.nums{grid-template-columns:1fr 1fr;gap:20px 0;margin-top:20px}
+.nums div:nth-child(odd){border:0;padding-left:0}
+.narrative{position:static}
+.road{gap:17px}.road article+article{padding-top:17px}
+.how{gap:22px}.how .icon{margin-bottom:12px}.how article{padding-top:15px}
+.story{grid-template-columns:1fr;gap:25px}
+.dark .wrap{width:94%}
+.dark .titleRow,.after{padding:0 2.2%}
+.kpi{grid-template-columns:1fr 1fr}
+.kpi b{font-size:27px}
+.pair,.tri{gap:10px}
+.bar,.tabs{padding-inline:16px}
+#panel{padding:12px}
+.lane{grid-template-columns:155px 1fr 40px}
+.tabs{justify-content:space-between;gap:8px}
+.bar{flex-wrap:wrap}
+.tabs button{font-size:13px}
+.titleRow{gap:15px;margin-bottom:25px}
+.narrative{margin-bottom:11px}
+.bio{margin-top:32px;padding-top:34px}
+}
+@media(max-width:540px){
+.hero{padding-top:34px}
+.brand{gap:8px;font-size:16px}
+.brand span{font-size:12px;padding-left:8px}
+.actions{gap:9px;margin-top:22px}
+.btn,.hero .btn{font-size:14px;padding:13px 12px}
+.heroGrid{gap:20px}
+.heroMap{max-width:300px}
+.heroMap figcaption{font-size:10px}
+.nums{padding-top:20px}
+.nums span{font-size:13px;line-height:1.4}
+.note{font-size:12px}
+.intro,.lead{font-size:16px}
+.label{font-size:11px;letter-spacing:.09em;gap:9px}
+.steps li{padding-left:25px}
+th,td{font-size:13px;padding:11px 8px}
+thead th{font-size:12px}
+.milestones th:not(:first-child){width:17%}
+.board .bar{padding:16px 14px 3px}
+.switch{width:100%}.switch button{flex:1;padding:8px 0}
+.tabs{gap:2px;padding-inline:10px}
+.tabs button{font-size:12px;letter-spacing:-.025em;padding-inline:2px}
+.board th,.board td{font-size:12px;padding:10px 6px;overflow-wrap:anywhere}
+.board table{table-layout:fixed}
+.board th:first-child{width:34%}
+.board .note,.subtle,.kpi span{font-size:12px}
+.kpi .box{padding:11px}.kpi b{font-size:23px}.kpi small{font-size:11px}
+.box{padding:13px}
+.chart text{font-size:15px}
+.decide{padding:14px 12px;gap:8px}
+.decide .icon{display:none}
+.pin{width:26px;height:26px;font-size:11px}
+.places button{font-size:12px;padding:8px}
+.lane{grid-template-columns:130px 1fr 32px;font-size:12px}
+}
+@media(max-width:390px){
+.actions{display:grid;grid-template-columns:1fr}
+h1{font-size:36px}
+.tabs{padding-inline:6px}.tabs button{font-size:11px}
+#panel{padding:8px}.kpi .box{padding:9px}
+.brand span{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+@media print{
+header,.actions,footer,.tabs,#progress,.skip{display:none}
+.block,.hero{padding:24px 0}
+.wrap{width:100%}.narrative{position:static}.dark,.dark .titleRow p,.after,.dark .label{background:white;color:#182942}
+.heroGrid{grid-template-columns:1fr 1fr}h1{font-size:36px}h2{font-size:26px}
+table,.box,article,.steps li,.nums{break-inside:avoid}.board{box-shadow:none;border:1px solid #ddd}
+*{print-color-adjust:exact}
+}
+</style>
+</head>
+
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <div class="wrap">
+  <a href="/" class="brand">Will Del Valle <span>Proposal for Perle</span></a>
+  <button id="menu" aria-expanded="false" aria-controls="navigation">Menu <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg></button>
+  <nav id="navigation" aria-label="Plan sections">
+   <a href="#launch">First week</a><a href="#plan">90-day plan</a><a href="#partners">Partners</a><a href="#dashboard">Dashboard</a><a href="#team">Team</a><a href="#about">About me</a>
+  </nav>
+  <a class="small" href="mailto:willan.delvalle@gmail.com">Contact Will ↗</a>
+ </div>
+ <div id="progress"></div>
+</header>
+<main id="main">
+<section class="hero">
+ <div class="wrap">
+  <div class="heroGrid">
+   <div>
+    <div class="label">Perle &nbsp; / &nbsp; Country Lead, Brazil</div>
+    <h1>Scaling commercial video collection <span>in Brazil</span></h1>
+    <p class="lead">In my first five working days, I’d call 20 decision-makers I know and aim to book 10 meetings. In parallel, I’d work through Perle’s existing referrals to find the businesses closest to their first recording shift.</p>
+    <div class="actions">
+     <a class="btn primary" href="#plan">90-day plan <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+     <a class="btn" href="#dashboard"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v10H3zM14 3h7v5h-7zM3 17h7v4H3zM14 12h7v9h-7z"/></svg> Explore dashboard</a>
+    </div>
+   </div>
+   <figure class="heroMap">
+    <svg viewBox="0 0 500 420" role="img" aria-label="Proposed expansion from Rio Grande do Sul to selected markets in Brazil. Locations are illustrative.">
+     <defs>
+      <g id="country" class="geo"><path id="stAC" d="M97 165 92 169 90 169 90 170 87 171 86 173 82 173 80 176 76 177 76 178 75 176 62 176 61 177 58 177 58 176 57 176 57 161 58 160 51 166 41 166 41 164 40 164 39 161 37 160 31 160 33 156 29 150 28 150 27 146 25 145 26 143 23 141 23 139 26 139 25 137 36 142 59 147Z"/>
+<path id="stRO" d="M97 165 95 164 96 164 99 160 104 160 105 162 107 160 111 159 111 160 113 160 115 156 122 155 122 153 123 153 124 151 123 150 125 149 127 146 136 146 137 149 138 149 142 154 144 155 145 153 148 154 147 157 148 158 147 158 148 160 147 161 148 162 148 163 147 163 148 165 147 167 148 176 159 176 159 177 162 177 163 178 164 180 163 182 162 182 162 186 164 187 165 190 164 193 163 195 160 197 159 201 156 203 154 202 145 202 142 198 135 197 132 193 131 193 131 194 126 191 124 192 119 191 118 189 111 184 110 179 109 179 109 177 110 177 109 173 110 164 109 163Z"/>
+<path id="stRR" d="M174 62 163 62 160 66 159 69 160 71 158 72 158 73 156 73 154 70 151 69 151 70 148 71 147 79 144 78 144 77 138 72 138 71 140 71 140 69 139 69 139 67 138 65 137 65 138 63 137 62 138 61 138 57 139 56 137 50 135 48 136 44 130 42 129 39 123 39 121 27 116 23 115 20 116 20 117 22 121 22 122 24 130 24 133 26 133 27 135 27 136 23 145 21 150 18 153 18 153 17 157 14 156 11 160 11 161 10 161 11 163 12 162 18 165 18 167 23 166 27 164 27 165 30 163 34 163 38 166 42 165 45 166 45 169 49 173 51Z"/>
+<path id="stAM" d="M95 164 59 147 36 142 25 137 25 135 32 130 31 125 33 122 34 116 36 116 42 111 52 109 54 108 54 107 58 107 59 106 61 108 64 107 67 85 69 79 69 74 67 73 67 69 62 65 62 58 65 58 66 57 70 57 70 58 71 58 71 54 70 54 70 53 64 53 66 46 69 46 70 47 81 47 80 45 81 45 81 44 82 44 83 46 85 46 86 44 89 42 92 47 92 52 94 52 99 56 103 56 107 54 107 55 108 55 107 57 108 57 109 55 113 52 118 49 122 48 123 44 125 44 127 42 129 42 129 41 136 44 135 48 137 50 139 56 138 57 138 61 137 62 138 63 137 65 138 65 139 69 140 69 140 71 138 71 138 72 141 74 144 78 147 79 148 71 151 70 151 69 154 70 156 73 158 73 158 72 160 71 159 69 160 66 163 62 174 62 174 68 176 68 176 71 179 73 179 75 187 81 189 81 196 85 197 87 198 86 199 88 178 133 182 138 179 145 180 146 178 153 147 154 147 153 145 153 144 155 137 149 136 146 127 146 127 147 123 150 124 151 123 153 122 153 122 155 115 156 113 160 111 160 111 159 107 160 105 162 104 160 99 160 99 161Z"/>
+<path id="stPA" d="M174 62 173 51 174 51 174 52 178 51 179 48 183 49 183 47 187 47 189 44 193 44 193 45 196 45 197 44 197 45 198 44 204 45 204 43 203 43 202 41 203 38 206 40 206 39 213 38 216 39 215 42 215 45 216 46 219 46 221 47 222 49 224 49 224 50 226 49 226 50 229 51 229 52 228 52 230 56 232 56 233 64 234 66 237 68 239 75 244 76 244 78 241 78 236 80 240 80 241 81 250 77 253 75 253 74 255 74 254 76 256 82 259 85 261 83 266 84 270 82 267 90 267 91 268 91 271 83 273 83 276 79 277 79 278 81 280 79 278 79 278 78 280 75 280 73 281 73 282 71 283 71 283 72 284 71 289 72 289 71 288 71 289 71 289 70 292 72 295 72 295 73 297 73 297 74 299 75 303 75 301 78 302 78 301 79 301 82 300 82 301 84 299 87 299 90 296 92 297 95 296 97 294 98 290 107 276 119 279 119 281 121 281 122 280 122 281 124 279 127 279 129 278 129 275 133 272 134 270 141 271 147 268 153 263 158 261 164 198 161 195 160 194 158 192 158 192 156 187 153 186 151 187 148 185 146 184 142 182 140 182 138 178 133 199 88 198 86 197 87 196 85 189 81 187 81 179 75 179 73 176 71 176 68 174 68ZM249 70 251 71 250 75 248 76 247 78 244 79 246 73ZM279 67 279 69 278 71 277 71 278 73 277 73 276 76 275 76 275 78 273 79 273 80 271 78 271 80 268 79 267 82 263 82 262 81 262 82 258 82 256 80 255 77 257 76 257 75 255 74 255 71 258 66 261 65 277 66ZM255 64 256 65 253 67 253 65 255 65ZM268 63 269 63 269 65 266 66 265 65ZM264 61 266 61 265 64 260 64 260 62ZM259 58 260 61 259 64 257 64ZM262 58 263 58 263 59 260 60 260 58Z"/>
+<path id="stMS" d="M253 263 253 269 247 275 244 280 244 283 242 284 242 286 237 291 233 293 232 295 228 297 223 304 222 309 219 309 218 307 216 307 213 309 209 309 208 302 207 302 208 301 207 298 206 298 207 295 206 295 205 292 200 291 199 289 197 290 197 291 192 291 191 290 189 291 186 289 183 290 185 278 184 275 183 275 183 272 182 272 182 270 181 270 184 268 182 264 185 258 186 258 186 257 185 257 187 253 187 250 188 250 187 250 185 245 187 245 188 247 191 246 195 241 199 241 202 239 211 244 215 244 215 243 222 244 222 243 226 240 223 247 232 248 233 249 232 251 235 252 234 255 238 255 248 259 252 261Z"/>
+<path id="stAP" d="M244 76 239 75 237 68 234 66 233 64 232 56 230 56 228 52 229 52 229 51 226 50 226 49 224 50 224 49 222 49 222 48 219 46 216 46 215 45 215 42 216 39 216 40 219 42 222 42 225 40 226 41 229 41 229 40 230 40 231 42 234 42 234 41 236 40 239 34 239 32 241 31 243 26 245 25 245 23 246 23 248 20 251 22 252 31 255 37 256 42 258 45 263 47 264 53 263 53 255 62 250 65 246 72 246 74ZM259 42 260 42 260 44 258 45 258 42Z"/>
+<path id="stMT" d="M156 203 159 201 160 197 162 196 164 193 165 190 164 187 162 186 162 182 163 182 164 180 162 177 159 177 159 176 148 176 148 171 147 169 148 166 147 163 148 163 147 161 148 160 147 159 147 158 148 158 147 157 148 154 147 154 178 153 180 146 179 145 182 139 185 146 187 148 186 150 187 153 192 156 192 158 194 158 195 160 198 161 261 164 257 172 257 178 256 180 256 188 257 191 256 193 257 195 258 195 254 205 254 209 252 215 251 217 246 220 245 225 243 225 240 227 238 230 236 230 237 232 231 240 232 248 223 247 226 240 222 243 222 244 219 244 219 243 211 244 202 239 199 241 195 241 191 246 188 247 187 245 185 245 185 243 183 243 179 240 178 234 180 230 178 231 173 230 161 230 161 222 157 218 160 218 160 213 159 210 158 210 159 206Z"/>
+<path id="stPR" d="M221 309 222 309 223 304 228 297 234 294 236 295 237 294 238 295 241 295 242 294 244 295 249 295 255 298 263 298 266 300 267 301 266 304 267 305 267 308 270 310 270 312 271 312 270 316 278 316 277 320 281 319 282 322 281 323 281 322 278 322 279 323 278 324 276 323 276 324 279 325 278 327 276 328 277 328 277 329 272 329 268 331 268 332 265 331 264 329 257 330 256 332 252 332 250 334 251 335 250 336 238 334 238 333 226 332 226 330 223 325 221 324 220 325 217 325 217 323 219 320 218 320 220 314 220 310Z"/>
+<path id="stDF" d="M290 228 280 228 281 227 280 226 281 225 281 222 289 222 289 223 290 223 289 227Z"/>
+<path id="stGO" d="M253 263 252 261 248 259 238 255 234 255 235 252 232 251 233 249 232 248 231 240 237 232 236 230 238 230 238 229 243 225 245 225 246 220 251 217 254 209 254 205 260 191 261 190 262 191 260 196 268 199 269 199 273 193 273 194 275 195 275 200 276 201 276 198 278 199 281 198 281 199 286 200 286 198 287 198 287 199 290 199 293 197 301 195 302 196 301 199 302 199 302 200 300 203 300 206 301 208 304 210 303 212 304 215 303 216 300 216 298 214 297 215 298 217 297 218 296 217 294 218 295 226 292 227 292 226 291 228 289 227 290 224 289 222 281 222 281 225 280 226 281 227 280 228 290 228 290 230 289 230 288 232 291 237 288 241 288 243 290 243 289 246 290 246 290 249 285 252 273 251 271 252 270 254 268 253 262 254 259 256 258 259 255 260 254 263Z"/>
+<path id="stTO" d="M261 164 263 158 268 153 271 147 271 143 270 142 271 136 272 134 275 133 276 131 279 129 279 127 281 124 280 123 281 121 279 119 276 119 278 117 280 117 288 120 289 130 288 136 286 137 286 138 287 139 288 138 288 141 289 141 293 146 294 145 298 145 298 150 295 150 294 154 292 156 294 157 295 160 298 162 296 163 298 166 300 168 305 169 304 171 300 174 301 175 299 176 297 180 302 182 302 183 300 184 302 185 302 186 300 187 301 195 293 197 290 199 287 199 287 198 286 198 286 200 281 199 281 198 279 199 276 198 276 201 275 200 275 195 273 194 273 193 269 199 260 196 262 191 261 190 258 195 257 195 256 193 257 191 256 188 257 172Z"/>
+<path id="stSP" d="M232 295 233 293 237 291 242 286 242 284 244 283 244 280 247 275 257 266 259 266 259 267 270 268 271 271 273 270 273 272 274 272 274 270 289 268 291 270 290 273 291 273 292 275 291 277 293 282 298 283 296 287 296 288 297 288 296 289 297 290 296 292 298 293 299 297 302 298 303 297 306 297 306 296 305 296 306 295 310 295 312 293 315 293 317 295 321 295 321 296 320 297 317 297 314 301 315 302 308 307 305 306 294 311 292 314 285 319 283 319 284 321 282 322 281 319 277 320 278 316 270 316 271 312 270 312 270 310 267 308 267 305 266 304 267 301 263 298 255 298 249 295 244 295 243 294 241 295 238 295 237 294 236 295 234 294ZM311 307 308 308 310 306Z"/>
+<path id="stMA" d="M276 119 290 107 294 98 295 98 297 95 296 92 299 90 299 87 301 84 300 82 301 82 301 79 302 78 301 78 303 76 308 78 310 82 311 79 312 79 318 84 318 85 315 87 316 88 319 86 319 88 317 90 316 97 319 94 319 92 321 89 322 90 321 93 324 90 324 91 328 90 329 88 334 89 341 93 345 92 344 93 345 95 342 97 341 99 338 100 338 99 336 102 336 104 334 105 333 107 333 109 334 109 334 112 333 113 334 113 335 118 333 121 332 121 332 126 334 128 334 132 328 134 326 132 323 133 321 134 320 137 317 138 316 140 315 139 313 141 308 142 305 153 303 155 305 160 304 167 303 168 304 168 304 169 300 168 298 166 296 163 298 162 295 160 295 158 292 156 294 154 295 150 298 150 298 145 294 145 293 146 290 142 288 141 288 138 287 139 286 138 286 137 288 136 289 130 288 120 280 117 278 117ZM317 94 317 92 318 92 317 95ZM313 78 313 77 314 77 314 78Z"/>
+<path id="stRJ" d="M315 302 314 301 315 299 317 297 320 297 321 296 321 295 317 295 315 293 316 292 325 289 332 289 340 286 339 284 340 282 341 282 342 277 343 278 344 276 346 276 346 279 350 281 352 280 353 281 353 288 343 294 344 297 343 297 343 298 332 298 332 296 331 296 331 299 326 299 324 300 323 299 326 299 326 298 317 299 316 300 317 302ZM321 300 321 301 319 300 321 299 321 300 322 300Z"/>
+<path id="stPI" d="M305 169 303 168 305 161 303 155 305 153 308 142 313 141 315 139 316 140 317 138 320 137 321 134 323 133 326 132 328 134 334 132 334 128 332 126 332 121 333 121 335 118 334 113 333 113 334 112 333 107 334 105 336 104 337 100 338 99 338 100 341 99 342 97 345 95 344 93 345 92 348 94 350 94 349 102 352 107 351 114 352 115 352 118 354 119 355 130 356 132 359 134 357 137 358 139 356 140 357 142 356 143 358 144 358 146 354 149 354 150 351 151 345 158 340 159 337 161 337 162 333 160 329 160 329 159 328 160 327 159 325 160 326 166 322 172 318 172 317 174 313 175 310 174 307 169Z"/>
+<path id="stMG" d="M253 269 253 263 254 263 255 260 258 259 258 257 262 254 266 254 267 253 270 254 271 252 273 251 285 252 290 249 290 246 289 246 290 243 288 243 288 241 291 237 288 232 292 226 292 227 295 226 294 218 295 217 297 218 298 217 297 216 298 214 300 216 303 216 302 220 304 218 305 219 307 216 310 216 311 214 314 213 317 210 321 209 321 210 325 210 324 214 329 215 329 214 331 213 342 219 345 218 351 225 354 224 355 224 355 225 356 224 357 225 361 225 361 226 364 227 364 230 362 231 362 233 360 233 361 236 358 236 357 239 357 241 358 243 361 245 361 247 354 247 355 249 352 249 354 256 351 256 351 257 354 259 354 261 349 270 346 270 344 272 345 272 345 274 344 274 345 275 343 278 342 277 341 282 340 282 339 284 340 286 332 289 325 289 315 293 312 293 310 295 306 295 305 296 306 296 306 297 303 297 302 298 299 297 298 293 296 292 297 290 296 287 298 283 293 282 291 277 292 275 291 273 290 273 291 270 289 268 274 270 274 272 273 272 273 270 271 271 270 268 259 267 259 266 257 266Z"/>
+<path id="stES" d="M353 281 352 280 350 281 346 279 346 276 344 276 345 275 344 274 345 274 345 272 344 272 346 270 349 270 354 261 354 259 351 257 351 256 354 256 352 249 355 249 354 247 361 247 361 248 366 251 366 263 365 265 363 265 359 274 355 277 355 279Z"/>
+<path id="stBA" d="M303 216 304 215 303 212 304 210 303 210 300 206 300 203 302 200 302 199 301 199 302 196 300 191 300 187 301 187 302 185 300 184 301 184 302 182 297 180 299 176 301 175 300 174 303 172 305 169 307 169 310 174 315 175 315 174 317 174 318 172 322 172 324 170 326 166 325 160 327 159 328 160 329 159 329 160 333 160 337 162 337 161 340 159 345 158 349 153 354 154 354 157 356 158 356 161 359 160 360 157 364 156 364 154 366 154 366 153 369 151 376 155 378 154 378 155 380 156 380 158 383 161 383 165 384 165 385 167 385 173 383 174 381 173 381 176 385 182 389 181 386 188 381 195 378 196 378 194 376 193 376 194 374 195 375 195 375 198 373 199 372 202 372 203 373 202 373 208 373 207 374 207 372 214 374 226 371 238 371 245 366 251 361 248 361 245 360 245 357 241 358 236 361 236 360 233 362 233 362 231 364 230 364 227 361 226 361 225 357 225 356 224 355 225 355 224 351 225 345 218 342 219 331 213 329 214 329 215 324 214 325 210 321 210 321 209 317 210 314 213 311 214 310 216 307 216 305 219 304 218 302 220ZM374 201 374 202 373 202 373 201ZM377 197 375 198 376 195Z"/>
+<path id="stCE" d="M358 139 357 137 359 134 357 133 355 130 354 119 352 118 352 115 351 114 352 107 349 102 349 97 350 94 363 93 378 102 379 104 387 111 391 113 386 116 382 122 382 124 377 128 377 129 378 129 376 132 377 133 376 134 376 137 378 138 376 142 372 144 371 142 366 139 363 139 362 140Z"/>
+<path id="stSE" d="M389 181 385 182 381 176 381 173 383 174 385 173 385 167 384 165 383 165 383 161 393 166 394 168 397 169 397 170 399 170 399 171 395 173 392 177 391 177 390 180 389 180 390 178 389 179Z"/>
+<path id="stAL" d="M383 161 381 159 385 156 386 154 386 156 388 155 388 156 394 160 394 159 400 158 400 157 403 155 407 155 408 154 411 155 410 158 404 163 405 164 399 171 399 170 397 170 397 169 394 168 393 166Z"/>
+<path id="stRN" d="M378 129 377 129 377 128 382 124 382 122 386 116 391 113 391 114 393 114 396 116 408 116 411 121 413 131 410 130 410 131 408 130 400 130 400 128 399 128 398 129 399 132 398 132 397 135 395 135 396 134 395 133 391 133 391 134 390 132 388 132 391 126 385 127 385 129 382 130 382 131Z"/>
+<path id="stPE" d="M349 153 354 150 354 149 358 146 358 144 356 143 357 142 356 140 358 139 361 140 366 139 371 142 372 144 375 142 382 144 382 143 390 139 390 138 393 140 393 141 391 141 390 146 392 145 392 148 393 149 397 147 396 146 397 145 399 145 399 144 401 143 401 144 402 143 402 144 404 144 404 143 406 143 408 140 410 139 414 141 415 144 411 155 408 154 407 155 403 155 400 157 400 158 394 159 394 160 388 156 388 155 386 156 386 154 385 156 381 159 378 154 376 155 369 151 367 152 366 154 364 154 364 156 360 157 359 160 356 161 356 158 354 157 354 154Z"/>
+<path id="stPB" d="M376 142 378 138 376 137 376 134 377 133 376 132 377 130 378 129 382 131 382 130 385 129 385 127 388 126 391 126 389 129 389 131 388 131 388 132 390 132 391 134 391 133 395 133 396 134 395 135 397 135 398 132 399 132 398 129 400 128 400 130 408 130 410 131 410 130 413 131 413 130 414 136 415 136 415 140 414 141 410 139 408 140 406 143 404 143 404 144 402 144 402 143 401 144 401 143 399 144 399 145 397 145 396 146 397 147 393 149 392 148 392 145 390 146 391 141 393 141 393 140 390 138 390 139 382 143 382 144Z"/>
+<path id="stSC" d="M226 332 238 333 238 334 250 336 251 335 250 334 252 332 256 332 257 330 264 329 265 331 268 332 268 331 272 329 277 329 276 332 277 352 275 354 275 356 270 359 266 363 262 362 263 363 262 364 261 362 263 361 264 359 263 358 266 356 265 354 262 354 261 355 261 354 257 354 251 347 246 344 244 345 242 342 236 342 235 341 230 341 230 340 227 342 224 341 225 341 226 338 226 337 225 337 226 336ZM278 344 279 344 279 345 277 348ZM277 333 276 332 278 331Z"/>
+<path id="stRS" d="M224 341 227 342 230 340 230 341 242 342 244 345 246 344 251 347 257 354 261 354 261 355 262 354 265 354 266 355 266 356 263 358 264 359 263 361 261 362 262 364 263 363 262 362 264 362 266 363 266 364 256 381 245 389 243 392 242 391 243 390 242 390 242 389 245 389 245 388 251 384 251 381 253 381 256 377 256 374 257 375 258 373 257 373 257 372 253 374 250 370 250 373 251 374 250 378 250 377 249 377 248 381 243 384 243 386 241 389 242 392 234 405 229 408 228 408 228 401 232 398 226 394 226 391 219 388 217 385 213 383 210 383 210 381 207 379 206 379 205 381 203 381 203 378 195 371 193 371 191 373 187 373 187 372 194 366 197 361 204 355 204 353 206 354 206 352 214 347 215 345 220 344 221 342Z"/></g>
+      <clipPath id="contour"><use href="#stAC"/><use href="#stRO"/><use href="#stRR"/><use href="#stAM"/><use href="#stPA"/><use href="#stMS"/><use href="#stAP"/><use href="#stMT"/><use href="#stPR"/><use href="#stDF"/><use href="#stGO"/><use href="#stTO"/><use href="#stSP"/><use href="#stMA"/><use href="#stRJ"/><use href="#stPI"/><use href="#stMG"/><use href="#stES"/><use href="#stBA"/><use href="#stCE"/><use href="#stSE"/><use href="#stAL"/><use href="#stRN"/><use href="#stPE"/><use href="#stPB"/><use href="#stSC"/><use href="#stRS"/></clipPath>
+      <pattern id="dots" patternUnits="userSpaceOnUse" width="5" height="5"><circle fill="#1467bd" opacity=".45" r="1" cx="2.5" cy="2.5"/></pattern>
+     </defs>
+     <use href="#country"/>
+     <rect width="480" height="420" fill="url(#dots)" clip-path="url(#contour)"/>
+     <g fill="none" stroke="#005bbf" stroke-width="1.4" stroke-dasharray="4 3" opacity=".86">
+      <path d="M251 370Q220 285 297 304M251 370Q320 373 331 298M251 370Q193 219 324 267M251 370Q126 164 378 196M251 370Q96 95 414 146"/>
+     </g>
+     <g stroke="#5180ad" stroke-width="1" fill="none"><path d="M251 370H205L193 382H64M297 304L264 291H185M331 298L358 316H460M324 267L349 247H466M378 196L409 180H475M414 146L425 125H479"/></g>
+     <g font-size="13" font-weight="600" fill="#11335b" stroke="#f5f9ff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">
+      <text x="65" y="374">Porto Alegre</text><text x="186" y="284">São Paulo</text><text x="359" y="309">Rio de Janeiro</text><text x="350" y="240">Belo Horizonte</text><text x="410" y="173">Salvador</text><text x="426" y="118">Recife</text>
+     </g>
+     <text x="65" y="398" fill="#0055b3" font-weight="700" font-size="10.5" letter-spacing="1.4">STARTING REGION</text>
+     <circle class="blink" cx="251" cy="370" r="18" fill="#0074f2"/>
+     <circle cx="251" cy="370" r="8" fill="#082f61" stroke="white" stroke-width="2.5"/><circle cx="297" cy="304" r="5" fill="#0055b3" stroke="white" stroke-width="2.5"/><circle cx="331" cy="298" r="5" fill="#0055b3" stroke="white" stroke-width="2.5"/><circle cx="324" cy="267" r="5" fill="#0055b3" stroke="white" stroke-width="2.5"/><circle cx="378" cy="196" r="5" fill="#0055b3" stroke="white" stroke-width="2.5"/><circle cx="414" cy="146" r="5" fill="#0055b3" stroke="white" stroke-width="2.5"/>
+    </svg>
+    <figcaption>Illustrative expansion</figcaption>
+   </figure>
+  </div>
+  <div class="nums" aria-label="Day 90 targets">
+   <div><strong>450+</strong><span>Businesses approached</span></div>
+   <div><strong>30</strong><span>Commercial agreements</span></div>
+   <div><strong>20+</strong><span>Recurring partners</span></div>
+   <div><strong>5+</strong><span>Field ambassadors</span></div>
+  </div>
+  <p class="note">My proposed day 90 targets. I’d validate the pace with Perle against task demand, available devices and the first pilot results.</p>
+ </div>
+</section>
+<section id="launch" class="block">
+ <div class="wrap split">
+  <div class="narrative">
+   <div class="label">01 &nbsp; First week</div>
+   <h2>Which businesses could record this week?</h2>
+   <p class="intro">Going through WhisperMind as a contributor made me think about the gap between an introduction and a first accepted hour. I’d put a name, a next step and a date against every promising introduction.</p>
+   <div class="quote"><span class="over">My first request to Product Ops</span>Show me one business that’s producing consistently and one that stalled. Which activities do we need most, and how many hours does Brazil need to deliver by the next deadline?</div>
+  </div>
+  <ol class="steps">
+   <li><div class="over">Day 1</div><h3>Reopen the right conversations</h3><p>I’d review referrals, pending launches and paused sites with the team. An owner who already agreed to a pilot but needs phones gets a device check today. A partner with spare capacity gets a call about a second shift.</p></li>
+   <li><div class="over">Days 1–5</div><h3>Call people who can say yes</h3><p>I’d start in Rio Grande do Sul, where I’ve spent years working with business owners, industrial suppliers and field teams. I’d ask about the work on a typical shift, who can approve access and when we can walk the site.</p></li>
+   <li><div class="over">Days 3–7</div><h3>Run the first authorized pilot</h3><p>I’d join the first visit, test the recording setup and confirm the upload with the team. Before leaving, I’d book a follow-up with the supervisor to review the first batch and agree on the next shift.</p></li>
+   <li><div class="over">End of week one</div><h3>Report what can ship</h3><p>I’d share accepted hours, hours awaiting review, a forecast by site and the biggest constraint. For each decision I need from HQ, I’d show how many additional hours it could unlock and by when.</p></li>
+  </ol>
+ </div>
+</section>
+<section id="plan" class="block pale">
+ <div class="wrap">
+  <div class="titleRow"><div><div class="label">02 &nbsp; The 90-day plan</div><h2>From first contact to recurring production</h2></div>
+   <p>My first goal is to get a partner through a second productive week. I’d count a business as recurring once its team delivers accepted footage in two consecutive weeks and has another shift scheduled.</p></div>
+  <div class="tcols">
+   <div>
+    <div class="tableBox"><table class="milestones" aria-label="Proposed commercial milestones"><thead><tr><th scope="col">Operating targets</th><th scope="col">Day 30</th><th scope="col">Day 60</th><th scope="col">Day 90</th></tr></thead>
+    <tbody><tr><th scope="row">Businesses identified</th><td>250</td><td>600</td><td>1,000</td></tr><tr><th scope="row">Businesses approached</th><td>100</td><td>250</td><td>450</td></tr><tr><th scope="row">Decision-maker conversations</th><td>50</td><td>120</td><td>200</td></tr><tr><th scope="row">Qualified businesses</th><td>25</td><td>60</td><td>100</td></tr><tr><th scope="row">Site assessments</th><td>12</td><td>30</td><td>55</td></tr><tr><th scope="row">Pilots started</th><td>7</td><td>20</td><td>40</td></tr><tr><th scope="row">Commercial agreements</th><td>5</td><td>15</td><td>30</td></tr><tr class="em"><th scope="row">Recurring partners</th><td>3</td><td>10</td><td>20</td></tr><tr><th scope="row">Productive ambassadors</th><td>1</td><td>3</td><td>5</td></tr></tbody></table></div>
+    <p class="note">Cumulative business counts through signed agreements. Recurring partners and productive ambassadors are active at each checkpoint. Each business counts once, even with multiple sites.</p>
+   </div>
+   <div class="road">
+    <article><div class="over">Days 1–30</div><h3>Lead the first deployments</h3><p>I’d personally negotiate the first agreements, measure the time to the first accepted hour and train a local ambassador alongside me. We’d compare the first seven pilots to see which tasks, shifts and sites are worth repeating.</p></article>
+    <article><div class="over">Days 31–60</div><h3>Expand through trusted introductions</h3><p>With three ambassadors, I’d add a second region where referrals cluster, invite owners to small group demonstrations and ask successful partners for an introduction to another business.</p></article>
+    <article><div class="over">Days 61–90</div><h3>Make weekly delivery reliable</h3><p>Five ambassadors would lead local onboarding. I’d focus on partner performance, larger agreements and equipment allocation. I’d pursue 30 recurring partners if the signed businesses can expand without increasing review delays or disruptions on site.</p></article>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="block" id="partners">
+ <div class="wrap">
+  <div class="titleRow"><div><div class="label">03 &nbsp; Winning business partners</div><h2>What would make an owner comfortable saying yes?</h2></div><p>I ran a business for 20 years. If someone asked to film inside mine, I’d want to see the camera angle, understand the financial terms and know exactly what happens if recording gets in the way of work.</p></div>
+  <div class="how">
+   <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M13 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0M22 21v-2a4 4 0 0 0-3-4m-2-12a4 4 0 0 1 0 8"/></svg><h3>Start with the right work</h3><p>I’d match customer priorities to varied tasks in fabrication, warehousing, commercial food production and field services. A short walkthrough would show how many willing people and eligible hours a shift can support.</p></article>
+   <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 1h12a1 1 0 0 1 1 1v20a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1M10 19h4M10 4h4"/></svg><h3>Let workers try the setup</h3><p>I’d demonstrate the head mount, check comfort and safety equipment, and invite volunteers to try it. Before filming, we’d document consent, permitted areas and what must stay out of frame. Anyone can stop the test.</p></article>
+   <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-5-8M8 11l4 4L22 5"/></svg><h3>Earn a second shift</h3><p>We’d review the first accepted footage, time spent setting up and any disruption with the owner. I’d confirm payment terms in writing and follow the first payment through before asking for a referral.</p></article>
+  </div>
+  <div class="story">
+   <div>
+    <h3>Where I’d find the next partner</h3>
+    <details><summary>My network and industry groups</summary><p>I’d ask owners and suppliers I know for warm introductions. Through local business groups such as CACISC, I’d propose a short demonstration for multiple owners. I’d approach FIERGS for industry connections and Abrasel for commercial kitchens, depending on task demand. These are prospective channels.</p></details>
+    <details><summary>Community referrals across Brazil</summary><p>I’d work with the current community team on a Portuguese briefing for contributors who know an owner. They’d have one approved explanation, a clear referral path in WhisperMind and a way to flag a blocked introduction. My team would own the business conversation.</p></details>
+    <details><summary>Research and targeted outreach</summary><p>I’d use AI to group potential sites by activity and location, remove duplicate leads and prepare visit routes. A local team member would verify each opportunity before contact. I’d compare channels by recurring partners and accepted hours per acquisition dollar.</p></details>
+   </div>
+   <div>
+    <h3>How I’d handle objections</h3>
+    <details><summary>“We can’t show our process.”</summary><p>We’d tour the site with the camera off and identify an approved task away from customer details, screens and proprietary steps. If the team cannot isolate a suitable area, we stop there.</p></details>
+    <details><summary>“We don’t have enough compatible phones.”</summary><p>I’d check devices, storage, battery, upload speed and concurrent shifts. Before requesting loan equipment, I’d estimate the added accepted hours per device, confirm custody and compare the cost against other ready sites.</p></details>
+    <details><summary>“What will we actually earn?”</summary><p>I’d walk through the approved terms using a conservative shift estimate. We’d cover who receives payment, which hours count, how review affects timing and what happens if the first month falls short. The owner gets the assumptions in writing before signing.</p></details>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="block dark" id="dashboard">
+ <div class="wrap">
+  <div class="titleRow"><div><div class="label">04 &nbsp; Interactive dashboard</div><h2>Brazil commercial operations</h2></div>
+   <p>Select a checkpoint to see the operating report I’d share with HQ. Explore the pipeline, open a location or check how the field team is performing.</p></div>
+  <div class="board">
+   <div class="bar row">
+    <div><h3>Brazil overview</h3><div class="demo">Demo • All figures and partners are fictional</div></div>
+    <div class="switch" role="group" aria-label="Select checkpoint">
+     <button data-day="0" aria-pressed="false">Day 30</button><button data-day="1" aria-pressed="true">Day 60</button><button data-day="2" aria-pressed="false">Day 90</button>
+    </div>
+   </div>
+   <div class="tabs" role="group" aria-label="Dashboard views">
+    <button data-tab="0" aria-pressed="true">Production</button>
+    <button data-tab="1" aria-pressed="false">Acquisition</button>
+    <button data-tab="2" aria-pressed="false">Field map</button>
+    <button data-tab="3" aria-pressed="false">Ambassadors</button>
+   </div>
+   <div id="status" role="status" class="live"></div>
+   <div id="panel"><noscript>Enable JavaScript to explore the dashboard. The 90-day milestones are available above.</noscript></div>
+  </div>
+  <p class="after">I’d build this view around Perle’s existing systems, confirm what can be synced and use field check-ins to cover any gaps. Only authorized team members would see partner records.</p>
+ </div>
+</section>
+<section class="block" id="team">
+ <div class="wrap">
+  <div class="titleRow"><div><div class="label">05 &nbsp; Community and field team</div><h2>One local team, more doors open</h2></div><p>I’d work with Perle’s project team to run Brazilian community sessions in Portuguese. Contributors who want to introduce an owner would have a clear next step. People who want to lead field visits could train with me.</p></div>
+  <div class="how">
+   <article><div class="over">People</div><h3>Train five field ambassadors</h3><p>Each would shadow a visit, lead a supervised launch and then run one independently. I’d count an ambassador as productive once a partner they support is recording regularly and they can handle the next session.</p></article>
+   <article><div class="over">Quality</div><h3>Follow each batch through review</h3><p>A device waiting to upload needs a different response from a batch waiting for review. I’d check the queue first, correct recurring errors with QA and pause expansion when a problem affects a whole shift.</p></article>
+   <article><div class="over">Automation</div><h3>Send a short daily brief</h3><p>With approved integrations, I’d automate reminders for overdue follow-ups and stop them when the next step is complete. HQ gets progress, exceptions and decisions. A person verifies any payment, fraud or consent issue.</p></article>
+  </div>
+  <div class="quote"><strong>Residential continuity.</strong> I’d establish how many contributors are already active, keep weekly onboarding running with the current team and track first approvals and repeat activity. That gives Brazil a reliable baseline while I focus on business partners.</div>
+  <div id="about" class="bio">
+   <div>
+    <div class="label">06 &nbsp; Will Del Valle</div>
+    <h2>I’d lead the first visits myself.</h2>
+    <div class="actions"><a class="btn primary" href="mailto:willan.delvalle@gmail.com?subject=Perle%20Brazil%20%7C%2090-day%20plan">Discuss the plan <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="btn" href="/">My portfolio ↗</a></div>
+   </div>
+   <div>
+    <p>At FORTH, I was often the person who won the contract and then showed up with the team to deliver it. Over 20 years in Brazil, I led installations in factories, airports and data centers, including work for Yara, thyssenkrupp and Nexteer.</p>
+    <p>Across Scale AI and Pareto AI, I worked on more than 40 AI projects and workstreams and coordinated over 1,500 specialists. At Pareto, I built a training attendance tool that teams across the company adopted to help verify payments.</p>
+    <p><strong>I’m available to start immediately.</strong> I’d welcome a 90-day trial with agreed objectives and a review every 30 days. At each review, I’d bring the results, the constraints and my recommendation for where to invest next.</p>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap row"><span>Will Del Valle &nbsp; / &nbsp; Independent proposal for Perle Brazil</span><span>Map data from <a href="https://www.naturalearthdata.com/">Natural Earth</a></span><a href="#main">Back to top ↑</a></div></footer>
+
+<script>
+'use strict';
+const one=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s));
+const menu=one('#menu'),nav=one('nav'),progress=one('#progress');
+function showMenu(open){
+  nav.classList.toggle('open',open);
+  menu.setAttribute('aria-expanded',open);
+}
+menu.onclick=()=>showMenu(!nav.classList.contains('open'));
+document.addEventListener('click',e=>{if(!menu.contains(e.target))showMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){showMenu(false);menu.focus()}});
+const links=all('nav a');
+function scrollState(){
+  let max=document.documentElement.scrollHeight-innerHeight;
+  progress.style.transform='scaleX('+Math.min(1,Math.max(0,scrollY/(max||1)))+')';
+  let cur=links.filter(a=>one(a.hash).getBoundingClientRect().top<=125).pop();
+  if(scrollY>=max-2)cur=links.at(-1);
+  links.forEach(a=>a.classList.toggle('current',a===cur));
+}
+addEventListener('scroll',scrollState,{passive:true});
+addEventListener('resize',scrollState);
+const fmt=n=>n.toLocaleString('en-US');
+const steps=[
+ {day:30,actual:1860,cap:3300,submitted:2150,pending:140,workers:47,delay:8,cost:11439,weekly:[0,160,620,1080],returning:72,
+  flow:[250,100,50,25,12,7,5,3],source:[[70,3,2],[5,0,0],[15,1,1],[10,1,0]],team:[3],
+  action:['Fix uploads before adding a shift','Two sites are competing for the same upload window. The field lead will stagger transfers today and verify the queue tomorrow. No new equipment request yet.']},
+ {day:60,actual:8420,cap:12000,submitted:9200,pending:400,workers:171,delay:6,cost:47152,weekly:[1420,1800,2200,3000],returning:83,
+  flow:[600,250,120,60,30,20,15,10],source:[[130,7,5],[40,3,2],[45,3,2],[35,2,1]],team:[5,3,2],
+  action:['Decision for HQ · Reassign 10 compatible phones','Ten volunteers are ready at two sites. At 4 eligible hours per workday for 20 days and 80% acceptance, those phones could add 640 accepted hours. I’d confirm two shifts before expanding the loan.']},
+ {day:90,actual:18840,cap:24400,submitted:20100,pending:500,workers:338,delay:5,cost:99852,weekly:[3760,4180,4800,6100],returning:89,
+  flow:[1000,450,200,100,55,40,30,20],source:[[180,11,8],[110,7,5],[90,8,5],[70,4,2]],team:[6,5,4,3,2],
+  action:['Expand the strongest two shifts first','Two partners can add staff next week. I’d confirm task demand and review capacity before releasing more devices, then compare the added hours with the next two sites in deployment.']}
+];
+const geoCities=[["Porto Alegre",251,370],["São Paulo",297,304],["Rio de Janeiro",331,298],["Belo Horizonte",324,267],["Salvador",378,196],["Recife",414,146]];
+const areas=['Rio Grande do Sul','São Paulo','Rio de Janeiro','Minas Gerais','Bahia','Pernambuco'];
+const sectors=['Food production','Warehouse','Fabrication','Vehicle service','Commercial kitchen','Industrial assembly','Packaging','Field services'];
+// Demo partner order is stable across checkpoints. First N are recurring, remainder in deployment.
+const areaIndex=[0,0,1,0,1,2,3,1,0,2,3,4,0,5,4,1,2,3,5,0,0,2,1,5,4,3,2,1,0,4];
+const capacities=[[1300,1050,950],[1650,1450,1300,1200,900,700,1200,1350,1150,1100],[1500,1500,1400,1250,1000,1000,1250,1400,1200,1150,1250,1300,1350,1050,1150,1250,1150,1100,1150,1000]];
+const tasks=[
+ ['Check upload queue','Local supervisor','Tomorrow','Test two simultaneous uploads before adding a new shift.'],
+ ['Second shift','Field ambassador','In 2 days','Confirm volunteer availability and task variety for the additional shift.'],
+ ['Device check','Technical lead','Tomorrow','Verify compatibility and storage before allocating extra phones.'],
+ ['Feedback session','QA lead','Today','Review the latest batch with the supervisor and coach the next group.'],
+ ['Partner review','Country Lead','In 3 days','Reconcile the statement and ask about another eligible department.']
+];
+let day=1,tab=0,area=0,site=0;
+const panel=one('#panel');
+const card=(label,value,detail)=>'<div class="box"><span>'+label+'</span><b>'+value+'</b><small>'+detail+'</small></div>';
+const box=(title,content)=>'<div class="box"><h4>'+title+'</h4>'+content+'</div>';
+const note=s=>'<p class="note">'+s+'</p>';
+const callout=(title,copy)=>'<div class="decide"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 12v4m0-8v.2"/></svg><div><h4>'+title+'</h4><p>'+copy+'</p></div></div>';
+const table=(head,body)=>'<div class="tableBox"><table><thead><tr>'+head.map(s=>'<th scope="col">'+s+'</th>').join('')+'</tr></thead><tbody>'+body.map(row=>'<tr><th scope="row">'+row[0]+'</th>'+row.slice(1).map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const extra=(label,copy)=>'<details><summary>'+label+'</summary><p>'+copy+'</p></details>';
+function chart(values){
+ const max=Math.ceil(Math.max(...values)/400)*400;
+ const pts=values.map((v,i)=>[53+i*116,168-132*v/max]);
+ let line=pts.map(([x,y])=>x+','+y).join(' ');
+ let html='<svg class="chart" viewBox="0 0 454 206" role="img" aria-label="Accepted hours for four successive weeks, '+values.map(fmt).join(', ')+'"><defs><linearGradient id="areaFill" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#3594ed" stop-opacity=".28"/><stop offset="1" stop-color="#3594ed" stop-opacity=".02"/></linearGradient></defs>';
+ for(let i=0;i<4;i++)html+='<path d="M12 '+(36+44*i)+'H442" stroke="#dbe4ef" stroke-dasharray="4 4"/>';
+ html+='<polygon points="53,168 '+line+' 401,168" fill="url(#areaFill)"/><polyline points="'+line+'" stroke="#0055b3" stroke-width="3.5" fill="none" stroke-linejoin="round"/>';
+ return html+pts.map(([x,y],i)=>'<g text-anchor="middle"><circle cx="'+x+'" cy="'+y+'" r="5.5" stroke="white" stroke-width="2" fill="#0055b3"/><text class="val" x="'+x+'" y="'+(y-14)+'">'+fmt(values[i])+'</text><text x="'+x+'" y="195">Week '+(i+1)+'</text></g>').join('')+'</svg>';
+}
+function production(d){
+ const rej=d.submitted-d.pending-d.actual,rate=(100*d.actual/(d.submitted-d.pending)).toFixed(1);
+ const pieces=[['Accepted',d.actual,'#006abd'],['Awaiting review',d.pending,'#e69b24'],['Rejected',rej,'#c34f51']];
+ return '<div class="kpi">'+card('Accepted hours',fmt(d.actual),'Last 4 weeks')+card('Projected hours',fmt(d.cap),'Next 4 weeks')+card('Recurring partners',d.flow[7],d.flow[6]+' agreements')+card('In deployment',d.flow[6]-d.flow[7],'Signed, ramping up')+'</div>'+
+ '<div class="pair">'+box('Weekly accepted hours',chart(d.weekly)+'<span class="subtle">Four weeks ending on day '+d.day+' · '+fmt(d.workers)+' active workers</span>')+
+ box('Review status','<div class="barline">'+pieces.map(([,n,c])=>'<i style="flex:'+n+';background:'+c+'"></i>').join('')+'</div>'+pieces.map(([name,n,c])=>'<div class="legend"><i style="--c:'+c+'"></i>'+name+'<b>'+fmt(n)+' h</b></div>').join('')+
+ '<p><strong>'+rate+'% acceptance</strong> by duration across completed reviews. '+fmt(d.submitted)+' hours submitted.</p>')+'</div>'+
+ callout(...d.action)+
+ extra('Delivery speed, cost and forecast method','Median time from first contact to 60 accepted minutes per partner is '+d.delay+' days. '+d.returning+'% of workers in the prior week returned. Sample operating cost is $'+fmt(d.cost)+' across '+fmt(d.actual)+' accepted hours, or $'+(d.cost/d.actual).toFixed(2)+' per accepted hour, including partner payments, field staff, travel, devices and support. The forecast sums the next four weeks of eligible shifts at recurring partners, adjusted for participation and acceptance. It excludes unsigned opportunities and pending reviews. All costs and volumes are illustrative.');
+}
+function acquisition(d){
+ let labels=['Identified','Approached','Spoke to a decision-maker','Qualified','Assessed','Pilot started','Signed','Recurring'];
+ let channels=['My outreach','Ambassadors','Referrals','Associations'];
+ return '<div class="pair">'+box('Commercial pipeline',labels.map((l,i)=>'<div class="lane"><span>'+l+'</span><i style="--pct:'+d.flow[i]/d.flow[0]*100+'%"></i><b>'+fmt(d.flow[i])+'</b></div>').join(''))+
+ box('Where partners came from',table(['Source','Reached','Signed','Recurring'],d.source.map((a,i)=>[channels[i],...a]))+note('Each business has one source. Partners can sign after a limited, authorized pilot.')+
+ '<p><strong>'+(100*d.flow[7]/d.flow[1]).toFixed(1)+'% of approached businesses</strong> are recording regularly at this checkpoint.</p>')+'</div>'+
+ callout('What I’d test next','I’d compare first-contact dates and recurring hours for similar businesses. A new introduction may still be waiting for a first review. I’d give each group the same time to convert before shifting the outreach budget.')+
+ extra('What qualifies a business?','I’d check demand for the tasks, hours available across shifts, willing participants, access to a decision-maker and device availability. A site moves to a pilot only when permissions, privacy, safety and commercial terms for the test are clear.');
+}
+
+function mapView(d){
+ const counts=geoCities.map((_,i)=>areaIndex.slice(0,d.flow[7]).filter(n=>n===i).length);
+ const btn=(i,v,cl,css='')=>'<button data-region="'+i+'" aria-pressed="'+(i===area)+'" class="'+cl+'" style="'+css+'" aria-label="'+geoCities[i][0]+', '+counts[i]+' recurring partners">'+v+'</button>';
+ return '<div class="pair"><div class="box field"><div class="atlas"><svg viewBox="170 81 316 340" aria-hidden="true"><use href="#country"/></svg>'+
+ geoCities.map(([name,x,y],i)=>btn(i,counts[i],'pin'+(counts[i]?'':' zero'),'left:'+(x-170)/316*100+'%;top:'+(y-81)/340*100+'%')).join('')+'</div>'+
+ box('Recurring partners by area','<p>Select a city to review sample sites and their next actions. Markers represent regional totals.</p><div class="places">'+geoCities.map(([name],i)=>btn(i,name+'<strong>'+counts[i]+'</strong>','')).join('')+'</div><div id="location" aria-live="polite"></div>')+'</div>'+
+ note('Illustrative locations in southern, southeastern and northeastern Brazil. All businesses are fictional. A zero means the area has no recurring partner at this checkpoint.');
+}
+function detail(d){
+ const list=areaIndex.map((a,i)=>a===area&&i<d.flow[6]?i:-1).filter(i=>i>=0);
+ const sum=list.reduce((s,i)=>s+(capacities[day][i]||0),0);
+ if(!list.includes(site))site=list[0];
+ const loc=one('#location');
+ loc.innerHTML='<h4>'+areas[area]+'</h4><p>'+list.length+' signed · '+fmt(sum)+' h projected over 4 weeks</p>';
+ if(!list.length){loc.innerHTML+='<p>Next step: validate introductions and local support before scheduling a visit.</p>';return}
+ loc.innerHTML+='<select aria-label="Select a sample partner">'+list.map(i=>'<option value="'+i+'" '+(i===site?'selected':'')+'>Site '+String(i+1).padStart(2,'0')+' · '+sectors[i%sectors.length]+'</option>').join('')+'</select><div id="visit"></div>';
+ const sel=loc.querySelector('select');
+ function show(){
+   let cap=capacities[day][site],t=cap?tasks[(site+day)%tasks.length]:['Authorized pilot review','Country Lead','In 3 days','Check first-batch feedback and book the next supervised shift.'];
+   one('#visit').innerHTML='<span class="tag '+(cap?'':'flag')+'">'+(cap?'Recurring · '+fmt(cap)+' h projected':'In deployment')+'</span><div class="over">'+t[0]+'</div><p>'+t[3]+'</p><span class="subtle">'+t[1]+' · '+t[2]+'</span>';
+ }
+ sel.onchange=()=>{site=Number(sel.value);show()};show();
+}
+function ambassadors(d){
+ let team=d.team.map((n,i)=>['Field lead '+String(i+1).padStart(2,'0'),n,[[2],[4,3,2],[6,5,4,2,2]][day][i],[[86],[90,84,81],[94,89,88,87,83]][day][i]+'%']);
+ return '<div class="kpi">'+card('Productive',team.length,'Field ambassadors')+card('Businesses reached',d.source[1][0],'Ambassador outreach')+card('Partners supported',d.flow[7],'All acquisition sources')+card('Worker return',d.returning+'%','Week over week')+'</div>'+
+ table(['Owner','Recurring partners','Independent sessions','Worker return'],team)+note('Each recurring partner has one field lead. Sessions are independent onboarding sessions in the last four weeks. The overall return rate counts workers, weighted by team size.')+
+ callout('What I’d coach this week',['I’d watch the next onboarding session with the first field lead, document the questions workers ask and use them to train the next two candidates.','I’d pair the most experienced field lead with a newer ambassador and check whether a guided upload improves second-week participation.','I’d ask each ambassador to train a backup and run one session without me before we open another region.'][day]);
+}
+const views=[production,acquisition,mapView,ambassadors];
+function paint(){
+ const d=steps[day];
+ all('[data-day]').forEach((b,i)=>b.setAttribute('aria-pressed',i===day));
+ all('[data-tab]').forEach((b,i)=>b.setAttribute('aria-pressed',i===tab));
+ panel.innerHTML=views[tab](d);
+ if(tab===2)detail(d);
+ one('#status').textContent='Day '+d.day+' · '+all('[data-tab]')[tab].textContent+' · '+d.flow[7]+' recurring partners';
+ scrollState();
+}
+all('[data-day]').forEach((b,i)=>b.onclick=()=>{day=i;paint()});
+all('[data-tab]').forEach((b,i)=>b.onclick=()=>{tab=i;paint()});
+panel.onclick=e=>{
+ const b=e.target.closest('[data-region]');
+ if(!b)return;
+ area=Number(b.dataset.region);
+ all('[data-region]').forEach(k=>k.setAttribute('aria-pressed',Number(k.dataset.region)===area));
+ detail(steps[day]);
+};
+paint();
+
+</script>
+</body>
+</html>
