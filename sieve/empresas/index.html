@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proposta para empresas | Rascunho</title>
+<meta name="description" content="Rascunho em português da proposta para donos de fábrica, parte do plano de Will Del Valle para a Sieve.">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--ink:#0E1B2C;--mut:#4A5B6F;--blue:#0055B3;--pale:#EFF5FC;--line:#D3DEEA;--gap:32px;--s1:8px;--s2:16px;--s3:24px;--s4:40px;--sec:64px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1180px;margin:auto;padding-inline:max(20px,3vw)}section{padding-block:var(--sec)}.pale{background:var(--pale)}
+h1,h2,h3,p,ul{margin:0}p{color:var(--mut)}p b{color:var(--ink)}
+h1{font-size:clamp(34px,4.6vw,56px);line-height:1.05;letter-spacing:-.035em;font-weight:800}
+h2{font-size:clamp(27px,2.7vw,34px);line-height:1.14;letter-spacing:-.025em;font-weight:750;text-wrap:balance}
+h3{font-size:17px;line-height:1.35;margin-bottom:var(--s1)}
+a{color:var(--blue);text-underline-offset:3px}a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #F0A040;outline-offset:3px}
+/* one grid for the whole page: three equal columns */
+.g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--gap);row-gap:var(--s3);align-items:start}.g+*,.w>*+*{margin-top:var(--s4)}
+.span2{grid-column:span 2}.lead{font-size:18px}.col>*+*{margin-top:var(--s2)}
+.three>div{border-top:2px solid var(--line);padding-top:var(--s2)}.pale .three>div{border-color:#C6D5E6}
+.half{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2) var(--gap)}.half.t3{grid-template-columns:repeat(3,minmax(0,1fr))}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}header .w{display:flex;align-items:center;gap:24px;min-height:56px}header .w>*{margin:0}
+header a{text-decoration:none;font-weight:550;font-size:15px;color:var(--mut);white-space:nowrap}header .me{font-weight:800;font-size:17px;color:var(--blue)}header .w nav{display:flex;gap:22px;margin-inline:auto}header .pf{color:var(--blue);font-weight:650}
+.hero{padding-block:var(--s4) var(--sec)}.top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap);align-items:center}.top p{margin-top:var(--s2)}
+svg{width:100%;display:block}svg text{font:600 15px Inter,sans-serif;fill:var(--ink)}.key{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14px;font-weight:550;margin-top:var(--s1)}.key span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:7px}.key .o::before{background:#fff;border:2px solid var(--c)}
+.num b{display:block;font-size:30px;letter-spacing:-.03em;line-height:1.15;font-weight:800;white-space:nowrap}.num span{color:var(--mut);display:block;font-size:15px;line-height:1.4;margin-top:4px}
+.unit{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px}.unit div{height:72px;border-radius:5px;background:#CFE1F5;display:flex;align-items:flex-end;overflow:hidden}.unit i{display:grid;place-items:center;width:100%;height:50%;background:var(--blue);color:#fff;font:650 14px Inter,sans-serif}
+.eq{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:12px;font-size:15px;font-weight:600}.eq span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--c);margin-right:8px;vertical-align:-1px}
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--s2) var(--s3)}.five div{border-top:2px solid var(--line);padding-top:10px}.pale .five div{border-color:#C6D5E6}.five b{display:block;font-size:26px;line-height:1.2;letter-spacing:-.02em;color:var(--blue)}.five span{display:block;font-size:15px;line-height:1.35;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.45}th{font-size:14px;text-align:left;color:var(--mut);font-weight:600;padding-top:0}th,td{padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}th:last-child,td:last-child{padding-right:0}td:nth-child(n+3),th:nth-child(n+3){text-align:right;font-variant-numeric:tabular-nums}td:nth-child(n+3){white-space:nowrap}td:first-child{white-space:nowrap;font-weight:650}tfoot td{font-weight:750;border-bottom:0;color:var(--blue)}
+.calc{background:var(--ink);color:#fff;border-radius:12px;padding:var(--s3) 28px}.calc p{color:#C4D2E2}.calc a{color:#fff}.calc h3{margin-bottom:2px}.sl{margin-top:var(--s2)}.sl label{display:flex;justify-content:space-between;gap:10px;font-weight:600;font-size:15px}.sl output{flex-shrink:0}.sl input{width:100%;height:36px;accent-color:#6DB0F5;margin:0;display:block}
+.out{border-top:1px solid #3B4A5E;padding-top:var(--s2);margin-top:var(--s1)}.out>div>b{display:block;font-size:34px;line-height:1.1;letter-spacing:-.03em;font-weight:800;margin-bottom:4px}.out p{font-size:15px}
+.offer{border-left:3px solid var(--blue);padding-left:18px}.terms{list-style:none;padding:0;color:var(--mut)}.terms li{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid var(--line)}.terms b{color:var(--ink)}.tall{grid-row:span 2}
+details{border-block:1px solid var(--line)}.pale details{border-color:#C6D5E6}summary{cursor:pointer;font-weight:650;padding:14px 0;color:var(--blue)}details .half{padding-bottom:18px}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px}.ct{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;font-size:15px;font-weight:600}.ct a:first-child{background:var(--blue);color:#fff;text-decoration:none;padding:8px 14px;border-radius:6px}
+footer{border-top:1px solid var(--line);padding-block:20px}footer p{font-size:14px}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s2) var(--gap)}.four>div{border-top:2px solid var(--line);padding-top:12px}.pale .four>div{border-color:#C6D5E6}.four b.n{display:block;font-size:28px;line-height:1.2;letter-spacing:-.02em;color:var(--blue)}.four b.n+span{color:var(--mut);font-size:15px}
+.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:650;font-size:15px;padding:10px 16px;border-radius:6px}.btn:hover{background:#00458F}.top .btn{margin-top:var(--s3)}
+.fix th,.fix td{text-align:left!important;white-space:normal!important}.fix td:first-child{font-weight:650;width:33%}.fix td:nth-child(2){width:27%}
+.dash{display:block;background:#fff;border:1px solid #C6D5E6;border-radius:12px;padding:20px 24px;color:var(--ink);text-decoration:none}.dash:hover{border-color:var(--blue)}.dash .hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px;font-size:15px;margin-bottom:14px}.dash .hd span{color:var(--mut)}.dash .go{color:var(--blue);font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.pb{height:12px;border-radius:6px;background:#DCE6F1;position:relative;margin:8px 0 6px}.pb i{position:absolute;inset:0 auto 0 0;border-radius:6px;background:var(--blue)}.pb u{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}.dash small{font-size:14px;color:var(--mut);display:block;line-height:1.4}.dash b.v{font-size:24px;letter-spacing:-.02em;line-height:1.2;display:block}.dash .g{row-gap:16px}
+@media(max-width:990px){header .w nav{display:none}header .w .pf{margin-left:auto}}
+@media(max-width:860px){:root{--sec:48px;--s4:32px}.g,.top,.half,.half.t3{grid-template-columns:minmax(0,1fr)}.four{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.span2,.tall{grid-column:auto;grid-row:auto}.lead{font-size:17px}.g{row-gap:var(--s2)}.three{row-gap:var(--s3)}.num.g{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:12px}.num b{font-size:clamp(16px,4.7vw,28px)}.num span{font-size:14px}.calc{padding:20px}.sl{row-gap:var(--s1)}svg text{font-size:20px}.hero{padding-top:var(--s3)}}
+@media(max-width:600px){.four.st{grid-template-columns:minmax(0,1fr)}.fix tr{grid-template-columns:minmax(0,1fr)}.fix td::after{content:none!important}.fix td:nth-child(2)::before{content:"Cause: ";color:var(--mut)}.fix td:nth-child(3)::before{content:"Action: ";color:var(--mut)}.fix td:nth-child(n){width:auto;grid-column:1/-1}.dash{padding:16px}.unit{grid-template-columns:repeat(5,minmax(0,1fr))}.unit div{height:60px}.five{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.five span{font-size:14px}.five b{font-size:22px}
+thead{display:none}tr{display:grid;grid-template-columns:repeat(3,1fr);padding:10px 0;border-bottom:1px solid var(--line)}td{border:0;padding:1px 0}td:first-child,td:nth-child(2){grid-column:1/-1;white-space:normal}td:nth-child(n+3){text-align:left}td:nth-child(n+3)::after{content:attr(data-l);display:block;font-size:13px;line-height:1.3;font-weight:400;color:var(--mut);white-space:normal}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style><style>.sheet{max-width:900px;margin:auto;padding:36px max(20px,3vw) 48px}.sheet>*+*{margin-top:28px}.sheet h1{font-size:clamp(30px,4.4vw,44px)}.sheet h2{font-size:21px;margin-bottom:12px}.warn{background:#FFF4E3;border-left:4px solid #D06A00;padding:12px 16px;color:var(--ink);font-size:15px}.sheet .four b{display:block;margin-bottom:4px}.sheet ul{padding-left:20px;color:var(--mut)}.sheet li+li{margin-top:6px}.sheet dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:18px 32px}.sheet dt{font-weight:650}.sheet dd{margin:4px 0 0;color:var(--mut)}@media(max-width:700px){.sheet dl{grid-template-columns:1fr}}
+@media print{header,.noprint{display:none!important}body{font-size:10.5pt;line-height:1.4}.sheet{padding:0;max-width:none}.sheet>*+*{margin-top:14px}.sheet h1{font-size:24pt}.sheet h2{font-size:13pt;margin-bottom:6px}.g{grid-template-columns:repeat(3,1fr)!important}.four{grid-template-columns:repeat(4,1fr)!important}.sheet dl{grid-template-columns:1fr 1fr;gap:8px 24px}@page{size:A4;margin:14mm}}</style>
+</head><body>
+<header><div class="w"><a class="me" href="https://willdelvalle-ai.vercel.app/" target="_blank" rel="noopener">Will Del Valle</a><a class="pf" style="margin-left:auto" href="/sieve">Back to the plan</a></div></header>
+<main class="sheet">
+<p class="warn"><b>Rascunho para aprovação da Sieve.</b> Mostra como a proposta seria apresentada ao dono da empresa. Nenhuma oferta está em vigor.<br><span lang="en">Draft for Sieve’s approval. This is how I’d present the offer to an owner. No offer is active.</span></p>
+<div><h1>Sua equipe trabalha, a câmera grava e a empresa recebe</h1><p class="lead" style="margin-top:14px">Robôs aprendem a trabalhar vendo pessoas que sabem fazer. Queremos gravar o trabalho manual da sua empresa, do ponto de vista de quem faz, e pagar por isso.</p></div>
+<div><h2>Como funciona</h2><div class="four"><div><b>1. Visita</b><p>Conhecemos a produção e escolhemos juntos por onde começar.</p></div><div><b>2. Teste</b><p>Quem quiser participar usa a câmera por dois minutos e vê o resultado.</p></div><div><b>3. Gravação</b><p>Cerca de uma semana, com 20 pessoas, no ritmo normal de trabalho.</p></div><div><b>4. Resultado</b><p>Você vê quantas horas foram aprovadas e quanto a empresa vai receber.</p></div></div></div>
+<div><h2>Quanto paga</h2><div class="g three"><div><h3>US$ 3 por hora aprovada</h3><p>Para a empresa.</p></div><div><h3>US$ 2 por hora aprovada</h3><p>Para quem gravou, além do salário.</p></div><div><h3>Até US$ 500 de bônus</h3><p>Para a empresa, conforme o total de horas aprovadas.</p></div></div><p style="margin-top:14px">Exemplo: com 250 horas aprovadas, a empresa recebe US$ 1.250 e a equipe divide US$ 500. Só contam as horas aprovadas na revisão de qualidade.</p></div>
+<div><h2>Perguntas comuns</h2><dl>
+<div><dt>Vai parar a minha produção?</dt><dd>A ideia é gravar o trabalho como ele já acontece. Começamos por uma área e só ampliamos se estiver tudo bem.</dd></div>
+<div><dt>Meus funcionários são obrigados?</dt><dd>Não. Cada um decide, assina um termo de consentimento e pode parar quando quiser.</dd></div>
+<div><dt>E o que é segredo da empresa?</dt><dd>Você diz o que não pode aparecer. Marcamos essas áreas antes de começar.</dd></div>
+<div><dt>Para que serve o vídeo?</dt><dd>Para treinar sistemas de inteligência artificial e robôs. O contrato explica o uso em detalhes.</dd></div>
+<div><dt>Preciso comprar alguma coisa?</dt><dd>Não. As câmeras e o suporte são por nossa conta.</dd></div>
+<div><dt>Atrapalha o EPI?</dt><dd>Testamos a câmera com o capacete e os óculos antes. Se atrapalhar a segurança, não gravamos.</dd></div></dl></div>
+<div><h2>Para participar</h2><ul><li>Ter 50 funcionários ou mais</li><li>Ter pelo menos dez tipos diferentes de trabalho manual</li><li>Indicar uma pessoa do turno para organizar com a gente</li></ul></div>
+<p><b>Will Del Valle</b>, Rio Grande do Sul. Fui dono de empresa por 20 anos e atendi indústrias como Yara, thyssenkrupp Elevadores e Nexteer.</p>
+</main></body></html>
