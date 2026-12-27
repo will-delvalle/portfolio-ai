@@ -53,7 +53,7 @@ thead{display:none}tr{display:grid;grid-template-columns:repeat(3,1fr);padding:1
 
 <section class="hero"><div class="w"><div class="top"><div>
 <h1>Brazil in 30 days</h1>
-<p class="lead">I’d start in Rio Grande do Sul, where I ran an infrastructure company for 20 years and built a network of factory owners, suppliers and managers. I’d call 30 of them in week one, starting with two manufacturers whose owners I know personally.</p>
+<p class="lead">I’d start in Rio Grande do Sul, where I ran an infrastructure company for 20 years and built a network of factory owners, suppliers and managers. I’d start calling them on January 7, beginning with two manufacturers whose owners I know personally.</p>
 <p class="lead">The target is <b>six factories and 1,500 approved hours</b> from the first month of recording. About 1,000 of those would be approved by day 30, with the rest in review.</p>
 <p>This plan runs from January 11 to February 9, 2027. It combines Sieve’s limits with what I know from working inside factories in this region. Every Friday, I’d update it with what we learned on site.</p>
 <a class="btn" href="/sieve/dashboard/">See the sample dashboard</a>
@@ -79,33 +79,33 @@ thead{display:none}tr{display:grid;grid-template-columns:repeat(3,1fr);padding:1
 <tr><td>Jan 18–22</td><td>Factories 1 and 2 record. I sign 3 and 4.</td><td data-l="cameras">40</td><td data-l="recorded">1,000 h</td><td data-l="approved">500 h</td></tr>
 <tr><td>Jan 25–29</td><td>Factories 3 and 4 record. I sign 5 and 6.</td><td data-l="cameras">40</td><td data-l="recorded">1,000 h</td><td data-l="approved">500 h</td></tr>
 <tr><td>Feb 1–5</td><td>Factories 5 and 6 record.</td><td data-l="cameras">40</td><td data-l="recorded">1,000 h</td><td data-l="approved">500 h</td></tr>
-<tr><td>Feb 8–9</td><td>Carnival, no recording. I send the final report.</td><td data-l="cameras">0</td><td data-l="recorded">0 h</td><td data-l="approved">0 h</td></tr>
+<tr><td>Feb 8–9</td><td>Carnival, no recording. I send the day-30 report.</td><td data-l="cameras">0</td><td data-l="recorded">0 h</td><td data-l="approved">0 h</td></tr>
 </tbody><tfoot><tr><td>Total</td><td>Six factories</td><td data-l="cameras a week">40</td><td data-l="recorded">3,000 h</td><td data-l="approved">1,500 h</td></tr></tfoot></table></div>
 <div class="col"><p>Each factory starts on Monday with 10 cameras and goes to 20 on Tuesday if the first videos are good. That gives room for 540 hours in the week, with a target of 500.</p>
 <p>Approved hours are shown in the week they were recorded. I’m counting on about one week for review.</p>
-<p>If only one factory signs by January 15, it starts alone and I run three in a later week, with all 60 cameras. If everything goes to plan, the other 20 go out as soon as the first two factories record and upload well.</p></div></div>
+<p>If only one factory signs by January 15, it starts alone and I run three in a later week, with all 60 cameras. As soon as the first two factories run well, I can use most of the other 20 to start a backup factory. Those hours would be extra.</p></div></div>
 <div class="calc"><h3>Test the forecast</h3><p>Move the sliders to see the hours and the cost.</p>
 <div class="g sl"><div><label for="fac"><span>Factories that finish recording</span><output id="fo" for="fac">6</output></label><input id="fac" type="range" min="1" max="8" value="6"></div>
 <div><label for="hrs"><span>Hours recorded per factory</span><output id="ho" for="hrs">500</output></label><input id="hrs" type="range" min="200" max="500" step="50" value="500"></div>
 <div><label for="yld"><span>Recorded hours that pass review</span><output id="yo" for="yld">50%</output></label><input id="yld" type="range" min="30" max="80" step="5" value="50"></div></div>
-<div class="g out" aria-live="polite"><div><b id="ap">1,500 h</b><p id="rc">approved, from 3,000 recorded hours</p></div><div><b id="cost">$10.33</b><p id="breakdown">per approved hour, $15,500 in total</p></div><p>Includes the factories, the workers, two technicians, travel and internet. <a href="#cost-detail">See what’s included</a>.</p></div></div>
+<div class="g out" aria-live="polite"><div><b id="ap">1,500 h</b><p id="rc">approved, from 3,000 recorded hours</p></div><div><b id="cost">$10.33</b><p id="breakdown">per approved hour, $15,500 in total</p></div><p>Includes the factories, the workers and $5,000 for two technicians, travel, internet and supplies. <a href="#cost-detail">See what’s included</a>.</p></div></div>
 </div></section>
 
 <section class="pale" id="quality"><div class="w"><div class="g"><h2>Find the cause of a rejection the same day</h2>
 <p>A video fails for a few practical reasons: hands out of view, a camera that moved, bad light or a worker waiting for a machine. We look for them before Sieve’s review, so the same mistake doesn’t run for a week.</p>
 <p>I ran AI data projects at Scale AI the same way: calibrate reviewers, train on real mistakes and discuss every disputed rejection. Defect rates stayed at or below about 6%, against a 10% limit.</p></div>
-<div class="four st"><div><h3>Before recording</h3><p>Each person records a two-minute test. Both hands, the tool and the part have to be visible, with safety gear on.</p></div><div><h3>After the break</h3><p>We check every camera again. Straps move when people take off a helmet or wipe their face.</p></div><div><h3>End of shift</h3><p>We watch two clips per camera, one from the start and one from the end, and write down why each bad one failed.</p></div><div><h3>Next morning</h3><p>We fix what we found before anyone records again. If less than 40% passes, that factory stops until it’s solved.</p></div></div>
+<div class="four st"><div><h3>Before recording</h3><p>Each person records a two-minute test. Both hands, the tool and the part have to be visible, with safety gear on.</p></div><div><h3>After the break</h3><p>We check every camera again. Straps move when people take off a helmet or wipe their face.</p></div><div><h3>End of shift</h3><p>We watch two clips per camera, one from the start and one from the end, and write down why each bad one failed.</p></div><div><h3>Next morning</h3><p>We fix what we found before anyone records again. If less than 40% passes our own check, that factory stops until it’s solved.</p></div></div>
 <table class="fix"><thead><tr><th>What we see</th><th>What it usually means</th><th>What we do</th></tr></thead><tbody>
 <tr><td>One person keeps making the same mistake</td><td>Training</td><td>Show that person their own clip and repeat the test.</td></tr>
 <tr><td>Several people fail at the same station</td><td>Light, angle or mount</td><td>Stop that station and fix the setup.</td></tr>
 <tr><td>Long stretches of waiting</td><td>The machine sets the pace</td><td>Switch to another task.</td></tr>
 <tr><td>We approve it and Sieve rejects it</td><td>We read the rule differently</td><td>Review the clips together every Friday and update the guide.</td></tr></tbody></table>
-<div class="g three"><div><h3>If a factory falls behind</h3><p>By Wednesday night it should have about 300 of its 500 hours. Below 240, I book a Saturday shift that night and call a backup factory. February 2 is a holiday in Porto Alegre, so a factory there would make up that day on Saturday.</p></div>
+<div class="g three"><div><h3>If a factory falls behind</h3><p>By Wednesday night it should have about 300 of its 500 hours. Below 240, I book a Saturday shift that night and call a backup factory. February 2 is a holiday in Porto Alegre and Canoas, so a factory there would make up that day on Saturday.</p></div>
 <div><h3>If the cameras arrive late</h3><p>I keep visiting and signing, so more factories are ready on the first day. A one-week delay moves the last two factories to February 15, right after Carnival.</p></div>
 <div><h3>If there’s a safety or privacy problem</h3><p>Recording stops on the spot and I call you. Before the first shift, a local lawyer reviews privacy, image and labor rules, we mark what stays off camera, and every participant signs a consent form.</p></div></div></div></section>
 
 <section id="progress"><div class="w"><div class="g"><h2>You’d see progress every day</h2>
-<p>I’d update a dashboard every day by 6 pm in Brazil, 1 pm in San Francisco. It shows what’s done, what’s late, where I am and what I need from you. You can check it anytime.</p>
+<p>I’d keep a dashboard with my tasks and visits during the day, and the recording hours by 6 pm in Brazil, 1 pm in San Francisco. It shows what’s done, what’s late, where I am and what I need from you. You can check it anytime.</p>
 <p>On Mondays I set the plan for the week, and on Fridays we review it together. If recording stops or someone is at risk, I don’t wait for the dashboard. I call you.</p></div>
 <a class="dash" href="/sieve/dashboard/" aria-label="Open the sample dashboard"><div class="hd"><b>Day 17 of 30, Wednesday, January 27</b><span>Example data</span><span class="go">Open the sample dashboard</span></div>
 <div class="g"><div><small>Plan steps completed</small><b class="v">63%</b><div class="pb"><i style="width:63%"></i><u style="left:67%"></u></div><small>15 of 24 steps. The plan for today was 16.</small></div>
@@ -121,7 +121,7 @@ thead{display:none}tr{display:grid;grid-template-columns:repeat(3,1fr);padding:1
 <div><h3>Lead the country</h3><p>I answer for the targets, the calendar and the budget you approve. You have one person to call about Brazil.</p></div></div></div></section>
 
 <section id="offer"><div class="w"><div class="g"><h2>An offer the owner can understand in one minute</h2>
-<p class="offer lead span2">“Let’s start with one area you’re comfortable showing. Your team keeps working as usual, each person decides whether to join, and we bring the equipment. You choose what stays off camera. After the first day, we look at the results together.”</p></div>
+<p class="offer lead span2">“Let’s start with one or two areas you’re comfortable showing. Your team keeps working as usual, each person decides whether to join, and we bring the equipment. You choose what stays off camera. After the first day, we look at the results together.”</p></div>
 <div class="g three"><div><h3>$3 per approved hour to the company</h3><p>For opening the doors and helping organize each shift.</p></div>
 <div><h3>$2 per approved hour to the worker</h3><p>On top of regular pay, with a statement of what passed and what didn’t.</p></div>
 <div class="tall"><h3>Up to $500 in bonus per factory</h3><p>It grows with approved hours, so it rewards good video.</p><ul class="terms"><li>150 hours <b>$100</b></li><li>200 hours <b>$250</b></li><li>225 hours <b>$375</b></li><li>250 hours or more <b>$500</b></li></ul></div>
